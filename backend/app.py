@@ -20,7 +20,7 @@ from game_data import (
     evaluate_question_tension, get_fallback_script,
     evaluate_accusation_verdict
 )
-from grok_service import generate_grok_dialogue, is_grok_configured, get_xai_credentials
+from grok_service import generate_grok_dialogue, is_grok_configured, get_xai_credentials, get_ai_credentials
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger("TheLastAlibi.Backend")
@@ -103,12 +103,14 @@ def extract_session_id() -> str | None:
 @app.route("/api/health", methods=["GET"])
 def health_check():
     """Health check endpoint exposing system & AI service status."""
-    api_key, model, base_url = get_xai_credentials()
+    api_key, model, base_url, provider = get_ai_credentials()
     return jsonify({
         "status": "healthy",
         "service": "The Last Alibi Backend",
-        "ai_engine": "xAI Grok",
+        "ai_engine": provider,
+        "provider": provider,
         "has_xai_key": bool(api_key),
+        "has_ai_key": bool(api_key),
         "model": model,
         "base_url": base_url,
         "active_sessions": len(SESSIONS)
@@ -121,7 +123,7 @@ def get_game_data():
     session_id = extract_session_id()
     session = get_or_create_session(session_id)
 
-    api_key, model, _ = get_xai_credentials()
+    api_key, model, _, provider = get_ai_credentials()
 
     return jsonify({
         "story": GAME_STORY,
@@ -143,6 +145,8 @@ def get_game_data():
             "game_status": session["game_status"]
         },
         "hasGrokKey": bool(api_key),
+        "hasAiKey": bool(api_key),
+        "aiProvider": provider,
         "grokModel": model
     }), 200
 
@@ -267,14 +271,14 @@ def interrogate():
     and returns rich dialogue with psychological feedback.
     """
     data = request.get_json(silent=True) or {}
-    character_id = data.get("character_id")
+    character_id = data.get("character_id") or data.get("suspect_id")
     question = (data.get("question") or "").strip()
-    presented_clue_id = data.get("presented_clue_id")
+    presented_clue_id = data.get("presented_clue_id") or data.get("clue_id")
     client_stress = data.get("stress")
-    client_history = data.get("conversation_history")
+    client_history = data.get("conversation_history") or data.get("dialogue_history")
 
     if not character_id or not question:
-        return jsonify({"error": "character_id and question are required"}), 400
+        return jsonify({"error": "character_id (or suspect_id) and question are required"}), 400
 
     suspect = SUSPECTS.get(character_id)
     if not suspect:

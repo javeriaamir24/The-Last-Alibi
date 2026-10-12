@@ -13,6 +13,7 @@ export function Header({
   isAudioPlaying,
   onToggleAudio,
   hasGrokKey,
+  aiProvider,
 }) {
   return (
     <header className="w-full bg-neutral-950/90 backdrop-blur-md border-b border-neutral-800 sticky top-0 z-40 px-4 py-2.5">
@@ -44,7 +45,7 @@ export function Header({
             <span className={`w-2 h-2 rounded-full ${hasGrokKey ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`} />
             <span className="text-neutral-400">
               AI: <strong className={hasGrokKey ? 'text-emerald-300' : 'text-amber-300'}>
-                {hasGrokKey ? 'xAI Grok Active' : 'Offline Script Mode'}
+                {hasGrokKey ? `${aiProvider || 'AI'} Active` : 'Offline Script Mode'}
               </strong>
             </span>
           </div>

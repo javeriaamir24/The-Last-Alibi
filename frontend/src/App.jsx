@@ -56,6 +56,7 @@ export function App() {
   // System states
   const [isAudioPlaying, setIsAudioPlaying] = useState(false);
   const [hasGrokKey, setHasGrokKey] = useState(false);
+  const [aiProvider, setAiProvider] = useState("AI");
   const [grokModel, setGrokModel] = useState("grok-2-latest");
   const [isLoading, setIsLoading] = useState(false);
   const [bannerNotice, setBannerNotice] = useState(null);
@@ -86,6 +87,7 @@ export function App() {
             if (data.session.inspected_hotspots) setInspectedHotspotIds(data.session.inspected_hotspots);
           }
           if (typeof data.hasGrokKey === "boolean") setHasGrokKey(data.hasGrokKey);
+          if (data.aiProvider) setAiProvider(data.aiProvider);
           if (data.grokModel) setGrokModel(data.grokModel);
         }
       } catch (err) {
@@ -97,6 +99,7 @@ export function App() {
         const health = await api.getHealth();
         if (health?.has_xai_key !== undefined) {
           setHasGrokKey(health.has_xai_key);
+          if (health.provider) setAiProvider(health.provider);
           if (health.model) setGrokModel(health.model);
         }
       } catch (err) {
@@ -343,6 +346,7 @@ export function App() {
         isAudioPlaying={isAudioPlaying}
         onToggleAudio={handleToggleAudio}
         hasGrokKey={hasGrokKey}
+        aiProvider={aiProvider}
       />
 
       {/* Location Navigation Floorplan */}

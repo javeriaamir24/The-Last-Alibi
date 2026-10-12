@@ -1,48 +1,96 @@
 """
-Official xAI Grok Service Integration
-Connects to xAI's official API via OpenAI-compatible SDK or direct REST client.
-API Documentation: https://docs.x.ai/developers/quickstart
+AI Service Integration (xAI Grok & Groq Compatible)
+Connects to xAI's official API (https://api.x.ai/v1) or Groq Cloud (https://api.groq.com/openai/v1)
+via OpenAI-compatible SDK.
 """
 
 import os
 import logging
+from pathlib import Path
 from typing import Optional, Dict, Any, List
+from dotenv import load_dotenv
 
 logger = logging.getLogger(__name__)
 
-# Grok configuration defaults
+# Locate .env in backend directory and project root
+ENV_PATHS = [
+    Path(__file__).parent / ".env",
+    Path(__file__).parent.parent / ".env",
+    Path(".env"),
+]
+
+def reload_environment():
+    """Reloads .env files dynamically so updates take effect without server restart."""
+    for ep in ENV_PATHS:
+        if ep.exists():
+            load_dotenv(ep, override=True)
+
+# Initial load
+reload_environment()
+
 DEFAULT_XAI_BASE_URL = "https://api.x.ai/v1"
-DEFAULT_GROK_MODEL = "grok-2-latest"  # Can also be "grok-beta", "grok-2", etc.
+DEFAULT_GROK_MODEL = "grok-2-latest"
+DEFAULT_GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+DEFAULT_GROQ_MODEL = "qwen/qwen3.8-27b"
 API_TIMEOUT_SECONDS = 15.0
 
 
-def get_xai_credentials() -> tuple[Optional[str], str, str]:
+def get_ai_credentials() -> tuple[Optional[str], str, str, str]:
     """
-    Retrieves xAI API Key, Model, and Base URL from environment variables.
-    Never hardcoded; never exposed to frontend.
+    Retrieves API Key, Model, Base URL, and Provider.
+    Auto-detects between xAI Grok (xai-...) and Groq Cloud (gsk_...).
+    Returns (api_key, model, base_url, provider)
     """
-    api_key = os.getenv("XAI_API_KEY") or os.getenv("GROK_API_KEY")
+    reload_environment()
+
+    api_key = os.getenv("XAI_API_KEY") or os.getenv("GROK_API_KEY") or os.getenv("GROQ_API_KEY")
     if api_key:
         api_key = api_key.strip()
-        # Ignore placeholder values
         if api_key in ("", "MY_GROK_API_KEY", "your_xai_api_key_here", "None"):
             api_key = None
 
-    model = os.getenv("XAI_MODEL") or os.getenv("GROK_MODEL") or DEFAULT_GROK_MODEL
-    base_url = os.getenv("XAI_BASE_URL") or os.getenv("GROK_BASE_URL") or DEFAULT_XAI_BASE_URL
+    if not api_key:
+        model = os.getenv("XAI_MODEL") or os.getenv("GROK_MODEL") or DEFAULT_GROK_MODEL
+        base_url = os.getenv("XAI_BASE_URL") or os.getenv("GROK_BASE_URL") or DEFAULT_XAI_BASE_URL
+        return None, model.strip(), base_url.strip(), "unconfigured"
 
-    return api_key, model.strip(), base_url.strip()
+    # Auto-detection
+    if api_key.startswith("gsk_"):
+        # User provided a Groq Cloud key
+        provider = "Groq"
+        custom_base = os.getenv("GROQ_BASE_URL") or os.getenv("GROK_BASE_URL") or os.getenv("XAI_BASE_URL")
+        base_url = custom_base if (custom_base and "api.x.ai" not in custom_base) else DEFAULT_GROQ_BASE_URL
+        custom_model = os.getenv("GROQ_MODEL") or os.getenv("GROK_MODEL") or os.getenv("XAI_MODEL")
+        model = custom_model if (custom_model and "grok" not in custom_model.lower()) else DEFAULT_GROQ_MODEL
+    elif api_key.startswith("sk-") and not api_key.startswith("sk-ant-"):
+        # Standard OpenAI key
+        provider = "OpenAI"
+        base_url = os.getenv("OPENAI_BASE_URL") or "https://api.openai.com/v1"
+        model = os.getenv("OPENAI_MODEL") or "gpt-4o-mini"
+    else:
+        # Official xAI Grok key
+        provider = "xAI Grok"
+        base_url = os.getenv("XAI_BASE_URL") or os.getenv("GROK_BASE_URL") or DEFAULT_XAI_BASE_URL
+        model = os.getenv("XAI_MODEL") or os.getenv("GROK_MODEL") or DEFAULT_GROK_MODEL
+
+    return api_key, model.strip(), base_url.strip(), provider
+
+
+def get_xai_credentials() -> tuple[Optional[str], str, str]:
+    """Compatibility helper returning (api_key, model, base_url)."""
+    api_key, model, base_url, _ = get_ai_credentials()
+    return api_key, model, base_url
 
 
 def is_grok_configured() -> bool:
-    """Checks whether a non-empty xAI API key is present in the environment."""
-    api_key, _, _ = get_xai_credentials()
+    """Checks whether an AI key is present in the environment."""
+    api_key, _, _, _ = get_ai_credentials()
     return bool(api_key)
 
 
 def get_client():
-    """Initializes and returns an OpenAI client configured for xAI."""
-    api_key, _, base_url = get_xai_credentials()
+    """Initializes and returns an OpenAI client configured for the detected provider."""
+    api_key, _, base_url, _ = get_ai_credentials()
     if not api_key:
         return None
 
@@ -55,7 +103,7 @@ def get_client():
 
 
 def build_system_prompt(suspect: Dict[str, Any], stress: int, psychological_state: str, presented_clue: Optional[Dict[str, Any]] = None) -> str:
-    """Constructs a strict noir murder mystery roleplay system prompt for Grok."""
+    """Constructs a strict noir murder mystery roleplay system prompt."""
     clue_clause = ""
     if presented_clue:
         clue_clause = (
@@ -112,46 +160,33 @@ def generate_grok_dialogue(
     presented_clue: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
-    Communicates with the official xAI Grok API.
-    Returns:
-        {
-            "success": True,
-            "text": "...",
-            "source": "grok",
-            "model": "..."
-        }
-    or:
-        {
-            "success": False,
-            "error": "Human readable error message",
-            "error_type": "AUTHENTICATION_ERROR" | "TIMEOUT" | "RATE_LIMIT" | "API_ERROR",
-            "source": "error"
-        }
+    Communicates with the AI completion endpoint.
     """
-    api_key, model, base_url = get_xai_credentials()
+    api_key, model, base_url, provider = get_ai_credentials()
 
     if not api_key:
         return {
             "success": False,
-            "error": "xAI API Key (XAI_API_KEY) is not configured in backend/.env",
+            "error": "AI API Key is not configured. Create a .env file in backend/ with your XAI_API_KEY or GROK_API_KEY.",
             "error_type": "KEY_MISSING",
-            "source": "unconfigured"
+            "source": "unconfigured",
+            "provider": provider
         }
 
     client = get_client()
     if not client:
         return {
             "success": False,
-            "error": "Failed to initialize xAI client",
+            "error": f"Failed to initialize AI client for {provider}",
             "error_type": "CLIENT_INIT_FAILED",
-            "source": "error"
+            "source": "error",
+            "provider": provider
         }
 
     system_instruction = build_system_prompt(suspect, stress, psychological_state, presented_clue)
 
     messages = [{"role": "system", "content": system_instruction}]
 
-    # Include recent dialogue history (last 6 turns)
     if history:
         for turn in history[-6:]:
             sender = turn.get("sender", "detective")
@@ -160,14 +195,13 @@ def generate_grok_dialogue(
             if content:
                 messages.append({"role": role, "content": content})
 
-    # User message
     user_prompt = f'Detective Vance asks: "{question}"'
     if presented_clue:
         user_prompt += f' [Detective presents: {presented_clue["name"]}]'
     messages.append({"role": "user", "content": user_prompt})
 
     try:
-        logger.info(f"Dispatching interrogation to xAI Grok (model: {model}, suspect: {suspect['name']})")
+        logger.info(f"Dispatching interrogation to {provider} (model: {model}, suspect: {suspect['name']})")
         completion = client.chat.completions.create(
             model=model,
             messages=messages,
@@ -182,42 +216,44 @@ def generate_grok_dialogue(
                 return {
                     "success": True,
                     "text": cleaned_text,
-                    "source": "grok",
+                    "source": "ai",
+                    "provider": provider,
                     "model": model,
                 }
 
         return {
             "success": False,
-            "error": "xAI Grok returned an empty response",
+            "error": f"{provider} returned an empty response",
             "error_type": "EMPTY_RESPONSE",
-            "source": "error"
+            "source": "error",
+            "provider": provider
         }
 
     except Exception as exc:
         err_str = str(exc)
-        logger.error(f"Grok API request failed: {err_str}", exc_info=True)
+        logger.error(f"{provider} API request failed: {err_str}", exc_info=True)
 
-        # Categorize xAI error
         error_type = "API_ERROR"
         if "401" in err_str or "auth" in err_str.lower() or "api_key" in err_str.lower() or "incorrect api key" in err_str.lower():
             error_type = "AUTHENTICATION_ERROR"
-            user_msg = "Invalid or expired xAI API Key (XAI_API_KEY). Obtain a valid key from https://console.x.ai and check backend/.env."
+            user_msg = f"Invalid or expired API Key for {provider}. Check backend/.env."
         elif "429" in err_str or "rate limit" in err_str.lower() or "quota" in err_str.lower():
             error_type = "RATE_LIMIT"
-            user_msg = "xAI Grok rate limit or quota exceeded. Please wait a moment or check your xAI account."
+            user_msg = f"{provider} rate limit or quota exceeded. Please wait a moment."
         elif "timeout" in err_str.lower() or "timed out" in err_str.lower():
             error_type = "TIMEOUT"
-            user_msg = "xAI Grok API timed out while generating suspect response."
+            user_msg = f"{provider} API timed out while generating suspect response."
         elif "connection" in err_str.lower() or "network" in err_str.lower():
             error_type = "CONNECTION_ERROR"
-            user_msg = "Unable to connect to xAI servers at api.x.ai."
+            user_msg = f"Unable to connect to {provider} servers at {base_url}."
         else:
-            user_msg = f"xAI Grok API error: {err_str}"
+            user_msg = f"{provider} API error: {err_str}"
 
         return {
             "success": False,
             "error": user_msg,
             "error_type": error_type,
             "source": "error",
+            "provider": provider,
             "raw_error": err_str
         }
