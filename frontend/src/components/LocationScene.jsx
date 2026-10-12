@@ -37,9 +37,9 @@ export function LocationScene({
     }
   };
 
-  // 2D SVG Backdrop for each location
   const renderBackdropSvg = () => {
-    switch (location.id) {
+    const locTheme = location.theme || location.id;
+    switch (locTheme) {
       case "entrance":
         return (
           <svg viewBox="0 0 800 450" className="w-full h-full object-cover select-none">

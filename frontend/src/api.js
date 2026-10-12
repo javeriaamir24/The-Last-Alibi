@@ -1,11 +1,14 @@
 /**
  * Centralized API Client for The Last Alibi
  * Handles communication with Python Flask backend via REST API.
+ * Supports dynamic murder mystery case generation, session isolation,
+ * evidence tracking, and suspect interrogation.
  */
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
 
 const SESSION_KEY = 'the_last_alibi_session_id';
+const CASE_KEY = 'the_last_alibi_case_id';
 
 /**
  * Gets or initializes an active session ID stored in sessionStorage.
@@ -31,16 +34,39 @@ export function resetSessionId(newId) {
 }
 
 /**
- * Generic JSON fetch helper with error handling and session header.
+ * Gets currently active case ID.
+ */
+export function getCaseId() {
+  return sessionStorage.getItem(CASE_KEY) || '';
+}
+
+/**
+ * Sets active case ID in sessionStorage.
+ */
+export function setCaseId(caseId) {
+  if (caseId) {
+    sessionStorage.setItem(CASE_KEY, caseId);
+  } else {
+    sessionStorage.removeItem(CASE_KEY);
+  }
+}
+
+/**
+ * Generic JSON fetch helper with error handling, session header, and case header.
  */
 async function fetchApi(endpoint, options = {}) {
   const sessionId = getSessionId();
+  const caseId = getCaseId();
   const url = `${API_BASE_URL}${endpoint}`;
 
   const defaultHeaders = {
     'Content-Type': 'application/json',
     'X-Session-ID': sessionId,
   };
+
+  if (caseId) {
+    defaultHeaders['X-Case-ID'] = caseId;
+  }
 
   const config = {
     ...options,
@@ -71,17 +97,34 @@ async function fetchApi(endpoint, options = {}) {
 
 export const api = {
   /**
-   * Health check and xAI Grok status
+   * Health check, active case, and AI status
    */
   async getHealth() {
     return fetchApi('/health');
   },
 
   /**
-   * Full game metadata and case facts
+   * Full game metadata and case facts for active case
    */
   async getGame() {
     return fetchApi('/game');
+  },
+
+  /**
+   * Generate a brand-new, unique murder mystery case
+   */
+  async newCase(params = {}) {
+    const res = await fetchApi('/new-case', {
+      method: 'POST',
+      body: JSON.stringify(params),
+    });
+    if (res?.case_id) {
+      setCaseId(res.case_id);
+    }
+    if (res?.session?.session_id) {
+      resetSessionId(res.session.session_id);
+    }
+    return res;
   },
 
   /**
@@ -99,14 +142,14 @@ export const api = {
   },
 
   /**
-   * All manor room locations and hotspots
+   * All locations and hotspots for active case
    */
   async getLocations() {
     return fetchApi('/locations');
   },
 
   /**
-   * All forensic evidence items
+   * All forensic evidence items for active case
    */
   async getEvidence() {
     return fetchApi('/evidence');
@@ -126,7 +169,7 @@ export const api = {
   },
 
   /**
-   * Interrogate a suspect via xAI Grok
+   * Interrogate a suspect via AI or procedural dialogue engine
    */
   async interrogate({ characterId, question, stress, conversationHistory, presentedClueId }) {
     return fetchApi('/interrogate', {
@@ -142,7 +185,7 @@ export const api = {
   },
 
   /**
-   * Submit formal accusation
+   * Submit formal accusation to solve case
    */
   async submitAccusation({ suspectId, motive, evidenceId }) {
     return fetchApi('/accuse', {
@@ -156,12 +199,22 @@ export const api = {
   },
 
   /**
-   * Reset game state for the active player session
+   * Retrieve full revealed solution after case is finished
+   */
+  async getSolution() {
+    return fetchApi('/case/solution');
+  },
+
+  /**
+   * Reset game state for active case session
    */
   async resetGame() {
     const res = await fetchApi('/reset-game', {
       method: 'POST',
     });
+    if (res?.case_id) {
+      setCaseId(res.case_id);
+    }
     if (res?.session_id) {
       resetSessionId(res.session_id);
     }

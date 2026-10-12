@@ -30,10 +30,13 @@ const MOTIVES = [
 export function AccusationModal({
   suspects = [],
   discoveredClues = [],
+  motives: propMotives = [],
+  victimName = "",
   onClose,
   onSubmitAccusation,
   isLoading = false,
 }) {
+  const motivesList = propMotives && propMotives.length > 0 ? propMotives : MOTIVES;
   const [selectedSuspectId, setSelectedSuspectId] = useState("");
   const [selectedMotive, setSelectedMotive] = useState("");
   const [selectedEvidenceId, setSelectedEvidenceId] = useState("");
@@ -86,7 +89,7 @@ export function AccusationModal({
           {/* Section 1: Choose the Murderer */}
           <div>
             <label className="block text-xs font-mono uppercase tracking-wider text-neutral-400 mb-3 font-bold">
-              1. Who Murdered Arthur Vance?
+              1. Who Murdered {victimName || "the Victim"}?
             </label>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
               {suspects.map((s) => {
@@ -102,7 +105,7 @@ export function AccusationModal({
                         : "bg-neutral-950 border-neutral-800 hover:border-neutral-700 text-neutral-300"
                     }`}
                   >
-                    <CharacterPortrait suspectId={s.id} size="sm" />
+                    <CharacterPortrait suspectId={s.id} portraitSvg={s.portraitSvg} size="sm" />
                     <div>
                       <div className="font-cinzel font-bold text-xs text-neutral-100">
                         {s.name}
@@ -123,7 +126,7 @@ export function AccusationModal({
               2. What Was the True Motive?
             </label>
             <div className="space-y-2">
-              {MOTIVES.map((m) => {
+              {motivesList.map((m) => {
                 const isSelected = selectedMotive === m.id;
                 return (
                   <button

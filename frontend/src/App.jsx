@@ -14,10 +14,13 @@ import { AccusationModal } from "./components/AccusationModal";
 import { EndingScreen } from "./components/EndingScreen";
 import { IntroScreen } from "./components/IntroScreen";
 import { HotspotModal } from "./components/HotspotModal";
-import { Sparkles, AlertCircle } from "lucide-react";
+import { Sparkles, Dices, AlertCircle, Loader2 } from "lucide-react";
 
 export function App() {
   const [screen, setScreen] = useState("intro"); // "intro" | "investigation" | "ending"
+  const [caseId, setCaseId] = useState("");
+  const [story, setStory] = useState(null);
+  const [motives, setMotives] = useState([]);
   const [locations, setLocations] = useState(INITIAL_LOCATIONS);
   const [currentLocationId, setCurrentLocationId] = useState("entrance");
   const [suspects, setSuspects] = useState(INITIAL_SUSPECTS);
@@ -26,26 +29,11 @@ export function App() {
   const [inspectedHotspotIds, setInspectedHotspotIds] = useState([]);
   
   // Stress & psychology per suspect
-  const [characterStressMap, setCharacterStressMap] = useState({
-    sarah: 25,
-    daniel: 35,
-    michael: 45,
-    victoria: 15,
-  });
-  const [characterStatesMap, setCharacterStatesMap] = useState({
-    sarah: "composed",
-    daniel: "composed",
-    michael: "guarded",
-    victoria: "composed",
-  });
+  const [characterStressMap, setCharacterStressMap] = useState({});
+  const [characterStatesMap, setCharacterStatesMap] = useState({});
 
   // Conversation history per suspect
-  const [dialogueHistories, setDialogueHistories] = useState({
-    sarah: [],
-    daniel: [],
-    michael: [],
-    victoria: [],
-  });
+  const [dialogueHistories, setDialogueHistories] = useState({});
 
   // Active UI Modals
   const [activeInterrogationSuspect, setActiveInterrogationSuspect] = useState(null);
@@ -59,8 +47,16 @@ export function App() {
   const [aiProvider, setAiProvider] = useState("AI");
   const [grokModel, setGrokModel] = useState("grok-2-latest");
   const [isLoading, setIsLoading] = useState(false);
+  const [isGeneratingCase, setIsGeneratingCase] = useState(false);
   const [bannerNotice, setBannerNotice] = useState(null);
   const [aiErrorNotice, setAiErrorNotice] = useState(null);
+
+  const showNotification = (msg) => {
+    setBannerNotice(msg);
+    setTimeout(() => {
+      setBannerNotice(null);
+    }, 4500);
+  };
 
   // Sync with Flask backend on mount
   useEffect(() => {
@@ -68,18 +64,23 @@ export function App() {
       try {
         const data = await api.getGame();
         if (data) {
+          if (data.case_id) setCaseId(data.case_id);
+          if (data.story) setStory(data.story);
+          if (data.motives) setMotives(data.motives);
           if (data.locations) setLocations(data.locations);
           if (data.suspects) {
             setSuspects(data.suspects);
-            // Populate initial stress & states from server
             const stressInit = {};
             const stateInit = {};
+            const dialogueInit = {};
             data.suspects.forEach(s => {
-              stressInit[s.id] = s.currentStress ?? s.stressBase;
+              stressInit[s.id] = s.currentStress ?? s.stressBase ?? 30;
               stateInit[s.id] = s.psychologicalState ?? "composed";
+              dialogueInit[s.id] = [];
             });
-            setCharacterStressMap(prev => ({ ...prev, ...stressInit }));
-            setCharacterStatesMap(prev => ({ ...prev, ...stateInit }));
+            setCharacterStressMap(stressInit);
+            setCharacterStatesMap(stateInit);
+            setDialogueHistories(dialogueInit);
           }
           if (data.clues) setAllClues(data.clues);
           if (data.session) {
@@ -109,11 +110,55 @@ export function App() {
     loadGameMetadata();
   }, []);
 
-  const showNotification = (msg) => {
-    setBannerNotice(msg);
-    setTimeout(() => {
-      setBannerNotice(null);
-    }, 4500);
+  // Generate a brand-new murder mystery
+  const handleStartNewCase = async (options = {}) => {
+    try {
+      setIsGeneratingCase(true);
+      setIsLoading(true);
+      const data = await api.newCase(options);
+      if (data && data.success) {
+        setCaseId(data.case_id);
+        if (data.story) setStory(data.story);
+        if (data.locations && data.locations.length > 0) {
+          setLocations(data.locations);
+          setCurrentLocationId(data.locations[0].id);
+        }
+        if (data.suspects) {
+          setSuspects(data.suspects);
+          const stressInit = {};
+          const stateInit = {};
+          const dialogueInit = {};
+          data.suspects.forEach(s => {
+            stressInit[s.id] = s.currentStress ?? s.stressBase ?? 30;
+            stateInit[s.id] = s.psychologicalState ?? "composed";
+            dialogueInit[s.id] = [];
+          });
+          setCharacterStressMap(stressInit);
+          setCharacterStatesMap(stateInit);
+          setDialogueHistories(dialogueInit);
+        }
+        if (data.clues) setAllClues(data.clues);
+        if (data.motives) setMotives(data.motives);
+        if (data.aiProvider) setAiProvider(data.aiProvider);
+
+        // Reset progression
+        setDiscoveredClueIds([]);
+        setInspectedHotspotIds([]);
+        setActiveInterrogationSuspect(null);
+        setActiveModal("none");
+        setSelectedHotspotData(null);
+        setAccusationResult(null);
+        setAiErrorNotice(null);
+
+        showNotification(`New Case Generated: ${data.story?.title || "New Mystery"}`);
+      }
+    } catch (err) {
+      console.error("Failed to generate new case:", err);
+      showNotification("Failed to generate case from server. Using current case.");
+    } finally {
+      setIsGeneratingCase(false);
+      setIsLoading(false);
+    }
   };
 
   const currentLocation = locations.find((l) => l.id === currentLocationId) || locations[0];
@@ -144,13 +189,14 @@ export function App() {
       setInspectedHotspotIds((prev) => [...prev, hotspot.id]);
     }
 
-    // Inform backend of evidence collection
+    // Inform Flask backend
     try {
-      await api.collectEvidence(hotspot.id, clueObj?.id);
+      await api.collectEvidence(hotspot.id, hotspot.clueId);
     } catch (err) {
-      console.warn("Evidence tracking sync with server failed:", err);
+      console.warn("Backend collectEvidence sync warning:", err);
     }
 
+    // Open detailed inspection modal
     setSelectedHotspotData({
       hotspot,
       clue: clueObj,
@@ -159,110 +205,111 @@ export function App() {
     setActiveModal("hotspot");
   };
 
-  // Interrogate Suspect
+  // Start Interrogation
   const handleStartInterrogation = (suspect) => {
     setActiveInterrogationSuspect(suspect);
-    setAiErrorNotice(null);
   };
 
-  const handleSendMessage = async (question, presentedClueId) => {
-    if (!activeInterrogationSuspect || isLoading) return;
-    setIsLoading(true);
-    setAiErrorNotice(null);
+  // Submit Detective Interrogation Prompt
+  const handleSendMessage = async (userQuestion, presentedClueId) => {
+    if (!activeInterrogationSuspect || !userQuestion.trim()) return;
 
     const suspectId = activeInterrogationSuspect.id;
-    const currentStress = characterStressMap[suspectId] ?? activeInterrogationSuspect.stressBase;
-    const presentedClue = presentedClueId ? allClues.find((c) => c.id === presentedClueId) : undefined;
+    const currentStress = characterStressMap[suspectId] ?? activeInterrogationSuspect.stressBase ?? 30;
+
+    const presentedClue = presentedClueId 
+      ? allClues.find(c => c.id === presentedClueId) 
+      : null;
 
     const detectiveMsg = {
       id: `det_${Date.now()}`,
       sender: "detective",
-      text: question,
-      timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
-      cluePresentedName: presentedClue?.name,
+      text: userQuestion,
+      timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+      presentedClueName: presentedClue?.name,
     };
 
-    // Update dialogue history optimistically
     setDialogueHistories((prev) => ({
       ...prev,
       [suspectId]: [...(prev[suspectId] || []), detectiveMsg],
     }));
 
+    setIsLoading(true);
+    setAiErrorNotice(null);
+
     try {
-      const data = await api.interrogate({
+      const response = await api.interrogate({
         characterId: suspectId,
-        question,
+        question: userQuestion,
         stress: currentStress,
-        conversationHistory: (dialogueHistories[suspectId] || []).map((m) => ({
-          sender: m.sender,
-          text: m.text,
-        })),
-        presentedClueId,
+        conversationHistory: dialogueHistories[suspectId] || [],
+        presentedClueId: presentedClueId,
       });
 
-      const suspectMsg = {
-        id: `susp_${Date.now()}`,
-        sender: "suspect",
-        text: data.response,
-        timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
-        stressDelta: data.stress_change,
-        contradictionExposed: data.contradiction_exposed,
-        aiSource: data.ai_source,
-      };
+      if (response) {
+        const suspectMsg = {
+          id: `susp_${Date.now()}`,
+          sender: "suspect",
+          text: response.response,
+          timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+          contradictionExposed: response.contradiction_exposed,
+          aiSource: response.ai_source,
+        };
 
-      setDialogueHistories((prev) => ({
-        ...prev,
-        [suspectId]: [...(prev[suspectId] || []), suspectMsg],
-      }));
+        setDialogueHistories((prev) => ({
+          ...prev,
+          [suspectId]: [...(prev[suspectId] || []), suspectMsg],
+        }));
 
-      setCharacterStressMap((prev) => ({
-        ...prev,
-        [suspectId]: data.new_stress,
-      }));
+        if (typeof response.new_stress === "number") {
+          setCharacterStressMap((prev) => ({
+            ...prev,
+            [suspectId]: response.new_stress,
+          }));
+        }
 
-      setCharacterStatesMap((prev) => ({
-        ...prev,
-        [suspectId]: data.psychological_state,
-      }));
+        if (response.psychological_state) {
+          setCharacterStatesMap((prev) => ({
+            ...prev,
+            [suspectId]: response.psychological_state,
+          }));
+        }
 
-      if (data.contradiction_exposed) {
-        showNotification(`Contradiction Exposed! ${activeInterrogationSuspect.name}'s stress jumped.`);
-      }
+        if (response.contradiction_exposed) {
+          showNotification(`CRITICAL CONTRADICTION EXPOSED: ${activeInterrogationSuspect.name}'s alibi has broken!`);
+        }
 
-      // Check if AI had an error notice
-      if (data.ai_error) {
-        setAiErrorNotice(`xAI Grok notice: ${data.ai_error}`);
+        if (response.ai_error && response.ai_source !== "ai" && response.ai_source !== "grok") {
+          setAiErrorNotice(response.ai_error);
+        }
       }
     } catch (err) {
-      console.error("Interrogation error:", err);
-      const errMsg = err?.message || "Failed to communicate with suspect.";
-      setAiErrorNotice(`AI Request Error: ${errMsg}`);
-      showNotification(`Interrogation Error: ${errMsg}`);
-
-      // Fallback message
+      console.error("Interrogation API error:", err);
       const fallbackMsg = {
-        id: `susp_err_${Date.now()}`,
+        id: `susp_${Date.now()}`,
         sender: "suspect",
-        text: "I... I have nothing more to say to that. You're wasting precious time badgering me.",
-        timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
-        aiSource: "fallback",
+        text: "I... I have nothing further to add to that, Detective. Present real evidence or speak with my attorney.",
+        timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+        aiSource: "client_fallback",
       };
+
       setDialogueHistories((prev) => ({
         ...prev,
         [suspectId]: [...(prev[suspectId] || []), fallbackMsg],
       }));
+      setAiErrorNotice("AI service unavailable. Scripted dialogue engine engaged.");
     } finally {
       setIsLoading(false);
     }
   };
 
-  // Formal Accusation
-  const handleSubmitAccusation = async (suspectId, motive, evidenceId) => {
+  // Submit Accusation to Flask
+  const handleSubmitAccusation = async (suspectId, motiveId, evidenceId) => {
     setIsLoading(true);
     try {
       const outcome = await api.submitAccusation({
         suspectId,
-        motive,
+        motive: motiveId,
         evidenceId,
       });
 
@@ -278,49 +325,26 @@ export function App() {
   };
 
   const handleRestartGame = async () => {
-    try {
-      await api.resetGame();
-    } catch (err) {
-      console.warn("Reset call to server failed, proceeding client-side:", err);
-    }
-
-    setDiscoveredClueIds([]);
-    setInspectedHotspotIds([]);
-    setCurrentLocationId("entrance");
-    setActiveInterrogationSuspect(null);
-    setActiveModal("none");
-    setAccusationResult(null);
-    setAiErrorNotice(null);
-    setCharacterStressMap({
-      sarah: 25,
-      daniel: 35,
-      michael: 45,
-      victoria: 15,
-    });
-    setCharacterStatesMap({
-      sarah: "composed",
-      daniel: "composed",
-      michael: "guarded",
-      victoria: "composed",
-    });
-    setDialogueHistories({
-      sarah: [],
-      daniel: [],
-      michael: [],
-      victoria: [],
-    });
+    await handleStartNewCase();
     setScreen("intro");
   };
 
+  // Screen 1: Intro Briefing
   if (screen === "intro") {
     return (
       <IntroScreen
+        story={story}
+        suspects={suspects}
         onStartInvestigation={() => setScreen("investigation")}
+        onGenerateNewCase={() => handleStartNewCase()}
+        isGeneratingCase={isGeneratingCase}
         hasGrokKey={hasGrokKey}
+        aiProvider={aiProvider}
       />
     );
   }
 
+  // Screen 2: Case Resolution
   if (screen === "ending" && accusationResult) {
     return (
       <EndingScreen
@@ -334,8 +358,28 @@ export function App() {
     );
   }
 
+  // Screen 3: Main Investigation Screen
   return (
     <div className="min-h-screen bg-neutral-950 text-neutral-100 flex flex-col antialiased">
+      {/* Dynamic Case Generation Modal Overlay */}
+      {isGeneratingCase && (
+        <div className="fixed inset-0 z-50 bg-neutral-950/95 backdrop-blur-md flex flex-col items-center justify-center p-4 text-center animate-in fade-in duration-200">
+          <div className="p-4 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-500 mb-4 animate-bounce">
+            <Dices className="w-8 h-8" />
+          </div>
+          <h2 className="font-cinzel text-xl sm:text-2xl text-neutral-100 font-bold tracking-wider">
+            ARCHITECTING NEW MURDER MYSTERY...
+          </h2>
+          <p className="text-xs font-mono text-neutral-400 mt-2 max-w-md">
+            Selecting a fresh victim and killer, calculating secret movements, seeding physical forensics, and establishing timeline contradictions.
+          </p>
+          <div className="mt-4 flex items-center gap-2 text-xs font-mono text-amber-400">
+            <Loader2 className="w-4 h-4 animate-spin" />
+            <span>Consulting case records...</span>
+          </div>
+        </div>
+      )}
+
       {/* Top Header */}
       <Header
         discoveredCluesCount={discoveredClues.length}
@@ -343,10 +387,13 @@ export function App() {
         onOpenDossier={() => setActiveModal("dossier")}
         onOpenSuspects={() => setActiveModal("suspects")}
         onOpenAccusation={() => setActiveModal("accuse")}
+        onNewCase={() => handleStartNewCase()}
         isAudioPlaying={isAudioPlaying}
         onToggleAudio={handleToggleAudio}
         hasGrokKey={hasGrokKey}
         aiProvider={aiProvider}
+        story={story}
+        isGeneratingCase={isGeneratingCase}
       />
 
       {/* Location Navigation Floorplan */}
@@ -388,7 +435,7 @@ export function App() {
           <div className="animate-in fade-in slide-in-from-bottom-4 duration-300">
             <DialogueBox
               suspect={activeInterrogationSuspect}
-              stress={characterStressMap[activeInterrogationSuspect.id] ?? activeInterrogationSuspect.stressBase}
+              stress={characterStressMap[activeInterrogationSuspect.id] ?? activeInterrogationSuspect.stressBase ?? 30}
               psychologicalState={characterStatesMap[activeInterrogationSuspect.id] ?? "composed"}
               dialogueHistory={dialogueHistories[activeInterrogationSuspect.id] || []}
               discoveredClues={discoveredClues}
@@ -406,7 +453,7 @@ export function App() {
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-500" />
             <span>
-              Investigation Active: Inspect rooms for forensic clues, then confront the 4 suspects.
+              Active Case: {story?.caseName || "The Investigation"}. Inspect rooms for forensic clues, then confront the 4 suspects.
             </span>
           </div>
           <div className="flex items-center gap-4">
@@ -449,6 +496,8 @@ export function App() {
         <AccusationModal
           suspects={suspects}
           discoveredClues={discoveredClues}
+          motives={motives}
+          victimName={story?.victim?.name}
           onClose={() => setActiveModal("none")}
           onSubmitAccusation={handleSubmitAccusation}
           isLoading={isLoading}

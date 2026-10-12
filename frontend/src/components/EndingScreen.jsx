@@ -76,12 +76,15 @@ export function EndingScreen({
             <div className="md:col-span-1 space-y-4 border-b md:border-b-0 md:border-r border-neutral-300 pr-0 md:pr-6">
               <div className="p-3 bg-[#e8e2cd] rounded-xl border border-neutral-400 flex flex-col items-center text-center">
                 <CharacterPortrait
-                  suspectId={result.correct ? "daniel" : "victim"}
+                  suspectId={result.correct ? (result.killerId || result.suspectId) : "victim"}
+                  portraitSvg={result.correct ? (result.killerPortrait || result.suspectId) : "victim"}
                   size="xl"
                   className="shadow-lg border-2 border-neutral-800"
                 />
-                <span className="font-cinzel font-bold text-xs mt-2 text-neutral-900">
-                  {result.correct ? "DANIEL STERLING (ARRESTED)" : "COLD CASE DOSSIER"}
+                <span className="font-cinzel font-bold text-xs mt-2 text-neutral-900 truncate max-w-[200px]">
+                  {result.correct 
+                    ? `${(result.killerName || result.suspect || 'CULPRIT').toUpperCase()} (ARRESTED)` 
+                    : "COLD CASE DOSSIER"}
                 </span>
                 <span className="text-[10px] font-mono text-neutral-600">
                   Official Police Blotter

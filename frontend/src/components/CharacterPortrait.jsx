@@ -2,6 +2,8 @@ import React from "react";
 
 export function CharacterPortrait({
   suspectId,
+  portraitSvg,
+  victimName,
   className = "",
   size = 'md',
   stressLevel = 0,
@@ -16,9 +18,12 @@ export function CharacterPortrait({
   const isNervous = stressLevel > 60;
   const isCracking = stressLevel > 85;
 
+  const effectiveId = (portraitSvg || suspectId || "").toLowerCase();
+
   const renderSvg = () => {
-    switch (suspectId) {
+    switch (effectiveId) {
       case "sarah":
+      case "daughter":
         return (
           <svg viewBox="0 0 160 160" className="w-full h-full drop-shadow-md">
             <defs>
@@ -67,6 +72,7 @@ export function CharacterPortrait({
         );
 
       case "daniel":
+      case "partner":
         return (
           <svg viewBox="0 0 160 160" className="w-full h-full drop-shadow-md">
             <defs>
@@ -117,6 +123,7 @@ export function CharacterPortrait({
         );
 
       case "michael":
+      case "caretaker":
         return (
           <svg viewBox="0 0 160 160" className="w-full h-full drop-shadow-md">
             <defs>
@@ -157,6 +164,7 @@ export function CharacterPortrait({
         );
 
       case "victoria":
+      case "secretary":
         return (
           <svg viewBox="0 0 160 160" className="w-full h-full drop-shadow-md">
             <defs>
@@ -221,8 +229,8 @@ export function CharacterPortrait({
             />
             <line x1="72" y1="88" x2="72" y2="100" stroke="#e4e4e7" strokeWidth="2" strokeDasharray="4,3" />
             <line x1="88" y1="88" x2="88" y2="100" stroke="#e4e4e7" strokeWidth="2" strokeDasharray="4,3" />
-            <text x="80" y="152" fill="#a1a1aa" fontSize="11" textAnchor="middle" fontFamily="monospace">
-              ARTHUR VANCE (DEC.)
+            <text x="80" y="152" fill="#a1a1aa" fontSize="10" textAnchor="middle" fontFamily="monospace">
+              {victimName ? `${victimName.toUpperCase()} (DEC.)` : "VICTIM (DEC.)"}
             </text>
           </svg>
         );
