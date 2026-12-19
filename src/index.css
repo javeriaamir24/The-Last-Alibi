@@ -1,17 +1,161 @@
 @import "tailwindcss";
 
 @theme {
-  --font-cinzel: 'Cinzel', serif;
-  --font-editorial: 'Newsreader', Georgia, serif;
-  --font-typewriter: 'Special Elite', monospace;
-  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 }
 
-/* Hide scrollbar for clean UI navigation carousels */
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: #08090b;
+    color: #f3efe6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Custom magnifying glass investigation cursor for crime scene stage */
+.cursor-investigate {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='12' cy='12' r='8' fill='rgba(11,12,14,0.65)' stroke='%23d4a853' stroke-width='2'/%3E%3Cpath d='M18 18L25 25' stroke='%23d4a853' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='10' cy='10' r='2.5' fill='rgba(243,239,230,0.35)'/%3E%3C/svg%3E") 12 12, zoom-in;
+}
+
+/* Film grain & tactile vintage texture */
+.noir-film-grain {
+  background-image: radial-gradient(rgba(243, 239, 230, 0.045) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.noir-paper-texture {
+  background-image:
+    radial-gradient(rgba(23, 22, 20, 0.05) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 250, 238, 0.28), rgba(212, 198, 170, 0.16));
+  background-size: 16px 16px, 100% 100%;
+}
+
+/* GPU-composited noir rain streaks */
+@keyframes noirRainFall {
+  0% {
+    transform: translate3d(0, -10%, 0);
+  }
+  100% {
+    transform: translate3d(-4%, 10%, 0);
+  }
+}
+
+.noir-rain-layer {
+  background-image: repeating-linear-gradient(
+    102deg,
+    transparent,
+    transparent 34px,
+    rgba(210, 220, 235, 0.055) 34px,
+    rgba(210, 220, 235, 0.055) 35px
+  );
+  background-size: 260px 260px;
+  animation: noirRainFall 1.35s linear infinite;
+  will-change: transform;
+}
+
+/* Slow drifting nocturnal fog */
+@keyframes noirFogDrift {
+  0% {
+    transform: translate3d(-4%, 0, 0) scale(1.04);
+    opacity: 0.24;
+  }
+  50% {
+    transform: translate3d(4%, -1.5%, 0) scale(1.08);
+    opacity: 0.38;
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1.04);
+    opacity: 0.24;
+  }
+}
+
+.noir-fog-layer {
+  background:
+    radial-gradient(circle at 22% 70%, rgba(161, 158, 150, 0.14), transparent 52%),
+    radial-gradient(circle at 78% 28%, rgba(159, 43, 43, 0.12), transparent 50%),
+    radial-gradient(circle at 50% 85%, rgba(212, 168, 83, 0.08), transparent 55%);
+  animation: noirFogDrift 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Subtle flickering warm tungsten lamp halo */
+@keyframes lampPulse {
+  0%, 100% {
+    opacity: 0.86;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.noir-lamp-pulse {
+  animation: lampPulse 5s ease-in-out infinite;
+}
+
+/* Hotspot beacon halo */
+@keyframes hotspotBeacon {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.noir-hotspot-ring {
+  animation: hotspotBeacon 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-noir-enter {
+  animation: subtleFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-noir-enter,
+  .noir-rain-layer,
+  .noir-fog-layer,
+  .noir-lamp-pulse,
+  .noir-hotspot-ring {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
 }

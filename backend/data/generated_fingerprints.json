@@ -1,0 +1,330 @@
+[
+  {
+    "case_id": "case_ai_ea1db261_1797698932",
+    "title": "The Ashworth Gallery Murder",
+    "hash": "cdb377a7dac0f4b3",
+    "setting": "museum",
+    "victim_occupation": "museum curator",
+    "motive": "provenance forgery",
+    "mystery_type": "locked_room_mystery",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "personal"
+    ],
+    "suspect_roles": [
+      "archivist",
+      "conservator",
+      "donor",
+      "night guard"
+    ],
+    "timeline_len": 4
+  },
+  {
+    "case_id": "case_ai_5f61fafa_1797704589",
+    "title": "The Ashworth Lock",
+    "hash": "7ffc6b3d424b8cfc",
+    "setting": "museum",
+    "victim_occupation": "museum curator",
+    "motive": "betrayal",
+    "mystery_type": "locked_room_mystery",
+    "evidence_categories": [
+      "documentary",
+      "forensic"
+    ],
+    "suspect_roles": [
+      "assistant curator",
+      "donor relations manager",
+      "head of security",
+      "restoration specialist"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_394842b6_1797704619",
+    "title": "The Study Murder",
+    "hash": "154990be1d86611b",
+    "setting": "hotel",
+    "victim_occupation": "renowned novelist",
+    "motive": "jealousy",
+    "mystery_type": "conflicting_alibis",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "head housekeeper",
+      "hotel guest",
+      "publisher",
+      "young writer"
+    ],
+    "timeline_len": 7
+  },
+  {
+    "case_id": "case_ai_cee75ca9_1797704655",
+    "title": "The Alderidge Archive Murder",
+    "hash": "d271b07f6927fb79",
+    "setting": "university",
+    "victim_occupation": "head of historical manuscripts",
+    "motive": "family conflict",
+    "mystery_type": "missing_evidence",
+    "evidence_categories": [
+      "documentary",
+      "forensic"
+    ],
+    "suspect_roles": [
+      "assistant curator",
+      "external conservator",
+      "graduate student",
+      "university librarian",
+      "visiting historian"
+    ],
+    "timeline_len": 6
+  },
+  {
+    "case_id": "case_ai_1b339c9b_1797704682",
+    "title": "Midnight in the Study",
+    "hash": "f8fd50af694334ed",
+    "setting": "cruise_ship",
+    "victim_occupation": "shipping magnate",
+    "motive": "hidden relationship exposure",
+    "mystery_type": "false_identity",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "red herring"
+    ],
+    "suspect_roles": [
+      "cabin stewardess",
+      "chief engineer",
+      "first officer",
+      "ship's doctor",
+      "victim\u2019s sister"
+    ],
+    "timeline_len": 6
+  },
+  {
+    "case_id": "case_ai_81fdaf4a_1797704707",
+    "title": "The Meridian Ledger Murder",
+    "hash": "bbcbd0a6cbfd3c1c",
+    "setting": "office_building",
+    "victim_occupation": "senior partner, whitmore & co.",
+    "motive": "professional rivalry",
+    "mystery_type": "hidden_relationships",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "executive assistant",
+      "head of risk management",
+      "it systems manager",
+      "junior partner",
+      "legal counsel",
+      "senior accountant"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_bbd0999b_1797704741",
+    "title": "Moorland Murder",
+    "hash": "c0d5cd179e965e80",
+    "setting": "remote_village",
+    "victim_occupation": "estate manager",
+    "motive": "betrayal",
+    "mystery_type": "contradictory_timelines",
+    "evidence_categories": [
+      "documentary",
+      "forensic"
+    ],
+    "suspect_roles": [
+      "guest writer",
+      "innkeeper",
+      "local historian",
+      "maid",
+      "police constable (visiting)",
+      "traveling salesman"
+    ],
+    "timeline_len": 8
+  },
+  {
+    "case_id": "case_ai_3d482acd_1797704747",
+    "title": "case_ai_3d482acd_1797704747",
+    "hash": "491418d5818d5f86",
+    "setting": "mansion",
+    "victim_occupation": "estate matriarch",
+    "motive": "blackmail",
+    "mystery_type": "locked_room_mystery",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical",
+      "scene"
+    ],
+    "suspect_roles": [
+      "blackthorne's estranged nephew",
+      "gardener's apprentice",
+      "head housekeeper",
+      "local solicitor"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_bd69f5f8_1797704783",
+    "title": "case_ai_bd69f5f8_1797704783",
+    "hash": "56ccf1543443197d",
+    "setting": "historical_property",
+    "victim_occupation": "estate steward",
+    "motive": "blackmail",
+    "mystery_type": "conflicting_alibis",
+    "evidence_categories": [
+      "document",
+      "environmental",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "chapel choir singer",
+      "chef\u2019s assistant",
+      "head gardener",
+      "senior librarian"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_04e78af9_1797704811",
+    "title": "case_ai_04e78af9_1797704811",
+    "hash": "1cb536b3c8d9318f",
+    "setting": "private_estate",
+    "victim_occupation": "renowned forensic illustrator",
+    "motive": "blackmail",
+    "mystery_type": "multiple_misleading_suspects",
+    "evidence_categories": [
+      "document",
+      "environmental",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "estate caretaker",
+      "family lawyer",
+      "gardener",
+      "maid",
+      "neighbour, hobbyist artist"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_975a8d5c_1797704841",
+    "title": "case_ai_975a8d5c_1797704841",
+    "hash": "a3d9376d168917f9",
+    "setting": "museum",
+    "victim_occupation": "curator of antiquities",
+    "motive": "greed",
+    "mystery_type": "false_identity",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "caf\u00e9 owner",
+      "exhibit designer",
+      "museum guard",
+      "private collector",
+      "restoration specialist"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_d5b8e15c_1797704874",
+    "title": "case_ai_d5b8e15c_1797704874",
+    "hash": "4dcc708fcfa335dd",
+    "setting": "hotel",
+    "victim_occupation": "former railroad magnate",
+    "motive": "blackmail",
+    "mystery_type": "hidden_relationships",
+    "evidence_categories": [
+      "document",
+      "forensic",
+      "physical",
+      "trace"
+    ],
+    "suspect_roles": [
+      "barmaid",
+      "chef de cuisine",
+      "garden keeper",
+      "hotel concierge",
+      "private investigator",
+      "railroad clerk"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_55e33672_1797706586",
+    "title": "Moorland Murder",
+    "hash": "a2c0b4d0644d712f",
+    "setting": "remote_village",
+    "victim_occupation": "retired railway engineer",
+    "motive": "revenge",
+    "mystery_type": "locked_room_mystery",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical",
+      "red herring"
+    ],
+    "suspect_roles": [
+      "housekeeper",
+      "inn proprietor",
+      "local schoolteacher",
+      "traveling salesman"
+    ],
+    "timeline_len": 5
+  },
+  {
+    "case_id": "case_ai_19864c07_1797707258",
+    "title": "Ashworth Locked\u2011Room Murder",
+    "hash": "2336ab7cb45abbe7",
+    "setting": "museum",
+    "victim_occupation": "chief curator",
+    "motive": "financial dispute",
+    "mystery_type": "locked_room_mystery",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "physical"
+    ],
+    "suspect_roles": [
+      "museum accountant",
+      "night guard",
+      "senior conservator",
+      "visiting scholar"
+    ],
+    "timeline_len": 7
+  },
+  {
+    "case_id": "case_ai_770c6463_1797707383",
+    "title": "The Midnight Ledger",
+    "hash": "3c304a3f24cb78dd",
+    "setting": "cruise_ship",
+    "victim_occupation": "shipping magnate",
+    "motive": "hidden relationship revenge",
+    "mystery_type": "false_identity",
+    "evidence_categories": [
+      "documentary",
+      "forensic",
+      "testimonial"
+    ],
+    "suspect_roles": [
+      "chief cook",
+      "first officer",
+      "first-class passenger",
+      "ship's historian",
+      "ship's physician"
+    ],
+    "timeline_len": 4
+  }
+]

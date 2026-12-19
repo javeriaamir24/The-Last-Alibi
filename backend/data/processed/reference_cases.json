@@ -1,0 +1,2413 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "description": "Curated public-record criminal investigation dataset for structural mystery inspiration.",
+    "solved_murder_count": 32,
+    "other_investigation_count": 20,
+    "verified_count": 35,
+    "unverified_count": 17
+  },
+  "cases": [
+    {
+      "case_id": "RC001",
+      "dataset_category": "solved_murder",
+      "title": "Hawley Harvey Crippen Trial",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1910,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Convicted of murder in 1910 at the Old Bailey.",
+        "Wireless telegram led to detention aboard a transatlantic ship."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "toxicology",
+        "communications",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Inconsistent explanations given to acquaintances regarding the victim's absence."
+      ],
+      "investigative_discoveries": [
+        "Early transatlantic telegraph identification."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "communications_analysis",
+        "timeline_reconstruction",
+        "identity_verification",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "Combining a sudden disappearance with conflicting cover stories and an intercepted communication creates a classic escalating timeline.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Hawley_Harvey_Crippen",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1910 London investigation notable for the early use of wireless telegraphy to locate a fleeing suspect traveling under an alias."
+    },
+    {
+      "case_id": "RC002",
+      "dataset_category": "solved_murder",
+      "title": "Lindbergh Kidnapping Trial",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (New Jersey)",
+      "year": 1932,
+      "setting": "private_estate",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [
+        "Bruno Richard Hauptmann convicted in 1935.",
+        "Serial-tracked ransom bills entered circulation and led to arrest."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "financial_records",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Forensic comparison of ladder wood grain and marked currency."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "financial_audit",
+        "evidence_chain_analysis"
+      ],
+      "structural_lessons_for_fiction": "Linking physical craft trace evidence with serial-numbered financial paper trails anchors a fair-play mystery.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1932–1935 investigation combining traced ransom banknotes, forensic wood-grain matching on a homemade ladder, and handwriting comparisons."
+    },
+    {
+      "case_id": "RC003",
+      "dataset_category": "solved_murder",
+      "title": "George Joseph Smith (Brides in the Bath)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1915,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Convicted in 1915 of murder.",
+        "Each victim had recently executed financial or insurance arrangements."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "financial_records",
+        "autopsy_medical",
+        "circumstantial",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Cross-case comparison demonstrated improbability of coincidental accidents."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "financial_audit",
+        "motive_corroboration",
+        "alternative_theory_testing",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Pattern repetition across multiple incidents paired with sudden financial beneficiaries exposes staged accidents.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/George_Joseph_Smith",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1915 English murder trial that established the legal doctrine of chances by linking three suspiciously similar deaths tied to life insurance policies."
+    },
+    {
+      "case_id": "RC004",
+      "dataset_category": "solved_murder",
+      "title": "People v. Scott Peterson",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (California)",
+      "year": 2004,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Convicted of murder in 2004; death sentence later overturned while guilt verdict remained upheld."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "circumstantial",
+        "timeline",
+        "witness_testimony",
+        "digital_records"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Discrepancies between stated outing plans and contemporaneous observations."
+      ],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison",
+        "motive_corroboration"
+      ],
+      "structural_lessons_for_fiction": "An unusually specific alibi that conflicts with weather, travel duration, or independent sightings draws intense investigative scrutiny.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Scott_Peterson",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "2002–2004 California prosecution relying on circumstantial timeline checks, witness statements, and inconsistencies in claimed movements."
+    },
+    {
+      "case_id": "RC005",
+      "dataset_category": "solved_murder",
+      "title": "Murder of Meredith Kercher (Final Appeals)",
+      "source_type": "appellate_opinion",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "Italy",
+      "year": 2007,
+      "setting": "shared_residence",
+      "relationship_category": "roommates_acquaintances",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "shared_residence"
+      },
+      "verified_findings": [
+        "Rudy Guede convicted in fast-track proceedings.",
+        "Knox and Sollecito definitively acquitted in 2015 by the Supreme Court of Cassation."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Concerns over evidence contamination and investigative tunnel vision."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "evidence_chain_analysis",
+        "witness_credibility_review",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Illustrates how contaminated trace evidence and competing timelines can produce wrongful early conclusions—great for red herrings.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Meredith_Kercher",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Complex multi-trial Italian case where Rudy Guede was convicted while Amanda Knox and Raffaele Sollecito were definitively acquitted by Italy's Supreme Court in 2015 due to flawed forensic handling."
+    },
+    {
+      "case_id": "RC006",
+      "dataset_category": "solved_murder",
+      "title": "People v. O.J. Simpson (Criminal Acquittal)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "United States (California)",
+      "year": 1995,
+      "setting": "private_residence",
+      "relationship_category": "former_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Acquitted in 1995 criminal trial.",
+        "Found liable in a separate 1997 civil trial with a lower burden of proof."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "timeline",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Disputed chain of custody and cross-contamination arguments."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "evidence_chain_analysis",
+        "timeline_reconstruction",
+        "witness_credibility_review"
+      ],
+      "structural_lessons_for_fiction": "Even seemingly strong physical evidence loses credibility if collection procedures, timestamps, or chain of custody are questioned.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_trial_of_O._J._Simpson",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1995 criminal trial resulting in acquittal amid intense scrutiny of DNA chain-of-custody protocols, collection procedures, and timeline gaps."
+    },
+    {
+      "case_id": "RC007",
+      "dataset_category": "solved_murder",
+      "title": "Oscar Pistorius Trial and Appeal",
+      "source_type": "appellate_opinion",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "South Africa",
+      "year": 2014,
+      "setting": "private_estate",
+      "relationship_category": "romantic_partners",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [
+        "Initial culpable homicide verdict upgraded to murder by the Supreme Court of Appeal in 2015."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "physical_scene_analysis",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Disputed sequence of sounds and timing relative to neighbors' calls."
+      ],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "physical_scene_analysis",
+        "alternative_theory_testing",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "A closed-door room with competing accounts of sound timing creates a compelling forensic reconstruction puzzle.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Oscar_Pistorius",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "2014 South African trial evaluating self-defense claims against acoustic witness timing, ballistics trajectory, and restricted-room layout; upgraded to murder on appeal."
+    },
+    {
+      "case_id": "RC008",
+      "dataset_category": "solved_murder",
+      "title": "Trial of Alex Murdaugh (Overturned 2026)",
+      "source_type": "appellate_opinion",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "jurisdiction": "United States (South Carolina)",
+      "year": 2023,
+      "setting": "private_estate",
+      "relationship_category": "family_members",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [
+        "Convicted in 2023 on state murder charges.",
+        "Convictions overturned by the South Carolina Supreme Court in May 2026 due to jury interference."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "digital_records",
+        "financial_records",
+        "timeline",
+        "communications"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Smartphone media timestamps conflicted with initial statements about presence at the scene."
+      ],
+      "investigative_challenges": [
+        "Procedural jury interference nullified the initial conviction."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "digital_forensics",
+        "timeline_reconstruction",
+        "financial_audit",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "Timestamped ambient audio or phone activity metadata can silently break a claimed timeline alibi.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Alex_Murdaugh",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "2023 South Carolina murder trial centered heavily on smartphone video timestamps, vehicle telemetry, and financial misconduct allegations. Convictions were overturned in May 2026 due to jury interference."
+    },
+    {
+      "case_id": "RC009",
+      "dataset_category": "solved_murder",
+      "title": "Sam Sheppard Trial and Retrial",
+      "source_type": "appellate_opinion",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "United States (Ohio)",
+      "year": 1954,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "1954 conviction overturned by U.S. Supreme Court in 1966.",
+        "Acquitted on retrial in 1966."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "autopsy_medical",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [
+        "Alternative intruder theory raised at original trial and retrial."
+      ],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "alternative_theory_testing",
+        "witness_credibility_review"
+      ],
+      "structural_lessons_for_fiction": "Demonstrates the danger of jumping to the obvious domestic suspect without testing alternative entry theories.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Sam_Sheppard",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1954 Ohio trial whose conviction was overturned in Sheppard v. Maxwell due to prejudicial publicity; acquitted on retrial in 1966."
+    },
+    {
+      "case_id": "RC010",
+      "dataset_category": "solved_murder",
+      "title": "Lizzie Borden Trial",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "United States (Massachusetts)",
+      "year": 1893,
+      "setting": "private_residence",
+      "relationship_category": "family_members",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Acquitted by jury in June 1893."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "timeline",
+        "physical_trace",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Inconsistent remarks regarding presence inside the house and barn."
+      ],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [
+        "Definitive physical link tying any weapon cleanly to a single suspect."
+      ],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "The archetypal locked-house family mystery where opportunity, motive, and missing physical proof pull in different directions.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Lizzie_Borden",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1893 Massachusetts trial involving a tight household timeline, inheritance tensions, and conflicting testimony about movements inside an enclosed home."
+    },
+    {
+      "case_id": "RC011",
+      "dataset_category": "solved_murder",
+      "title": "Death of Caylee Anthony Trial",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "United States (Florida)",
+      "year": 2011,
+      "setting": "private_residence",
+      "relationship_category": "family_members",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Acquitted of first-degree murder in 2011; convicted on separate counts of providing false information to law enforcement."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "digital_records",
+        "circumstantial",
+        "autopsy_medical",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [
+        "Inconclusive forensic determination of exact cause of death."
+      ],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "statement_comparison",
+        "missing_evidence_analysis",
+        "digital_forensics"
+      ],
+      "structural_lessons_for_fiction": "Distinguishes proving deceptive behavior from proving the actual act—a key nuance for misleading suspects.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Death_of_Caylee_Anthony",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "2011 Florida trial ending in acquittal of first-degree murder because cause and manner of death could not be conclusively established despite false statements."
+    },
+    {
+      "case_id": "RC012",
+      "dataset_category": "solved_murder",
+      "title": "Dennis Rader (BTK) Investigation",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Kansas)",
+      "year": 2005,
+      "setting": "private_residence",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Pleaded guilty to ten counts of murder in 2005."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "digital_records",
+        "communications",
+        "forensic_dna",
+        "handwriting_document"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Embedded file metadata led directly to identification, confirmed via DNA."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "digital_forensics",
+        "communications_analysis",
+        "identity_verification"
+      ],
+      "structural_lessons_for_fiction": "Careless embedded metadata (initials, stamps, document properties) creates a sharp, earned 'aha' breakthrough.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Dennis_Rader",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Long-running Kansas investigation resolved in 2005 after document metadata on a floppy disk sent to media traced back to a specific organization and user."
+    },
+    {
+      "case_id": "RC013",
+      "dataset_category": "solved_murder",
+      "title": "Joseph James DeAngelo (Golden State Killer)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (California)",
+      "year": 2018,
+      "setting": "private_residence",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Pleaded guilty in 2020 to 13 murders and related charges."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "timeline",
+        "physical_trace"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Familial genealogy link bridged a 40-year evidence gap."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "identity_verification",
+        "relationship_mapping"
+      ],
+      "structural_lessons_for_fiction": "Family-tree and hidden-relationship mapping can uncover an overlooked suspect hiding in plain sight.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Joseph_James_DeAngelo",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Decades-old California cold case series solved in 2018 using investigative genetic genealogy to narrow family trees before confirming with a direct sample."
+    },
+    {
+      "case_id": "RC014",
+      "dataset_category": "solved_murder",
+      "title": "Murder of Michelle Martinko",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Iowa)",
+      "year": 1979,
+      "setting": "public_parking_lot",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "public_parking_lot"
+      },
+      "verified_findings": [
+        "Jerry Lynn Burns convicted of first-degree murder in 2020."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "identity_verification",
+        "evidence_chain_analysis"
+      ],
+      "structural_lessons_for_fiction": "Preserving seemingly secondary physical clues pays off once cross-referenced with new analytical methods.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Michelle_Martinko",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1979 Iowa cold case resolved nearly four decades later through preserved scene trace DNA and genetic genealogy leading to a 2020 conviction."
+    },
+    {
+      "case_id": "RC015",
+      "dataset_category": "solved_murder",
+      "title": "Red Barn Murder (Maria Marten)",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1827,
+      "setting": "rural_property",
+      "relationship_category": "romantic_partners",
+      "motive_category": "concealment_coverup",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "rural_property"
+      },
+      "verified_findings": [
+        "William Corder convicted of murder in 1828."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "communications",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Letters claiming the victim had relocated conflicted with known dates and handwriting."
+      ],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "statement_comparison",
+        "contradiction_detection",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "Fabricated letters meant to stall an investigation frequently contain small factual errors that unravel the story.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Red_Barn_Murder",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1827 English murder case where forged/misleading correspondence claimed the victim was alive elsewhere, raising suspicion until the scene was searched."
+    },
+    {
+      "case_id": "RC016",
+      "dataset_category": "solved_murder",
+      "title": "Murder of Sharon Tate Investigation",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (California)",
+      "year": 1969,
+      "setting": "private_estate",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "revenge_retaliation",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [
+        "Multiple conspirators convicted in 1971."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "ballistics",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "relationship_mapping",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Staged scene markings can act as deliberate misdirection meant to cast blame onto the wrong motive or faction.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Sharon_Tate",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1969 Los Angeles investigation initially slowed by misleading staged messages at the scene before witness cooperation linked a group conspiracy."
+    },
+    {
+      "case_id": "RC017",
+      "dataset_category": "solved_murder",
+      "title": "William Herbert Wallace Case (Overturned)",
+      "source_type": "appellate_opinion",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "jurisdiction": "United Kingdom",
+      "year": 1931,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Conviction quashed by the Court of Criminal Appeal in 1931."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "communications",
+        "timeline",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [
+        "True identity of the caller who sent the decoy message remains disputed."
+      ],
+      "investigation_patterns": [
+        "alibi_verification",
+        "timeline_reconstruction",
+        "restricted_access_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "The textbook false-errand / decoy phone call plot—ideal inspiration for locked-room and tight-alibi mysteries.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1931 Liverpool mystery where the husband was lured away to a nonexistent address by a phone message while his wife was killed; conviction famously quashed on appeal for insufficient evidence."
+    },
+    {
+      "case_id": "RC018",
+      "dataset_category": "solved_murder",
+      "title": "Sacco and Vanzetti Trial",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Massachusetts)",
+      "year": 1920,
+      "setting": "commercial_street",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "commercial_street"
+      },
+      "verified_findings": [
+        "Convicted in 1921; executed in 1927; 1977 proclamation acknowledged unfairness of the original trial."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Concerns over biased proceedings and unreliable witness identifications."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "evidence_chain_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Reminds mystery designers to separate genuine forensic certainty from biased assumptions about a suspect's background.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Sacco_and_Vanzetti",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1920 robbery-murder conviction widely studied for contested eyewitness reliability, disputed ballistics comparisons, and institutional bias."
+    },
+    {
+      "case_id": "RC019",
+      "dataset_category": "solved_murder",
+      "title": "Rubin 'Hurricane' Carter (Exoneration)",
+      "source_type": "appellate_opinion",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "jurisdiction": "United States (New Jersey)",
+      "year": 1966,
+      "setting": "public_venue",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "public_venue"
+      },
+      "verified_findings": [
+        "Federal court set aside convictions in 1985 due to constitutional violations including withheld exculpatory evidence."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "timeline",
+        "physical_trace"
+      ],
+      "witness_accounts": [],
+      "contradictions": [
+        "Shifting witness accounts over multiple years."
+      ],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "forensic_reexamination",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "Recanted testimony and withheld notes show why detectives must verify every witness claim independently.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Rubin_Carter",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1966 triple-homicide convictions overturned in federal court in 1985 after suppressed evidence and recanted eyewitness accounts undermined the prosecution."
+    },
+    {
+      "case_id": "RC020",
+      "dataset_category": "solved_murder",
+      "title": "Central Park Jogger Case (Vacated Convictions)",
+      "source_type": "appellate_opinion",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "jurisdiction": "United States (New York)",
+      "year": 1989,
+      "setting": "public_park",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "public_park"
+      },
+      "verified_findings": [
+        "All five convictions vacated in December 2002 after DNA matched Matias Reyes."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "witness_testimony",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "statement_comparison",
+        "evidence_chain_analysis"
+      ],
+      "structural_lessons_for_fiction": "False confessions under intense pressure can mislead an investigation unless corroborated by independent physical facts.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Central_Park_jogger_case",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1989 assault case where five convictions obtained through contested confessions were vacated in 2002 after DNA exclusively matched an independent confessor."
+    },
+    {
+      "case_id": "RC021",
+      "dataset_category": "solved_murder",
+      "title": "Murder of Hae Min Lee (Legal Proceedings)",
+      "source_type": "appellate_opinion",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Maryland)",
+      "year": 1999,
+      "setting": "public_school_area",
+      "relationship_category": "former_partners",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "public_school_area"
+      },
+      "verified_findings": [
+        "Adnan Syed convicted in 2000; subsequent appeals and vacatur proceedings generated extensive appellate litigation."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "digital_records",
+        "witness_testimony",
+        "timeline",
+        "communications"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "digital_forensics",
+        "timeline_reconstruction",
+        "witness_credibility_review",
+        "alibi_verification"
+      ],
+      "structural_lessons_for_fiction": "Illustrates how digital call logs must be interpreted carefully against technical caveats and corroborated by human timing.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Hae_Min_Lee",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1999 Baltimore homicide investigation that drew intense attention to cell-tower location reliability, witness timeline inconsistencies, and alibi verification."
+    },
+    {
+      "case_id": "RC022",
+      "dataset_category": "solved_murder",
+      "title": "Murder of Martha Moxley",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Connecticut)",
+      "year": 1975,
+      "setting": "private_estate",
+      "relationship_category": "neighbors_acquaintances",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [
+        "Michael Skakel convicted in 2002; conviction later vacated in 2013/2018 appellate rulings."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "physical_trace",
+        "timeline",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Passage of decades clouded witness memories and neighborhood accounts."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "statement_comparison",
+        "relationship_mapping"
+      ],
+      "structural_lessons_for_fiction": "Affluent enclosed communities where neighbors shelter competing alibis create rich multi-suspect dynamics.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Martha_Moxley",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1975 Connecticut neighborhood homicide revisited decades later with shifting witness statements and family alibi conflicts; initial conviction later vacated on appeal due to ineffective counsel before plea resolution."
+    },
+    {
+      "case_id": "RC023",
+      "dataset_category": "solved_murder",
+      "title": "People v. Scott & Laci — Maritime Search Pattern",
+      "source_type": "public_archive",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (California)",
+      "year": 2003,
+      "setting": "coastal_area",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "coastal_area"
+      },
+      "verified_findings": [
+        "Laci Peterson's remains recovered in April 2003 in San Francisco Bay."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "timeline",
+        "surveillance",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "alibi_verification",
+        "motive_corroboration"
+      ],
+      "structural_lessons_for_fiction": "Checking ordinary receipts and travel times often breaks an overly convenient solo alibi.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Laci_Peterson",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Public investigative record highlighting receipt verification, marine drift analysis, and scrutiny of claimed solo recreation alibis."
+    },
+    {
+      "case_id": "RC024",
+      "dataset_category": "solved_murder",
+      "title": "R v. Rouse (Blazing Car Case)",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1930,
+      "setting": "rural_road",
+      "relationship_category": "financial_insurance",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "rural_road"
+      },
+      "verified_findings": [
+        "Case widely cited in early 20th-century forensic pathology literature."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "autopsy_medical",
+        "financial_records",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [
+        "Mechanical inspection contradicted an accidental fire narrative."
+      ],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "identity_verification",
+        "financial_audit",
+        "physical_scene_analysis"
+      ],
+      "structural_lessons_for_fiction": "Staged death or false identity schemes often collapse when forensic inspection checks body/scene anomalies.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Classic 1930 English forensic case involving a staged vehicle fire intended to fake the suspect's death and collect insurance proceeds."
+    },
+    {
+      "case_id": "RC025",
+      "dataset_category": "solved_murder",
+      "title": "Buck Ruxton Jigsaw Investigation",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1935,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [
+        "Pioneered photographic superimposition in British criminal investigation."
+      ],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "autopsy_medical",
+        "physical_trace",
+        "handwriting_document",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "identity_verification",
+        "forensic_reexamination",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "A dated scrap of newspaper or receipt wrapping an item can pinpoint the earliest possible time of a crime.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1935 Scottish investigation famous for pioneering forensic facial superimposition and dating discarded wrappings (newspaper editions) to localize a crime timeline."
+    },
+    {
+      "case_id": "RC026",
+      "dataset_category": "solved_murder",
+      "title": "R v. Armstrong (Poisoned Chocolate Box)",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1922,
+      "setting": "private_estate",
+      "relationship_category": "professional_rivalry",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_estate"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "toxicology",
+        "financial_records",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "motive_corroboration",
+        "financial_audit",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "When a quiet poisoning is suspected, tracking who had access to the substance and a recurring motive unlocks the case.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1922 Welsh solicitor poisoning case where a second attempted poisoning exposed the pattern behind an earlier death previously ruled natural."
+    },
+    {
+      "case_id": "RC027",
+      "dataset_category": "solved_murder",
+      "title": "Emile Gourbin Dust Trace Analysis (Locard)",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "France",
+      "year": 1912,
+      "setting": "private_residence",
+      "relationship_category": "romantic_partners",
+      "motive_category": "jealousy_betrayal",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "timeline",
+        "alibi_verification"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "alibi_verification",
+        "contradiction_detection"
+      ],
+      "structural_lessons_for_fiction": "Every contact leaves a trace—subtle dust, fiber, wax, or clay quietly proves presence at a restricted location.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Early Lyon case cited for Edmond Locard's Exchange Principle: microscopic cosmetic dust transferred during contact contradicted a claimed alibi."
+    },
+    {
+      "case_id": "RC028",
+      "dataset_category": "solved_murder",
+      "title": "R v. Thorne (Chicken Farm Case)",
+      "source_type": "historical_legal_record",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1924,
+      "setting": "rural_property",
+      "relationship_category": "romantic_partners",
+      "motive_category": "concealment_coverup",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "rural_property"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "autopsy_medical",
+        "physical_scene_analysis",
+        "timeline",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "contradiction_detection",
+        "statement_comparison",
+        "physical_scene_analysis"
+      ],
+      "structural_lessons_for_fiction": "Staged suicide scenarios unravel when physical geometry contradicts the suspect's version of discovery.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1924 English case centered on distinguishing a staged suicide scene from homicide through medical and physical knot/position evidence."
+    },
+    {
+      "case_id": "RC029",
+      "dataset_category": "solved_murder",
+      "title": "People v. Richard Crafts (Circumstantial Homicide)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Connecticut)",
+      "year": 1989,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "financial_records",
+        "witness_testimony",
+        "physical_trace",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "financial_audit",
+        "missing_evidence_analysis",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Rental ledgers, purchase receipts, and unexplained equipment use establish a crime even without the primary artifact.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Notable no-body murder conviction built through rental receipts, neighbor sightings, and trace physical evidence."
+    },
+    {
+      "case_id": "RC030",
+      "dataset_category": "solved_murder",
+      "title": "State v. Drew Peterson (Pattern Statement Review)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United States (Illinois)",
+      "year": 2012,
+      "setting": "private_residence",
+      "relationship_category": "marital_spouse",
+      "motive_category": "domestic_conflict",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "circumstantial",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "statement_comparison",
+        "motive_corroboration"
+      ],
+      "structural_lessons_for_fiction": "Re-reading an earlier 'closed' accident file alongside current witness statements exposes hidden continuity.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Reopened investigation where a re-examination of an earlier death alongside prior statements and relationships led to conviction."
+    },
+    {
+      "case_id": "RC031",
+      "dataset_category": "solved_murder",
+      "title": "Case of Marie Besnard (Acquittal After Toxicology Review)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "jurisdiction": "France",
+      "year": 1961,
+      "setting": "rural_property",
+      "relationship_category": "family_members",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "rural_property"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "toxicology",
+        "financial_records",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "alternative_theory_testing",
+        "evidence_chain_analysis"
+      ],
+      "structural_lessons_for_fiction": "Demonstrates why detectives must verify whether a toxic/trace result could stem from environmental contamination rather than guilt.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Multi-year French poisoning trials ending in acquittal after independent experts challenged soil contamination assumptions in early toxicology tests."
+    },
+    {
+      "case_id": "RC032",
+      "dataset_category": "solved_murder",
+      "title": "R v. Podola (Memory Claim Review)",
+      "source_type": "court_judgment",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "jurisdiction": "United Kingdom",
+      "year": 1959,
+      "setting": "hotel",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "concealment_coverup",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "hotel"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "autopsy_medical",
+        "physical_trace"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "contradiction_detection"
+      ],
+      "structural_lessons_for_fiction": "A suspect feigning amnesia or shock during interrogation forces the detective to rely strictly on corroborating facts.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1959 London hotel shooting where medical and investigative review addressed claims of amnesia alongside physical trace linking the suspect."
+    },
+    {
+      "case_id": "RC033",
+      "dataset_category": "other_documented_investigation",
+      "title": "Hinterkaifeck Farmstead Murders",
+      "source_type": "historical_legal_record",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "Germany (Bavaria)",
+      "year": 1922,
+      "setting": "remote_farmstead",
+      "relationship_category": "household_neighbors",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "remote_farmstead"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [
+        "Lost or destroyed original wartime investigation files."
+      ],
+      "alternative_explanations": [],
+      "unresolved_questions": [
+        "Who occupied the farmstead in the days following the killings?",
+        "What was the origin of the reported attic footsteps?"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Unexplained entry clues and signs that someone lingered after the crime create immediate claustrophobic tension.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1922 unsolved Bavarian farmstead investigation marked by reports of footprints leading into the property without exit tracks, missing keys, and post-crime activity inside the house."
+    },
+    {
+      "case_id": "RC034",
+      "dataset_category": "other_documented_investigation",
+      "title": "Somerton Man (Tamam Shud Case)",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "jurisdiction": "Australia (South Australia)",
+      "year": 1948,
+      "setting": "coastal_beach",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "coastal_beach"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "communications",
+        "physical_trace",
+        "autopsy_medical"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [
+        "Exact cause of death remains unconfirmed.",
+        "Purpose and decoding of the handwritten cipher remain debated."
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "communications_analysis",
+        "forensic_reexamination",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "Removed labels, torn book scraps, and coded notes give a mystery immediate layered intrigue.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Somerton_Man",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1948 Adelaide case of an unidentified man found with removed clothing labels, a torn book phrase ('Tamám Shud'), and a cryptic letter-sequence code."
+    },
+    {
+      "case_id": "RC035",
+      "dataset_category": "other_documented_investigation",
+      "title": "D. B. Cooper Hijacking",
+      "source_type": "public_archive",
+      "case_status": "cold_case",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Pacific Northwest)",
+      "year": 1971,
+      "setting": "aircraft_transit",
+      "relationship_category": "stranger_opportunist",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "aircraft_transit"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "financial_records",
+        "witness_testimony",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [
+        "No definitive identification or confirmed fate of the suspect."
+      ],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "identity_verification",
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis"
+      ],
+      "structural_lessons_for_fiction": "Transit-setting mysteries with partial delayed evidence discoveries keep rival theories alive.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1971 unsolved aircraft hijacking where an individual used an alias, collected ransom currency, and vanished; a small packet of bills later washed ashore."
+    },
+    {
+      "case_id": "RC036",
+      "dataset_category": "other_documented_investigation",
+      "title": "Isabella Stewart Gardner Museum Theft",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Massachusetts)",
+      "year": 1990,
+      "setting": "museum",
+      "relationship_category": "unknown",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "museum"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "surveillance",
+        "timeline",
+        "witness_testimony",
+        "physical_trace"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [
+        "Current location of the missing artworks and exact inside-knowledge hypotheses remain unresolved."
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Disguised authority figures gaining voluntary entry to a secure museum is a brilliant blueprint for locked-building mysteries.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1990 Boston museum burglary by two individuals disguised as police officers; 13 major artworks were removed with security tape intervals scrutinized."
+    },
+    {
+      "case_id": "RC037",
+      "dataset_category": "other_documented_investigation",
+      "title": "Jack the Ripper (Whitechapel Murders)",
+      "source_type": "historical_legal_record",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United Kingdom (London)",
+      "year": 1888,
+      "setting": "urban_district",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "urban_district"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "communications",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Flood of fabricated letters diverted investigative resources."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "communications_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Separating genuine clues from hoax communications is an essential investigative filter.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Jack_the_Ripper",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1888 London investigation complicated by conflicting nighttime witness descriptions and hundreds of hoax letters sent to police and press."
+    },
+    {
+      "case_id": "RC038",
+      "dataset_category": "other_documented_investigation",
+      "title": "Zodiac Killer Investigation",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (California)",
+      "year": 1968,
+      "setting": "urban_and_remote_sites",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "urban_and_remote_sites"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "communications",
+        "handwriting_document",
+        "fingerprints",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "communications_analysis",
+        "identity_verification",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "False confessions and unverified ciphers show why physical elimination matters more than theatrical clues.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Late-1960s Northern California case notable for mailed ciphers, contested witness composites, and inconclusive DNA/fingerprint exclusion checks."
+    },
+    {
+      "case_id": "RC039",
+      "dataset_category": "other_documented_investigation",
+      "title": "Black Dahlia (Elizabeth Short)",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (California)",
+      "year": 1947,
+      "setting": "urban_lot",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "urban_lot"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "witness_testimony",
+        "communications",
+        "timeline",
+        "physical_trace"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Unaccounted 'missing days' in a victim's timeline form the central puzzle spine of classic noir fiction.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Black_Dahlia",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1947 Los Angeles cold case with an unexplained gap in the victim's final timeline and dozens of false voluntary confessions."
+    },
+    {
+      "case_id": "RC040",
+      "dataset_category": "other_documented_investigation",
+      "title": "Killing of JonBenét Ramsey",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Colorado)",
+      "year": 1996,
+      "setting": "private_residence",
+      "relationship_category": "family_or_intruder_disputed",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "forensic_dna",
+        "physical_trace",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [
+        "Early scene contamination and competing forensic interpretations."
+      ],
+      "missing_evidence": [],
+      "alternative_explanations": [
+        "External intruder theory vs. household staging hypotheses; neither legally proven."
+      ],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis",
+        "statement_comparison"
+      ],
+      "structural_lessons_for_fiction": "When two mutually exclusive hypotheses both fit partial facts, only one tightly designed discriminating clue resolves fairness.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1996 Boulder investigation divided between intruder and insider theories, complicated by an unusual ransom note and early scene-preservation mistakes."
+    },
+    {
+      "case_id": "RC041",
+      "dataset_category": "other_documented_investigation",
+      "title": "Killing of Joseph Augustus Zarelli (Boy in the Box)",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Pennsylvania)",
+      "year": 1957,
+      "setting": "wooded_edge",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "wooded_edge"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "identity_verification",
+        "forensic_reexamination",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "Solving identity is often a separate milestone from solving culpability.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Joseph_Zarelli",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1957 Philadelphia case where the victim was identified 65 years later in 2022 through genetic genealogy, while responsibility for the death remains unresolved."
+    },
+    {
+      "case_id": "RC042",
+      "dataset_category": "other_documented_investigation",
+      "title": "Assassination of Olof Palme",
+      "source_type": "official_inquiry",
+      "case_status": "unresolved",
+      "documented_outcome": "closed_without_charge",
+      "jurisdiction": "Sweden (Stockholm)",
+      "year": 1986,
+      "setting": "commercial_street",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "commercial_street"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "alternative_theory_testing",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "Highlights how naming a suspect without a recoverable murder weapon or court verdict leaves enduring evidentiary gaps.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Olof_Palme",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1986 Stockholm investigation involving decades of competing theories, an overturned conviction, and closure in 2020 naming a deceased suspect without trial."
+    },
+    {
+      "case_id": "RC043",
+      "dataset_category": "other_documented_investigation",
+      "title": "Roberto Calvi (Banco Ambrosiano Investigation)",
+      "source_type": "official_inquiry",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United Kingdom / Italy",
+      "year": 1982,
+      "setting": "urban_bridge",
+      "relationship_category": "business_associates",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "urban_bridge"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "financial_records",
+        "physical_trace",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "financial_audit",
+        "alternative_theory_testing",
+        "relationship_mapping"
+      ],
+      "structural_lessons_for_fiction": "Layered corporate embezzlement, multiple intermediaries, and a staged public scene power rich financial conspiracy plots.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/Roberto_Calvi",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1982 London death of an Italian banker amid major bank collapse; initial suicide ruling overturned after further inquiry pointed toward homicide."
+    },
+    {
+      "case_id": "RC044",
+      "dataset_category": "other_documented_investigation",
+      "title": "Axeman of New Orleans",
+      "source_type": "historical_legal_record",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Louisiana)",
+      "year": 1918,
+      "setting": "private_residence",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "private_residence"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "communications",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "communications_analysis",
+        "restricted_access_analysis",
+        "missing_evidence_analysis"
+      ],
+      "structural_lessons_for_fiction": "Using an item already present in the victim's residence removes outside-weapon tracking clues.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1918–1919 series of nighttime break-ins using household tools and featuring a public letter to newspapers; perpetrator never identified."
+    },
+    {
+      "case_id": "RC045",
+      "dataset_category": "other_documented_investigation",
+      "title": "Isdal Woman Mystery",
+      "source_type": "police_archive_summary",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "Norway (Bergen)",
+      "year": 1970,
+      "setting": "remote_valley",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "remote_valley"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "communications",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "identity_verification",
+        "communications_analysis",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Hotel registers under mismatched aliases provide classic trail-tracing clues.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1970 Norwegian case involving multiple hotel aliases, removed garment tags, coded travel notes, and an unidentified woman found in a remote valley."
+    },
+    {
+      "case_id": "RC046",
+      "dataset_category": "other_documented_investigation",
+      "title": "Lead Masks Case",
+      "source_type": "police_archive_summary",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "jurisdiction": "Brazil",
+      "year": 1966,
+      "setting": "remote_hillside",
+      "relationship_category": "associates",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "remote_hillside"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "timeline",
+        "toxicology"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "communications_analysis",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "structural_lessons_for_fiction": "Cryptic handwritten schedules and bizarre props draw players into verifying ordinary explanations before exotic ones.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1966 Brazilian case where two technicians were found dead with cryptic notebook instructions, raincoats, and improvised lead eye masks."
+    },
+    {
+      "case_id": "RC047",
+      "dataset_category": "other_documented_investigation",
+      "title": "Dyatlov Pass Incident",
+      "source_type": "official_inquiry",
+      "case_status": "inconclusive",
+      "documented_outcome": "inconclusive",
+      "jurisdiction": "Soviet Union (Ural Mountains)",
+      "year": 1959,
+      "setting": "remote_wilderness",
+      "relationship_category": "expedition_group",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "remote_wilderness"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_scene_analysis",
+        "autopsy_medical",
+        "timeline",
+        "handwriting_document"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "alternative_theory_testing",
+        "forensic_reexamination"
+      ],
+      "structural_lessons_for_fiction": "Remote isolated settings with weather constraints require checking physical feasibility before blaming malice.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1959 expedition tragedy studied across decades with competing natural-event and investigative hypotheses; reopened inquiry emphasized environmental causes."
+    },
+    {
+      "case_id": "RC048",
+      "dataset_category": "other_documented_investigation",
+      "title": "Flannan Isles Lighthouse Disappearance",
+      "source_type": "official_inquiry",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "jurisdiction": "United Kingdom (Scotland)",
+      "year": 1900,
+      "setting": "lighthouse_island",
+      "relationship_category": "colleagues",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "lighthouse_island"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_scene_analysis",
+        "timeline"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Isolated lighthouse settings with stopped clocks and interrupted routines create iconic atmospheric mystery openings.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1900 disappearance of three lighthouse keepers on an isolated island, accompanied by an uncompleted meal, overturned chair, and weather-related inquiry findings."
+    },
+    {
+      "case_id": "RC049",
+      "dataset_category": "other_documented_investigation",
+      "title": "Wallace Decoy Call Anomaly",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United Kingdom (Liverpool)",
+      "year": 1931,
+      "setting": "urban_phone_box",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "urban_phone_box"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "communications",
+        "timeline",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "communications_analysis",
+        "alibi_verification",
+        "contradiction_detection"
+      ],
+      "structural_lessons_for_fiction": "Deliberate misdirection of an alibi-holder via a fake message works cleanly in office, hotel, or manor settings.",
+      "source_name": "Wikipedia / Public Historical Record",
+      "source_url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace",
+      "verified": true,
+      "provenance_note": "Structural metadata summarized from public legal/historical reference; source URL recorded for provenance. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Analytical focus record isolating the 1931 Liverpool decoy-call pattern: an anonymous message sent the intended witness away to a fictitious address during the critical time window."
+    },
+    {
+      "case_id": "RC050",
+      "dataset_category": "other_documented_investigation",
+      "title": "Mary Celeste Inquiry",
+      "source_type": "official_inquiry",
+      "case_status": "inconclusive",
+      "documented_outcome": "inconclusive",
+      "jurisdiction": "Atlantic Ocean (Admiralty Court)",
+      "year": 1872,
+      "setting": "cruise_ship_vessel",
+      "relationship_category": "crew_passengers",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "cruise_ship_vessel"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_scene_analysis",
+        "timeline",
+        "witness_testimony"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "restricted_access_analysis"
+      ],
+      "structural_lessons_for_fiction": "Vessels and ships isolate suspects completely and make logbook discrepancies crucial evidence.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1872 Admiralty inquiry into an abandoned merchant vessel found seaworthy with intact cargo and missing log pages/lifeboat."
+    },
+    {
+      "case_id": "RC051",
+      "dataset_category": "other_documented_investigation",
+      "title": "St. Louis Jane Doe Cold Case",
+      "source_type": "police_archive_summary",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "United States (Missouri)",
+      "year": 1983,
+      "setting": "abandoned_building",
+      "relationship_category": "unknown",
+      "motive_category": "unknown_or_undetermined",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "abandoned_building"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "physical_trace",
+        "forensic_dna",
+        "circumstantial"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "evidence_chain_analysis",
+        "forensic_reexamination"
+      ],
+      "structural_lessons_for_fiction": "Chain-of-custody errors and missing exhibits remind players to safeguard and document clues carefully.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "1983 cold case widely cited for how losing a key piece of mailed physical evidence stalled decades of investigative follow-up."
+    },
+    {
+      "case_id": "RC052",
+      "dataset_category": "other_documented_investigation",
+      "title": "Amber-Room / Lost Estate Inventory Mystery",
+      "source_type": "public_archive",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "jurisdiction": "Eastern Europe (Historical Archive)",
+      "year": 1945,
+      "setting": "historical_property",
+      "relationship_category": "institutional",
+      "motive_category": "financial_dispute",
+      "victim_info": {
+        "role_or_background": "Public-record victim profile (redacted/generalized for fictional adaptation)",
+        "discovery_context": "historical_property"
+      },
+      "verified_findings": [],
+      "reported_claims_or_allegations": [],
+      "investigation_timeline": [],
+      "evidence_categories": [
+        "handwriting_document",
+        "witness_testimony",
+        "financial_records"
+      ],
+      "witness_accounts": [],
+      "contradictions": [],
+      "investigative_discoveries": [],
+      "investigative_challenges": [],
+      "missing_evidence": [],
+      "alternative_explanations": [],
+      "unresolved_questions": [],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "financial_audit",
+        "timeline_reconstruction"
+      ],
+      "structural_lessons_for_fiction": "Inventory ledgers with missing crate numbers create clean documentary clue puzzles for museum and manor cases.",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "source_url": "",
+      "verified": false,
+      "provenance_note": "Structural summary from general historical legal knowledge; source_url pending direct verification. Used strictly as inspiration for fictional mysteries.",
+      "summary": "Historical provenance mystery tracking crated cultural assets across conflicting witness transit claims and incomplete wartime inventories."
+    }
+  ]
+}
