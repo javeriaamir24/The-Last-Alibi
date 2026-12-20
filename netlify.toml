@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # These variables hold non-secret config (a model name and URLs) whose values
+  # also appear in the repo's docs/examples, which otherwise fails the secrets scan.
+  SECRETS_SCAN_OMIT_KEYS = "GROQ_MODEL,FLASK_BACKEND_URL,APP_URL"
+
+# Single-page app fallback: client-side routes serve index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  command = "npx vite"
+  targetPort = 5173
