@@ -1,0 +1,2391 @@
+[
+  {
+    "id": "RC001_overview",
+    "text": "Case pattern: Hawley Harvey Crippen Trial (1910, United Kingdom). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: toxicology, communications, physical trace, witness testimony. Investigation patterns: communications analysis, timeline reconstruction, identity verification, statement comparison. Summary: 1910 London investigation notable for the early use of wireless telegraphy to locate a fleeing suspect traveling under an alias. Fictional structural lesson: Combining a sudden disappearance with conflicting cover stories and an intercepted communication creates a classic escalating timeline.",
+    "metadata": {
+      "case_id": "RC001",
+      "title": "Hawley Harvey Crippen Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "toxicology",
+        "communications",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "timeline_reconstruction",
+        "identity_verification",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Hawley_Harvey_Crippen",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Combining a sudden disappearance with conflicting cover stories and an intercepted communication creates a classic escalating timeline.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC001_analysis",
+    "text": "Hawley Harvey Crippen Trial (private residence, communications analysis, timeline reconstruction, identity verification, statement comparison). Contradictions: Inconsistent explanations given to acquaintances regarding the victim's absence. Key discoveries: Early transatlantic telegraph identification.",
+    "metadata": {
+      "case_id": "RC001",
+      "title": "Hawley Harvey Crippen Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "toxicology",
+        "communications",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "timeline_reconstruction",
+        "identity_verification",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Hawley_Harvey_Crippen",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Combining a sudden disappearance with conflicting cover stories and an intercepted communication creates a classic escalating timeline.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC002_overview",
+    "text": "Case pattern: Lindbergh Kidnapping Trial (1932, United States (New Jersey)). Setting: private estate. Relationship: stranger opportunist. Motive category: financial dispute. Status: concluded (outcome: conviction). Evidence types: handwriting document, physical trace, financial records, timeline. Investigation patterns: physical scene analysis, financial audit, evidence chain analysis. Summary: 1932–1935 investigation combining traced ransom banknotes, forensic wood-grain matching on a homemade ladder, and handwriting comparisons. Fictional structural lesson: Linking physical craft trace evidence with serial-numbered financial paper trails anchors a fair-play mystery.",
+    "metadata": {
+      "case_id": "RC002",
+      "title": "Lindbergh Kidnapping Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "financial_records",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "financial_audit",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Linking physical craft trace evidence with serial-numbered financial paper trails anchors a fair-play mystery.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC002_analysis",
+    "text": "Lindbergh Kidnapping Trial (private estate, physical scene analysis, financial audit, evidence chain analysis). Key discoveries: Forensic comparison of ladder wood grain and marked currency.",
+    "metadata": {
+      "case_id": "RC002",
+      "title": "Lindbergh Kidnapping Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "financial_records",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "financial_audit",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Lindbergh_kidnapping",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Linking physical craft trace evidence with serial-numbered financial paper trails anchors a fair-play mystery.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC003_overview",
+    "text": "Case pattern: George Joseph Smith (Brides in the Bath) (1915, United Kingdom). Setting: private residence. Relationship: marital spouse. Motive category: financial dispute. Status: concluded (outcome: conviction). Evidence types: financial records, autopsy medical, circumstantial, timeline. Investigation patterns: financial audit, motive corroboration, alternative theory testing, timeline reconstruction. Summary: 1915 English murder trial that established the legal doctrine of chances by linking three suspiciously similar deaths tied to life insurance policies. Fictional structural lesson: Pattern repetition across multiple incidents paired with sudden financial beneficiaries exposes staged accidents.",
+    "metadata": {
+      "case_id": "RC003",
+      "title": "George Joseph Smith (Brides in the Bath)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "financial_dispute",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "financial_records",
+        "autopsy_medical",
+        "circumstantial",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "financial_audit",
+        "motive_corroboration",
+        "alternative_theory_testing",
+        "timeline_reconstruction"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/George_Joseph_Smith",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Pattern repetition across multiple incidents paired with sudden financial beneficiaries exposes staged accidents.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC003_analysis",
+    "text": "George Joseph Smith (Brides in the Bath) (private residence, financial audit, motive corroboration, alternative theory testing, timeline reconstruction). Key discoveries: Cross-case comparison demonstrated improbability of coincidental accidents.",
+    "metadata": {
+      "case_id": "RC003",
+      "title": "George Joseph Smith (Brides in the Bath)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "financial_dispute",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "financial_records",
+        "autopsy_medical",
+        "circumstantial",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "financial_audit",
+        "motive_corroboration",
+        "alternative_theory_testing",
+        "timeline_reconstruction"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/George_Joseph_Smith",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Pattern repetition across multiple incidents paired with sudden financial beneficiaries exposes staged accidents.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC004_overview",
+    "text": "Case pattern: People v. Scott Peterson (2004, United States (California)). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: circumstantial, timeline, witness testimony, digital records. Investigation patterns: timeline reconstruction, alibi verification, statement comparison, motive corroboration. Summary: 2002–2004 California prosecution relying on circumstantial timeline checks, witness statements, and inconsistencies in claimed movements. Fictional structural lesson: An unusually specific alibi that conflicts with weather, travel duration, or independent sightings draws intense investigative scrutiny.",
+    "metadata": {
+      "case_id": "RC004",
+      "title": "People v. Scott Peterson",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "circumstantial",
+        "timeline",
+        "witness_testimony",
+        "digital_records"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison",
+        "motive_corroboration"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Scott_Peterson",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "An unusually specific alibi that conflicts with weather, travel duration, or independent sightings draws intense investigative scrutiny.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC004_analysis",
+    "text": "People v. Scott Peterson (private residence, timeline reconstruction, alibi verification, statement comparison, motive corroboration). Contradictions: Discrepancies between stated outing plans and contemporaneous observations.",
+    "metadata": {
+      "case_id": "RC004",
+      "title": "People v. Scott Peterson",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "circumstantial",
+        "timeline",
+        "witness_testimony",
+        "digital_records"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison",
+        "motive_corroboration"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Scott_Peterson",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "An unusually specific alibi that conflicts with weather, travel duration, or independent sightings draws intense investigative scrutiny.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC005_overview",
+    "text": "Case pattern: Murder of Meredith Kercher (Final Appeals) (2007, Italy). Setting: shared residence. Relationship: roommates acquaintances. Motive category: unknown or undetermined. Status: concluded (outcome: acquittal). Evidence types: forensic dna, physical trace, witness testimony, timeline. Investigation patterns: forensic reexamination, evidence chain analysis, witness credibility review, alternative theory testing. Summary: Complex multi-trial Italian case where Rudy Guede was convicted while Amanda Knox and Raffaele Sollecito were definitively acquitted by Italy's Supreme Court in 2015 due to flawed forensic handling. Fictional structural lesson: Illustrates how contaminated trace evidence and competing timelines can produce wrongful early conclusions—great for red herrings.",
+    "metadata": {
+      "case_id": "RC005",
+      "title": "Murder of Meredith Kercher (Final Appeals)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "shared_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "roommates_acquaintances",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "evidence_chain_analysis",
+        "witness_credibility_review",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Meredith_Kercher",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Illustrates how contaminated trace evidence and competing timelines can produce wrongful early conclusions—great for red herrings.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC005_analysis",
+    "text": "Murder of Meredith Kercher (Final Appeals) (shared residence, forensic reexamination, evidence chain analysis, witness credibility review, alternative theory testing). Investigative challenges: Concerns over evidence contamination and investigative tunnel vision.",
+    "metadata": {
+      "case_id": "RC005",
+      "title": "Murder of Meredith Kercher (Final Appeals)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "shared_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "roommates_acquaintances",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "evidence_chain_analysis",
+        "witness_credibility_review",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Meredith_Kercher",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Illustrates how contaminated trace evidence and competing timelines can produce wrongful early conclusions—great for red herrings.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC006_overview",
+    "text": "Case pattern: People v. O.J. Simpson (Criminal Acquittal) (1995, United States (California)). Setting: private residence. Relationship: former spouse. Motive category: domestic conflict. Status: concluded (outcome: acquittal). Evidence types: forensic dna, physical trace, timeline, witness testimony. Investigation patterns: evidence chain analysis, timeline reconstruction, witness credibility review. Summary: 1995 criminal trial resulting in acquittal amid intense scrutiny of DNA chain-of-custody protocols, collection procedures, and timeline gaps. Fictional structural lesson: Even seemingly strong physical evidence loses credibility if collection procedures, timestamps, or chain of custody are questioned.",
+    "metadata": {
+      "case_id": "RC006",
+      "title": "People v. O.J. Simpson (Criminal Acquittal)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "former_spouse",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "timeline",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "evidence_chain_analysis",
+        "timeline_reconstruction",
+        "witness_credibility_review"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_trial_of_O._J._Simpson",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Even seemingly strong physical evidence loses credibility if collection procedures, timestamps, or chain of custody are questioned.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC006_analysis",
+    "text": "People v. O.J. Simpson (Criminal Acquittal) (private residence, evidence chain analysis, timeline reconstruction, witness credibility review). Investigative challenges: Disputed chain of custody and cross-contamination arguments.",
+    "metadata": {
+      "case_id": "RC006",
+      "title": "People v. O.J. Simpson (Criminal Acquittal)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "former_spouse",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "timeline",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "evidence_chain_analysis",
+        "timeline_reconstruction",
+        "witness_credibility_review"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_trial_of_O._J._Simpson",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Even seemingly strong physical evidence loses credibility if collection procedures, timestamps, or chain of custody are questioned.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC007_overview",
+    "text": "Case pattern: Oscar Pistorius Trial and Appeal (2014, South Africa). Setting: private estate. Relationship: romantic partners. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: ballistics, witness testimony, physical scene analysis, timeline. Investigation patterns: timeline reconstruction, physical scene analysis, alternative theory testing, statement comparison. Summary: 2014 South African trial evaluating self-defense claims against acoustic witness timing, ballistics trajectory, and restricted-room layout; upgraded to murder on appeal. Fictional structural lesson: A closed-door room with competing accounts of sound timing creates a compelling forensic reconstruction puzzle.",
+    "metadata": {
+      "case_id": "RC007",
+      "title": "Oscar Pistorius Trial and Appeal",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "physical_scene_analysis",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "physical_scene_analysis",
+        "alternative_theory_testing",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Oscar_Pistorius",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "A closed-door room with competing accounts of sound timing creates a compelling forensic reconstruction puzzle.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC007_analysis",
+    "text": "Oscar Pistorius Trial and Appeal (private estate, timeline reconstruction, physical scene analysis, alternative theory testing, statement comparison). Contradictions: Disputed sequence of sounds and timing relative to neighbors' calls.",
+    "metadata": {
+      "case_id": "RC007",
+      "title": "Oscar Pistorius Trial and Appeal",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "physical_scene_analysis",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "physical_scene_analysis",
+        "alternative_theory_testing",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Oscar_Pistorius",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "A closed-door room with competing accounts of sound timing creates a compelling forensic reconstruction puzzle.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC008_overview",
+    "text": "Case pattern: Trial of Alex Murdaugh (Overturned 2026) (2023, United States (South Carolina)). Setting: private estate. Relationship: family members. Motive category: financial dispute. Status: overturned (outcome: conviction_overturned). Evidence types: digital records, financial records, timeline, communications. Investigation patterns: digital forensics, timeline reconstruction, financial audit, statement comparison. Summary: 2023 South Carolina murder trial centered heavily on smartphone video timestamps, vehicle telemetry, and financial misconduct allegations. Convictions were overturned in May 2026 due to jury interference. Fictional structural lesson: Timestamped ambient audio or phone activity metadata can silently break a claimed timeline alibi.",
+    "metadata": {
+      "case_id": "RC008",
+      "title": "Trial of Alex Murdaugh (Overturned 2026)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "private_estate",
+      "motive_category": "financial_dispute",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "digital_records",
+        "financial_records",
+        "timeline",
+        "communications"
+      ],
+      "investigation_patterns": [
+        "digital_forensics",
+        "timeline_reconstruction",
+        "financial_audit",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Alex_Murdaugh",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Timestamped ambient audio or phone activity metadata can silently break a claimed timeline alibi.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC008_analysis",
+    "text": "Trial of Alex Murdaugh (Overturned 2026) (private estate, digital forensics, timeline reconstruction, financial audit, statement comparison). Key discoveries: Smartphone media timestamps conflicted with initial statements about presence at the scene. Investigative challenges: Procedural jury interference nullified the initial conviction.",
+    "metadata": {
+      "case_id": "RC008",
+      "title": "Trial of Alex Murdaugh (Overturned 2026)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "private_estate",
+      "motive_category": "financial_dispute",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "digital_records",
+        "financial_records",
+        "timeline",
+        "communications"
+      ],
+      "investigation_patterns": [
+        "digital_forensics",
+        "timeline_reconstruction",
+        "financial_audit",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Trial_of_Alex_Murdaugh",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Timestamped ambient audio or phone activity metadata can silently break a claimed timeline alibi.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC009_overview",
+    "text": "Case pattern: Sam Sheppard Trial and Retrial (1954, United States (Ohio)). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: acquittal). Evidence types: physical trace, witness testimony, autopsy medical, circumstantial. Investigation patterns: forensic reexamination, alternative theory testing, witness credibility review. Summary: 1954 Ohio trial whose conviction was overturned in Sheppard v. Maxwell due to prejudicial publicity; acquitted on retrial in 1966. Fictional structural lesson: Demonstrates the danger of jumping to the obvious domestic suspect without testing alternative entry theories.",
+    "metadata": {
+      "case_id": "RC009",
+      "title": "Sam Sheppard Trial and Retrial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "autopsy_medical",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "alternative_theory_testing",
+        "witness_credibility_review"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Sam_Sheppard",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Demonstrates the danger of jumping to the obvious domestic suspect without testing alternative entry theories.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC009_analysis",
+    "text": "Sam Sheppard Trial and Retrial (private residence, forensic reexamination, alternative theory testing, witness credibility review). Alternative explanations: Alternative intruder theory raised at original trial and retrial.",
+    "metadata": {
+      "case_id": "RC009",
+      "title": "Sam Sheppard Trial and Retrial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "autopsy_medical",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "alternative_theory_testing",
+        "witness_credibility_review"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Sam_Sheppard",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Demonstrates the danger of jumping to the obvious domestic suspect without testing alternative entry theories.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC010_overview",
+    "text": "Case pattern: Lizzie Borden Trial (1893, United States (Massachusetts)). Setting: private residence. Relationship: family members. Motive category: financial dispute. Status: concluded (outcome: acquittal). Evidence types: timeline, physical trace, witness testimony, circumstantial. Investigation patterns: restricted access analysis, timeline reconstruction, alibi verification, statement comparison. Summary: 1893 Massachusetts trial involving a tight household timeline, inheritance tensions, and conflicting testimony about movements inside an enclosed home. Fictional structural lesson: The archetypal locked-house family mystery where opportunity, motive, and missing physical proof pull in different directions.",
+    "metadata": {
+      "case_id": "RC010",
+      "title": "Lizzie Borden Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "financial_dispute",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "timeline",
+        "physical_trace",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Lizzie_Borden",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "The archetypal locked-house family mystery where opportunity, motive, and missing physical proof pull in different directions.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC010_analysis",
+    "text": "Lizzie Borden Trial (private residence, restricted access analysis, timeline reconstruction, alibi verification, statement comparison). Contradictions: Inconsistent remarks regarding presence inside the house and barn. Missing evidence: Definitive physical link tying any weapon cleanly to a single suspect.",
+    "metadata": {
+      "case_id": "RC010",
+      "title": "Lizzie Borden Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "financial_dispute",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "timeline",
+        "physical_trace",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "alibi_verification",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Lizzie_Borden",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "The archetypal locked-house family mystery where opportunity, motive, and missing physical proof pull in different directions.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC011_overview",
+    "text": "Case pattern: Death of Caylee Anthony Trial (2011, United States (Florida)). Setting: private residence. Relationship: family members. Motive category: unknown or undetermined. Status: concluded (outcome: acquittal). Evidence types: digital records, circumstantial, autopsy medical, witness testimony. Investigation patterns: statement comparison, missing evidence analysis, digital forensics. Summary: 2011 Florida trial ending in acquittal of first-degree murder because cause and manner of death could not be conclusively established despite false statements. Fictional structural lesson: Distinguishes proving deceptive behavior from proving the actual act—a key nuance for misleading suspects.",
+    "metadata": {
+      "case_id": "RC011",
+      "title": "Death of Caylee Anthony Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "digital_records",
+        "circumstantial",
+        "autopsy_medical",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "statement_comparison",
+        "missing_evidence_analysis",
+        "digital_forensics"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Death_of_Caylee_Anthony",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Distinguishes proving deceptive behavior from proving the actual act—a key nuance for misleading suspects.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC011_analysis",
+    "text": "Death of Caylee Anthony Trial (private residence, statement comparison, missing evidence analysis, digital forensics). Missing evidence: Inconclusive forensic determination of exact cause of death.",
+    "metadata": {
+      "case_id": "RC011",
+      "title": "Death of Caylee Anthony Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "digital_records",
+        "circumstantial",
+        "autopsy_medical",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "statement_comparison",
+        "missing_evidence_analysis",
+        "digital_forensics"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Death_of_Caylee_Anthony",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Distinguishes proving deceptive behavior from proving the actual act—a key nuance for misleading suspects.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC012_overview",
+    "text": "Case pattern: Dennis Rader (BTK) Investigation (2005, United States (Kansas)). Setting: private residence. Relationship: stranger opportunist. Motive category: unknown or undetermined. Status: concluded (outcome: conviction). Evidence types: digital records, communications, forensic dna, handwriting document. Investigation patterns: digital forensics, communications analysis, identity verification. Summary: Long-running Kansas investigation resolved in 2005 after document metadata on a floppy disk sent to media traced back to a specific organization and user. Fictional structural lesson: Careless embedded metadata (initials, stamps, document properties) creates a sharp, earned 'aha' breakthrough.",
+    "metadata": {
+      "case_id": "RC012",
+      "title": "Dennis Rader (BTK) Investigation",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "digital_records",
+        "communications",
+        "forensic_dna",
+        "handwriting_document"
+      ],
+      "investigation_patterns": [
+        "digital_forensics",
+        "communications_analysis",
+        "identity_verification"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Dennis_Rader",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Careless embedded metadata (initials, stamps, document properties) creates a sharp, earned 'aha' breakthrough.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC012_analysis",
+    "text": "Dennis Rader (BTK) Investigation (private residence, digital forensics, communications analysis, identity verification). Key discoveries: Embedded file metadata led directly to identification, confirmed via DNA.",
+    "metadata": {
+      "case_id": "RC012",
+      "title": "Dennis Rader (BTK) Investigation",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "digital_records",
+        "communications",
+        "forensic_dna",
+        "handwriting_document"
+      ],
+      "investigation_patterns": [
+        "digital_forensics",
+        "communications_analysis",
+        "identity_verification"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Dennis_Rader",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Careless embedded metadata (initials, stamps, document properties) creates a sharp, earned 'aha' breakthrough.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC013_overview",
+    "text": "Case pattern: Joseph James DeAngelo (Golden State Killer) (2018, United States (California)). Setting: private residence. Relationship: stranger opportunist. Motive category: unknown or undetermined. Status: concluded (outcome: conviction). Evidence types: forensic dna, timeline, physical trace. Investigation patterns: forensic reexamination, identity verification, relationship mapping. Summary: Decades-old California cold case series solved in 2018 using investigative genetic genealogy to narrow family trees before confirming with a direct sample. Fictional structural lesson: Family-tree and hidden-relationship mapping can uncover an overlooked suspect hiding in plain sight.",
+    "metadata": {
+      "case_id": "RC013",
+      "title": "Joseph James DeAngelo (Golden State Killer)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "forensic_dna",
+        "timeline",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "identity_verification",
+        "relationship_mapping"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Joseph_James_DeAngelo",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Family-tree and hidden-relationship mapping can uncover an overlooked suspect hiding in plain sight.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC013_analysis",
+    "text": "Joseph James DeAngelo (Golden State Killer) (private residence, forensic reexamination, identity verification, relationship mapping). Key discoveries: Familial genealogy link bridged a 40-year evidence gap.",
+    "metadata": {
+      "case_id": "RC013",
+      "title": "Joseph James DeAngelo (Golden State Killer)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "forensic_dna",
+        "timeline",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "identity_verification",
+        "relationship_mapping"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Joseph_James_DeAngelo",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Family-tree and hidden-relationship mapping can uncover an overlooked suspect hiding in plain sight.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC014_overview",
+    "text": "Case pattern: Murder of Michelle Martinko (1979, United States (Iowa)). Setting: public parking lot. Relationship: stranger opportunist. Motive category: unknown or undetermined. Status: concluded (outcome: conviction). Evidence types: forensic dna, physical trace, timeline. Investigation patterns: forensic reexamination, identity verification, evidence chain analysis. Summary: 1979 Iowa cold case resolved nearly four decades later through preserved scene trace DNA and genetic genealogy leading to a 2020 conviction. Fictional structural lesson: Preserving seemingly secondary physical clues pays off once cross-referenced with new analytical methods.",
+    "metadata": {
+      "case_id": "RC014",
+      "title": "Murder of Michelle Martinko",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "public_parking_lot",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "identity_verification",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Michelle_Martinko",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Preserving seemingly secondary physical clues pays off once cross-referenced with new analytical methods.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC015_overview",
+    "text": "Case pattern: Red Barn Murder (Maria Marten) (1827, United Kingdom). Setting: rural property. Relationship: romantic partners. Motive category: concealment coverup. Status: concluded (outcome: conviction). Evidence types: communications, witness testimony, physical scene analysis. Investigation patterns: statement comparison, contradiction detection, missing evidence analysis. Summary: 1827 English murder case where forged/misleading correspondence claimed the victim was alive elsewhere, raising suspicion until the scene was searched. Fictional structural lesson: Fabricated letters meant to stall an investigation frequently contain small factual errors that unravel the story.",
+    "metadata": {
+      "case_id": "RC015",
+      "title": "Red Barn Murder (Maria Marten)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "rural_property",
+      "motive_category": "concealment_coverup",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "communications",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "investigation_patterns": [
+        "statement_comparison",
+        "contradiction_detection",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Red_Barn_Murder",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Fabricated letters meant to stall an investigation frequently contain small factual errors that unravel the story.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC015_analysis",
+    "text": "Red Barn Murder (Maria Marten) (rural property, statement comparison, contradiction detection, missing evidence analysis). Contradictions: Letters claiming the victim had relocated conflicted with known dates and handwriting.",
+    "metadata": {
+      "case_id": "RC015",
+      "title": "Red Barn Murder (Maria Marten)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "rural_property",
+      "motive_category": "concealment_coverup",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "communications",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "investigation_patterns": [
+        "statement_comparison",
+        "contradiction_detection",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Red_Barn_Murder",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Fabricated letters meant to stall an investigation frequently contain small factual errors that unravel the story.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC016_overview",
+    "text": "Case pattern: Murder of Sharon Tate Investigation (1969, United States (California)). Setting: private estate. Relationship: stranger opportunist. Motive category: revenge retaliation. Status: concluded (outcome: conviction). Evidence types: physical trace, witness testimony, ballistics, timeline. Investigation patterns: witness credibility review, relationship mapping, timeline reconstruction. Summary: 1969 Los Angeles investigation initially slowed by misleading staged messages at the scene before witness cooperation linked a group conspiracy. Fictional structural lesson: Staged scene markings can act as deliberate misdirection meant to cast blame onto the wrong motive or faction.",
+    "metadata": {
+      "case_id": "RC016",
+      "title": "Murder of Sharon Tate Investigation",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "revenge_retaliation",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "ballistics",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "relationship_mapping",
+        "timeline_reconstruction"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Sharon_Tate",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Staged scene markings can act as deliberate misdirection meant to cast blame onto the wrong motive or faction.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC017_overview",
+    "text": "Case pattern: William Herbert Wallace Case (Overturned) (1931, United Kingdom). Setting: private residence. Relationship: marital spouse. Motive category: unknown or undetermined. Status: overturned (outcome: conviction_overturned). Evidence types: communications, timeline, witness testimony, physical scene analysis. Investigation patterns: alibi verification, timeline reconstruction, restricted access analysis, alternative theory testing. Summary: 1931 Liverpool mystery where the husband was lured away to a nonexistent address by a phone message while his wife was killed; conviction famously quashed on appeal for insufficient evidence. Fictional structural lesson: The textbook false-errand / decoy phone call plot—ideal inspiration for locked-room and tight-alibi mysteries.",
+    "metadata": {
+      "case_id": "RC017",
+      "title": "William Herbert Wallace Case (Overturned)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "communications",
+        "timeline",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "investigation_patterns": [
+        "alibi_verification",
+        "timeline_reconstruction",
+        "restricted_access_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "The textbook false-errand / decoy phone call plot—ideal inspiration for locked-room and tight-alibi mysteries.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC017_analysis",
+    "text": "William Herbert Wallace Case (Overturned) (private residence, alibi verification, timeline reconstruction, restricted access analysis, alternative theory testing). Unresolved questions: True identity of the caller who sent the decoy message remains disputed.",
+    "metadata": {
+      "case_id": "RC017",
+      "title": "William Herbert Wallace Case (Overturned)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "communications",
+        "timeline",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "investigation_patterns": [
+        "alibi_verification",
+        "timeline_reconstruction",
+        "restricted_access_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "The textbook false-errand / decoy phone call plot—ideal inspiration for locked-room and tight-alibi mysteries.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC018_overview",
+    "text": "Case pattern: Sacco and Vanzetti Trial (1920, United States (Massachusetts)). Setting: commercial street. Relationship: stranger opportunist. Motive category: financial dispute. Status: concluded (outcome: conviction). Evidence types: ballistics, witness testimony, circumstantial. Investigation patterns: witness credibility review, evidence chain analysis, alternative theory testing. Summary: 1920 robbery-murder conviction widely studied for contested eyewitness reliability, disputed ballistics comparisons, and institutional bias. Fictional structural lesson: Reminds mystery designers to separate genuine forensic certainty from biased assumptions about a suspect's background.",
+    "metadata": {
+      "case_id": "RC018",
+      "title": "Sacco and Vanzetti Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "commercial_street",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "evidence_chain_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Sacco_and_Vanzetti",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Reminds mystery designers to separate genuine forensic certainty from biased assumptions about a suspect's background.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC018_analysis",
+    "text": "Sacco and Vanzetti Trial (commercial street, witness credibility review, evidence chain analysis, alternative theory testing). Investigative challenges: Concerns over biased proceedings and unreliable witness identifications.",
+    "metadata": {
+      "case_id": "RC018",
+      "title": "Sacco and Vanzetti Trial",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "commercial_street",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "evidence_chain_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Sacco_and_Vanzetti",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Reminds mystery designers to separate genuine forensic certainty from biased assumptions about a suspect's background.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC019_overview",
+    "text": "Case pattern: Rubin 'Hurricane' Carter (Exoneration) (1966, United States (New Jersey)). Setting: public venue. Relationship: stranger opportunist. Motive category: unknown or undetermined. Status: overturned (outcome: conviction_overturned). Evidence types: witness testimony, timeline, physical trace. Investigation patterns: witness credibility review, forensic reexamination, statement comparison. Summary: 1966 triple-homicide convictions overturned in federal court in 1985 after suppressed evidence and recanted eyewitness accounts undermined the prosecution. Fictional structural lesson: Recanted testimony and withheld notes show why detectives must verify every witness claim independently.",
+    "metadata": {
+      "case_id": "RC019",
+      "title": "Rubin 'Hurricane' Carter (Exoneration)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "public_venue",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "witness_testimony",
+        "timeline",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "forensic_reexamination",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Rubin_Carter",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Recanted testimony and withheld notes show why detectives must verify every witness claim independently.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC019_analysis",
+    "text": "Rubin 'Hurricane' Carter (Exoneration) (public venue, witness credibility review, forensic reexamination, statement comparison). Contradictions: Shifting witness accounts over multiple years.",
+    "metadata": {
+      "case_id": "RC019",
+      "title": "Rubin 'Hurricane' Carter (Exoneration)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "public_venue",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "witness_testimony",
+        "timeline",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "forensic_reexamination",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Rubin_Carter",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Recanted testimony and withheld notes show why detectives must verify every witness claim independently.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC020_overview",
+    "text": "Case pattern: Central Park Jogger Case (Vacated Convictions) (1989, United States (New York)). Setting: public park. Relationship: stranger opportunist. Motive category: unknown or undetermined. Status: overturned (outcome: conviction_overturned). Evidence types: forensic dna, witness testimony, timeline. Investigation patterns: forensic reexamination, statement comparison, evidence chain analysis. Summary: 1989 assault case where five convictions obtained through contested confessions were vacated in 2002 after DNA exclusively matched an independent confessor. Fictional structural lesson: False confessions under intense pressure can mislead an investigation unless corroborated by independent physical facts.",
+    "metadata": {
+      "case_id": "RC020",
+      "title": "Central Park Jogger Case (Vacated Convictions)",
+      "dataset_category": "solved_murder",
+      "case_status": "overturned",
+      "documented_outcome": "conviction_overturned",
+      "setting": "public_park",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "forensic_dna",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "statement_comparison",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Central_Park_jogger_case",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "False confessions under intense pressure can mislead an investigation unless corroborated by independent physical facts.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC021_overview",
+    "text": "Case pattern: Murder of Hae Min Lee (Legal Proceedings) (1999, United States (Maryland)). Setting: public school area. Relationship: former partners. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: digital records, witness testimony, timeline, communications. Investigation patterns: digital forensics, timeline reconstruction, witness credibility review, alibi verification. Summary: 1999 Baltimore homicide investigation that drew intense attention to cell-tower location reliability, witness timeline inconsistencies, and alibi verification. Fictional structural lesson: Illustrates how digital call logs must be interpreted carefully against technical caveats and corroborated by human timing.",
+    "metadata": {
+      "case_id": "RC021",
+      "title": "Murder of Hae Min Lee (Legal Proceedings)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "public_school_area",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "former_partners",
+      "evidence_categories": [
+        "digital_records",
+        "witness_testimony",
+        "timeline",
+        "communications"
+      ],
+      "investigation_patterns": [
+        "digital_forensics",
+        "timeline_reconstruction",
+        "witness_credibility_review",
+        "alibi_verification"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Hae_Min_Lee",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Illustrates how digital call logs must be interpreted carefully against technical caveats and corroborated by human timing.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC022_overview",
+    "text": "Case pattern: Murder of Martha Moxley (1975, United States (Connecticut)). Setting: private estate. Relationship: neighbors acquaintances. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: witness testimony, physical trace, timeline, circumstantial. Investigation patterns: timeline reconstruction, statement comparison, relationship mapping. Summary: 1975 Connecticut neighborhood homicide revisited decades later with shifting witness statements and family alibi conflicts; initial conviction later vacated on appeal due to ineffective counsel before plea resolution. Fictional structural lesson: Affluent enclosed communities where neighbors shelter competing alibis create rich multi-suspect dynamics.",
+    "metadata": {
+      "case_id": "RC022",
+      "title": "Murder of Martha Moxley",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "neighbors_acquaintances",
+      "evidence_categories": [
+        "witness_testimony",
+        "physical_trace",
+        "timeline",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "statement_comparison",
+        "relationship_mapping"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Martha_Moxley",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Affluent enclosed communities where neighbors shelter competing alibis create rich multi-suspect dynamics.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC022_analysis",
+    "text": "Murder of Martha Moxley (private estate, timeline reconstruction, statement comparison, relationship mapping). Investigative challenges: Passage of decades clouded witness memories and neighborhood accounts.",
+    "metadata": {
+      "case_id": "RC022",
+      "title": "Murder of Martha Moxley",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "neighbors_acquaintances",
+      "evidence_categories": [
+        "witness_testimony",
+        "physical_trace",
+        "timeline",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "statement_comparison",
+        "relationship_mapping"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Martha_Moxley",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Affluent enclosed communities where neighbors shelter competing alibis create rich multi-suspect dynamics.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC023_overview",
+    "text": "Case pattern: People v. Scott & Laci — Maritime Search Pattern (2003, United States (California)). Setting: coastal area. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: timeline, surveillance, circumstantial. Investigation patterns: timeline reconstruction, alibi verification, motive corroboration. Summary: Public investigative record highlighting receipt verification, marine drift analysis, and scrutiny of claimed solo recreation alibis. Fictional structural lesson: Checking ordinary receipts and travel times often breaks an overly convenient solo alibi.",
+    "metadata": {
+      "case_id": "RC023",
+      "title": "People v. Scott & Laci — Maritime Search Pattern",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "coastal_area",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "timeline",
+        "surveillance",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "timeline_reconstruction",
+        "alibi_verification",
+        "motive_corroboration"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Murder_of_Laci_Peterson",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Checking ordinary receipts and travel times often breaks an overly convenient solo alibi.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC024_overview",
+    "text": "Case pattern: R v. Rouse (Blazing Car Case) (1930, United Kingdom). Setting: rural road. Relationship: financial insurance. Motive category: financial dispute. Status: concluded (outcome: conviction). Evidence types: physical trace, autopsy medical, financial records, witness testimony. Investigation patterns: identity verification, financial audit, physical scene analysis. Summary: Classic 1930 English forensic case involving a staged vehicle fire intended to fake the suspect's death and collect insurance proceeds. Fictional structural lesson: Staged death or false identity schemes often collapse when forensic inspection checks body/scene anomalies.",
+    "metadata": {
+      "case_id": "RC024",
+      "title": "R v. Rouse (Blazing Car Case)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "rural_road",
+      "motive_category": "financial_dispute",
+      "relationship_category": "financial_insurance",
+      "evidence_categories": [
+        "physical_trace",
+        "autopsy_medical",
+        "financial_records",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "financial_audit",
+        "physical_scene_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Staged death or false identity schemes often collapse when forensic inspection checks body/scene anomalies.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC024_analysis",
+    "text": "R v. Rouse (Blazing Car Case) (rural road, identity verification, financial audit, physical scene analysis). Key discoveries: Mechanical inspection contradicted an accidental fire narrative.",
+    "metadata": {
+      "case_id": "RC024",
+      "title": "R v. Rouse (Blazing Car Case)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "rural_road",
+      "motive_category": "financial_dispute",
+      "relationship_category": "financial_insurance",
+      "evidence_categories": [
+        "physical_trace",
+        "autopsy_medical",
+        "financial_records",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "financial_audit",
+        "physical_scene_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Staged death or false identity schemes often collapse when forensic inspection checks body/scene anomalies.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC025_overview",
+    "text": "Case pattern: Buck Ruxton Jigsaw Investigation (1935, United Kingdom). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: autopsy medical, physical trace, handwriting document, timeline. Investigation patterns: identity verification, forensic reexamination, timeline reconstruction. Summary: 1935 Scottish investigation famous for pioneering forensic facial superimposition and dating discarded wrappings (newspaper editions) to localize a crime timeline. Fictional structural lesson: A dated scrap of newspaper or receipt wrapping an item can pinpoint the earliest possible time of a crime.",
+    "metadata": {
+      "case_id": "RC025",
+      "title": "Buck Ruxton Jigsaw Investigation",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "autopsy_medical",
+        "physical_trace",
+        "handwriting_document",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "forensic_reexamination",
+        "timeline_reconstruction"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "A dated scrap of newspaper or receipt wrapping an item can pinpoint the earliest possible time of a crime.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC026_overview",
+    "text": "Case pattern: R v. Armstrong (Poisoned Chocolate Box) (1922, United Kingdom). Setting: private estate. Relationship: professional rivalry. Motive category: financial dispute. Status: concluded (outcome: conviction). Evidence types: toxicology, financial records, physical trace, witness testimony. Investigation patterns: motive corroboration, financial audit, statement comparison. Summary: 1922 Welsh solicitor poisoning case where a second attempted poisoning exposed the pattern behind an earlier death previously ruled natural. Fictional structural lesson: When a quiet poisoning is suspected, tracking who had access to the substance and a recurring motive unlocks the case.",
+    "metadata": {
+      "case_id": "RC026",
+      "title": "R v. Armstrong (Poisoned Chocolate Box)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_estate",
+      "motive_category": "financial_dispute",
+      "relationship_category": "professional_rivalry",
+      "evidence_categories": [
+        "toxicology",
+        "financial_records",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "motive_corroboration",
+        "financial_audit",
+        "statement_comparison"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "When a quiet poisoning is suspected, tracking who had access to the substance and a recurring motive unlocks the case.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC027_overview",
+    "text": "Case pattern: Emile Gourbin Dust Trace Analysis (Locard) (1912, France). Setting: private residence. Relationship: romantic partners. Motive category: jealousy betrayal. Status: concluded (outcome: conviction). Evidence types: physical trace, timeline, alibi verification. Investigation patterns: physical scene analysis, alibi verification, contradiction detection. Summary: Early Lyon case cited for Edmond Locard's Exchange Principle: microscopic cosmetic dust transferred during contact contradicted a claimed alibi. Fictional structural lesson: Every contact leaves a trace—subtle dust, fiber, wax, or clay quietly proves presence at a restricted location.",
+    "metadata": {
+      "case_id": "RC027",
+      "title": "Emile Gourbin Dust Trace Analysis (Locard)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "jealousy_betrayal",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "physical_trace",
+        "timeline",
+        "alibi_verification"
+      ],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "alibi_verification",
+        "contradiction_detection"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Every contact leaves a trace—subtle dust, fiber, wax, or clay quietly proves presence at a restricted location.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC028_overview",
+    "text": "Case pattern: R v. Thorne (Chicken Farm Case) (1924, United Kingdom). Setting: rural property. Relationship: romantic partners. Motive category: concealment coverup. Status: concluded (outcome: conviction). Evidence types: autopsy medical, physical scene analysis, timeline, witness testimony. Investigation patterns: contradiction detection, statement comparison, physical scene analysis. Summary: 1924 English case centered on distinguishing a staged suicide scene from homicide through medical and physical knot/position evidence. Fictional structural lesson: Staged suicide scenarios unravel when physical geometry contradicts the suspect's version of discovery.",
+    "metadata": {
+      "case_id": "RC028",
+      "title": "R v. Thorne (Chicken Farm Case)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "rural_property",
+      "motive_category": "concealment_coverup",
+      "relationship_category": "romantic_partners",
+      "evidence_categories": [
+        "autopsy_medical",
+        "physical_scene_analysis",
+        "timeline",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "contradiction_detection",
+        "statement_comparison",
+        "physical_scene_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Staged suicide scenarios unravel when physical geometry contradicts the suspect's version of discovery.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC029_overview",
+    "text": "Case pattern: People v. Richard Crafts (Circumstantial Homicide) (1989, United States (Connecticut)). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: financial records, witness testimony, physical trace, timeline. Investigation patterns: financial audit, missing evidence analysis, timeline reconstruction. Summary: Notable no-body murder conviction built through rental receipts, neighbor sightings, and trace physical evidence. Fictional structural lesson: Rental ledgers, purchase receipts, and unexplained equipment use establish a crime even without the primary artifact.",
+    "metadata": {
+      "case_id": "RC029",
+      "title": "People v. Richard Crafts (Circumstantial Homicide)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "financial_records",
+        "witness_testimony",
+        "physical_trace",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "financial_audit",
+        "missing_evidence_analysis",
+        "timeline_reconstruction"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Rental ledgers, purchase receipts, and unexplained equipment use establish a crime even without the primary artifact.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC030_overview",
+    "text": "Case pattern: State v. Drew Peterson (Pattern Statement Review) (2012, United States (Illinois)). Setting: private residence. Relationship: marital spouse. Motive category: domestic conflict. Status: concluded (outcome: conviction). Evidence types: witness testimony, circumstantial, autopsy medical, timeline. Investigation patterns: forensic reexamination, statement comparison, motive corroboration. Summary: Reopened investigation where a re-examination of an earlier death alongside prior statements and relationships led to conviction. Fictional structural lesson: Re-reading an earlier 'closed' accident file alongside current witness statements exposes hidden continuity.",
+    "metadata": {
+      "case_id": "RC030",
+      "title": "State v. Drew Peterson (Pattern Statement Review)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "private_residence",
+      "motive_category": "domestic_conflict",
+      "relationship_category": "marital_spouse",
+      "evidence_categories": [
+        "witness_testimony",
+        "circumstantial",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "statement_comparison",
+        "motive_corroboration"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Re-reading an earlier 'closed' accident file alongside current witness statements exposes hidden continuity.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC031_overview",
+    "text": "Case pattern: Case of Marie Besnard (Acquittal After Toxicology Review) (1961, France). Setting: rural property. Relationship: family members. Motive category: financial dispute. Status: concluded (outcome: acquittal). Evidence types: toxicology, financial records, witness testimony. Investigation patterns: forensic reexamination, alternative theory testing, evidence chain analysis. Summary: Multi-year French poisoning trials ending in acquittal after independent experts challenged soil contamination assumptions in early toxicology tests. Fictional structural lesson: Demonstrates why detectives must verify whether a toxic/trace result could stem from environmental contamination rather than guilt.",
+    "metadata": {
+      "case_id": "RC031",
+      "title": "Case of Marie Besnard (Acquittal After Toxicology Review)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "acquittal",
+      "setting": "rural_property",
+      "motive_category": "financial_dispute",
+      "relationship_category": "family_members",
+      "evidence_categories": [
+        "toxicology",
+        "financial_records",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "forensic_reexamination",
+        "alternative_theory_testing",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Demonstrates why detectives must verify whether a toxic/trace result could stem from environmental contamination rather than guilt.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC032_overview",
+    "text": "Case pattern: R v. Podola (Memory Claim Review) (1959, United Kingdom). Setting: hotel. Relationship: stranger opportunist. Motive category: concealment coverup. Status: concluded (outcome: conviction). Evidence types: witness testimony, autopsy medical, physical trace. Investigation patterns: witness credibility review, contradiction detection. Summary: 1959 London hotel shooting where medical and investigative review addressed claims of amnesia alongside physical trace linking the suspect. Fictional structural lesson: A suspect feigning amnesia or shock during interrogation forces the detective to rely strictly on corroborating facts.",
+    "metadata": {
+      "case_id": "RC032",
+      "title": "R v. Podola (Memory Claim Review)",
+      "dataset_category": "solved_murder",
+      "case_status": "concluded",
+      "documented_outcome": "conviction",
+      "setting": "hotel",
+      "motive_category": "concealment_coverup",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "witness_testimony",
+        "autopsy_medical",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "contradiction_detection"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "A suspect feigning amnesia or shock during interrogation forces the detective to rely strictly on corroborating facts.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC033_overview",
+    "text": "Case pattern: Hinterkaifeck Farmstead Murders (1922, Germany (Bavaria)). Setting: remote farmstead. Relationship: household neighbors. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: physical trace, witness testimony, timeline. Investigation patterns: restricted access analysis, timeline reconstruction, missing evidence analysis, alternative theory testing. Summary: 1922 unsolved Bavarian farmstead investigation marked by reports of footprints leading into the property without exit tracks, missing keys, and post-crime activity inside the house. Fictional structural lesson: Unexplained entry clues and signs that someone lingered after the crime create immediate claustrophobic tension.",
+    "metadata": {
+      "case_id": "RC033",
+      "title": "Hinterkaifeck Farmstead Murders",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "remote_farmstead",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "household_neighbors",
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Unexplained entry clues and signs that someone lingered after the crime create immediate claustrophobic tension.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC033_analysis",
+    "text": "Hinterkaifeck Farmstead Murders (remote farmstead, restricted access analysis, timeline reconstruction, missing evidence analysis, alternative theory testing). Missing evidence: Lost or destroyed original wartime investigation files. Unresolved questions: Who occupied the farmstead in the days following the killings?; What was the origin of the reported attic footsteps?",
+    "metadata": {
+      "case_id": "RC033",
+      "title": "Hinterkaifeck Farmstead Murders",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "remote_farmstead",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "household_neighbors",
+      "evidence_categories": [
+        "physical_trace",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Unexplained entry clues and signs that someone lingered after the crime create immediate claustrophobic tension.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC034_overview",
+    "text": "Case pattern: Somerton Man (Tamam Shud Case) (1948, Australia (South Australia)). Setting: coastal beach. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: inconclusive). Evidence types: handwriting document, communications, physical trace, autopsy medical. Investigation patterns: identity verification, communications analysis, forensic reexamination, missing evidence analysis. Summary: 1948 Adelaide case of an unidentified man found with removed clothing labels, a torn book phrase ('Tamám Shud'), and a cryptic letter-sequence code. Fictional structural lesson: Removed labels, torn book scraps, and coded notes give a mystery immediate layered intrigue.",
+    "metadata": {
+      "case_id": "RC034",
+      "title": "Somerton Man (Tamam Shud Case)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "setting": "coastal_beach",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "handwriting_document",
+        "communications",
+        "physical_trace",
+        "autopsy_medical"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "communications_analysis",
+        "forensic_reexamination",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Somerton_Man",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Removed labels, torn book scraps, and coded notes give a mystery immediate layered intrigue.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC034_analysis",
+    "text": "Somerton Man (Tamam Shud Case) (coastal beach, identity verification, communications analysis, forensic reexamination, missing evidence analysis). Unresolved questions: Exact cause of death remains unconfirmed.; Purpose and decoding of the handwritten cipher remain debated.",
+    "metadata": {
+      "case_id": "RC034",
+      "title": "Somerton Man (Tamam Shud Case)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "setting": "coastal_beach",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "handwriting_document",
+        "communications",
+        "physical_trace",
+        "autopsy_medical"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "communications_analysis",
+        "forensic_reexamination",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Somerton_Man",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Removed labels, torn book scraps, and coded notes give a mystery immediate layered intrigue.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC035_overview",
+    "text": "Case pattern: D. B. Cooper Hijacking (1971, United States (Pacific Northwest)). Setting: aircraft transit. Relationship: stranger opportunist. Motive category: financial dispute. Status: cold_case (outcome: unresolved). Evidence types: physical trace, financial records, witness testimony, timeline. Investigation patterns: identity verification, missing evidence analysis, alternative theory testing, evidence chain analysis. Summary: 1971 unsolved aircraft hijacking where an individual used an alias, collected ransom currency, and vanished; a small packet of bills later washed ashore. Fictional structural lesson: Transit-setting mysteries with partial delayed evidence discoveries keep rival theories alive.",
+    "metadata": {
+      "case_id": "RC035",
+      "title": "D. B. Cooper Hijacking",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "cold_case",
+      "documented_outcome": "unresolved",
+      "setting": "aircraft_transit",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "physical_trace",
+        "financial_records",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Transit-setting mysteries with partial delayed evidence discoveries keep rival theories alive.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC035_analysis",
+    "text": "D. B. Cooper Hijacking (aircraft transit, identity verification, missing evidence analysis, alternative theory testing, evidence chain analysis). Missing evidence: No definitive identification or confirmed fate of the suspect.",
+    "metadata": {
+      "case_id": "RC035",
+      "title": "D. B. Cooper Hijacking",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "cold_case",
+      "documented_outcome": "unresolved",
+      "setting": "aircraft_transit",
+      "motive_category": "financial_dispute",
+      "relationship_category": "stranger_opportunist",
+      "evidence_categories": [
+        "physical_trace",
+        "financial_records",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Transit-setting mysteries with partial delayed evidence discoveries keep rival theories alive.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC036_overview",
+    "text": "Case pattern: Isabella Stewart Gardner Museum Theft (1990, United States (Massachusetts)). Setting: museum. Relationship: unknown. Motive category: financial dispute. Status: unresolved (outcome: unresolved). Evidence types: surveillance, timeline, witness testimony, physical trace. Investigation patterns: restricted access analysis, timeline reconstruction, missing evidence analysis, alternative theory testing. Summary: 1990 Boston museum burglary by two individuals disguised as police officers; 13 major artworks were removed with security tape intervals scrutinized. Fictional structural lesson: Disguised authority figures gaining voluntary entry to a secure museum is a brilliant blueprint for locked-building mysteries.",
+    "metadata": {
+      "case_id": "RC036",
+      "title": "Isabella Stewart Gardner Museum Theft",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "museum",
+      "motive_category": "financial_dispute",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "surveillance",
+        "timeline",
+        "witness_testimony",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Disguised authority figures gaining voluntary entry to a secure museum is a brilliant blueprint for locked-building mysteries.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC036_analysis",
+    "text": "Isabella Stewart Gardner Museum Theft (museum, restricted access analysis, timeline reconstruction, missing evidence analysis, alternative theory testing). Unresolved questions: Current location of the missing artworks and exact inside-knowledge hypotheses remain unresolved.",
+    "metadata": {
+      "case_id": "RC036",
+      "title": "Isabella Stewart Gardner Museum Theft",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "museum",
+      "motive_category": "financial_dispute",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "surveillance",
+        "timeline",
+        "witness_testimony",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "timeline_reconstruction",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Disguised authority figures gaining voluntary entry to a secure museum is a brilliant blueprint for locked-building mysteries.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC037_overview",
+    "text": "Case pattern: Jack the Ripper (Whitechapel Murders) (1888, United Kingdom (London)). Setting: urban district. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: witness testimony, communications, autopsy medical, timeline. Investigation patterns: witness credibility review, communications analysis, alternative theory testing. Summary: 1888 London investigation complicated by conflicting nighttime witness descriptions and hundreds of hoax letters sent to police and press. Fictional structural lesson: Separating genuine clues from hoax communications is an essential investigative filter.",
+    "metadata": {
+      "case_id": "RC037",
+      "title": "Jack the Ripper (Whitechapel Murders)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_district",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "witness_testimony",
+        "communications",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "communications_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Jack_the_Ripper",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Separating genuine clues from hoax communications is an essential investigative filter.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC037_analysis",
+    "text": "Jack the Ripper (Whitechapel Murders) (urban district, witness credibility review, communications analysis, alternative theory testing). Investigative challenges: Flood of fabricated letters diverted investigative resources.",
+    "metadata": {
+      "case_id": "RC037",
+      "title": "Jack the Ripper (Whitechapel Murders)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_district",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "witness_testimony",
+        "communications",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "communications_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Jack_the_Ripper",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Separating genuine clues from hoax communications is an essential investigative filter.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC038_overview",
+    "text": "Case pattern: Zodiac Killer Investigation (1968, United States (California)). Setting: urban and remote sites. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: communications, handwriting document, fingerprints, timeline. Investigation patterns: communications analysis, identity verification, missing evidence analysis. Summary: Late-1960s Northern California case notable for mailed ciphers, contested witness composites, and inconclusive DNA/fingerprint exclusion checks. Fictional structural lesson: False confessions and unverified ciphers show why physical elimination matters more than theatrical clues.",
+    "metadata": {
+      "case_id": "RC038",
+      "title": "Zodiac Killer Investigation",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_and_remote_sites",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "communications",
+        "handwriting_document",
+        "fingerprints",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "identity_verification",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "False confessions and unverified ciphers show why physical elimination matters more than theatrical clues.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC039_overview",
+    "text": "Case pattern: Black Dahlia (Elizabeth Short) (1947, United States (California)). Setting: urban lot. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: witness testimony, communications, timeline, physical trace. Investigation patterns: witness credibility review, missing evidence analysis, alternative theory testing. Summary: 1947 Los Angeles cold case with an unexplained gap in the victim's final timeline and dozens of false voluntary confessions. Fictional structural lesson: Unaccounted 'missing days' in a victim's timeline form the central puzzle spine of classic noir fiction.",
+    "metadata": {
+      "case_id": "RC039",
+      "title": "Black Dahlia (Elizabeth Short)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_lot",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "witness_testimony",
+        "communications",
+        "timeline",
+        "physical_trace"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Black_Dahlia",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Unaccounted 'missing days' in a victim's timeline form the central puzzle spine of classic noir fiction.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC040_overview",
+    "text": "Case pattern: Killing of JonBenét Ramsey (1996, United States (Colorado)). Setting: private residence. Relationship: family or intruder disputed. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: handwriting document, forensic dna, physical trace, timeline. Investigation patterns: restricted access analysis, alternative theory testing, evidence chain analysis, statement comparison. Summary: 1996 Boulder investigation divided between intruder and insider theories, complicated by an unusual ransom note and early scene-preservation mistakes. Fictional structural lesson: When two mutually exclusive hypotheses both fit partial facts, only one tightly designed discriminating clue resolves fairness.",
+    "metadata": {
+      "case_id": "RC040",
+      "title": "Killing of JonBenét Ramsey",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "family_or_intruder_disputed",
+      "evidence_categories": [
+        "handwriting_document",
+        "forensic_dna",
+        "physical_trace",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "When two mutually exclusive hypotheses both fit partial facts, only one tightly designed discriminating clue resolves fairness.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC040_analysis",
+    "text": "Killing of JonBenét Ramsey (private residence, restricted access analysis, alternative theory testing, evidence chain analysis, statement comparison). Alternative explanations: External intruder theory vs. household staging hypotheses; neither legally proven. Investigative challenges: Early scene contamination and competing forensic interpretations.",
+    "metadata": {
+      "case_id": "RC040",
+      "title": "Killing of JonBenét Ramsey",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "family_or_intruder_disputed",
+      "evidence_categories": [
+        "handwriting_document",
+        "forensic_dna",
+        "physical_trace",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "restricted_access_analysis",
+        "alternative_theory_testing",
+        "evidence_chain_analysis",
+        "statement_comparison"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "When two mutually exclusive hypotheses both fit partial facts, only one tightly designed discriminating clue resolves fairness.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "analysis"
+    }
+  },
+  {
+    "id": "RC041_overview",
+    "text": "Case pattern: Killing of Joseph Augustus Zarelli (Boy in the Box) (1957, United States (Pennsylvania)). Setting: wooded edge. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: forensic dna, physical trace, witness testimony. Investigation patterns: identity verification, forensic reexamination, missing evidence analysis. Summary: 1957 Philadelphia case where the victim was identified 65 years later in 2022 through genetic genealogy, while responsibility for the death remains unresolved. Fictional structural lesson: Solving identity is often a separate milestone from solving culpability.",
+    "metadata": {
+      "case_id": "RC041",
+      "title": "Killing of Joseph Augustus Zarelli (Boy in the Box)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "wooded_edge",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "forensic_dna",
+        "physical_trace",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "forensic_reexamination",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Joseph_Zarelli",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Solving identity is often a separate milestone from solving culpability.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC042_overview",
+    "text": "Case pattern: Assassination of Olof Palme (1986, Sweden (Stockholm)). Setting: commercial street. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: closed_without_charge). Evidence types: ballistics, witness testimony, timeline. Investigation patterns: witness credibility review, alternative theory testing, missing evidence analysis. Summary: 1986 Stockholm investigation involving decades of competing theories, an overturned conviction, and closure in 2020 naming a deceased suspect without trial. Fictional structural lesson: Highlights how naming a suspect without a recoverable murder weapon or court verdict leaves enduring evidentiary gaps.",
+    "metadata": {
+      "case_id": "RC042",
+      "title": "Assassination of Olof Palme",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "closed_without_charge",
+      "setting": "commercial_street",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "ballistics",
+        "witness_testimony",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "witness_credibility_review",
+        "alternative_theory_testing",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Assassination_of_Olof_Palme",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Highlights how naming a suspect without a recoverable murder weapon or court verdict leaves enduring evidentiary gaps.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC043_overview",
+    "text": "Case pattern: Roberto Calvi (Banco Ambrosiano Investigation) (1982, United Kingdom / Italy). Setting: urban bridge. Relationship: business associates. Motive category: financial dispute. Status: unresolved (outcome: unresolved). Evidence types: financial records, physical trace, autopsy medical, timeline. Investigation patterns: financial audit, alternative theory testing, relationship mapping. Summary: 1982 London death of an Italian banker amid major bank collapse; initial suicide ruling overturned after further inquiry pointed toward homicide. Fictional structural lesson: Layered corporate embezzlement, multiple intermediaries, and a staged public scene power rich financial conspiracy plots.",
+    "metadata": {
+      "case_id": "RC043",
+      "title": "Roberto Calvi (Banco Ambrosiano Investigation)",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_bridge",
+      "motive_category": "financial_dispute",
+      "relationship_category": "business_associates",
+      "evidence_categories": [
+        "financial_records",
+        "physical_trace",
+        "autopsy_medical",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "financial_audit",
+        "alternative_theory_testing",
+        "relationship_mapping"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Roberto_Calvi",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Layered corporate embezzlement, multiple intermediaries, and a staged public scene power rich financial conspiracy plots.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC044_overview",
+    "text": "Case pattern: Axeman of New Orleans (1918, United States (Louisiana)). Setting: private residence. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: communications, witness testimony, physical scene analysis. Investigation patterns: communications analysis, restricted access analysis, missing evidence analysis. Summary: 1918–1919 series of nighttime break-ins using household tools and featuring a public letter to newspapers; perpetrator never identified. Fictional structural lesson: Using an item already present in the victim's residence removes outside-weapon tracking clues.",
+    "metadata": {
+      "case_id": "RC044",
+      "title": "Axeman of New Orleans",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "private_residence",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "communications",
+        "witness_testimony",
+        "physical_scene_analysis"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "restricted_access_analysis",
+        "missing_evidence_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Using an item already present in the victim's residence removes outside-weapon tracking clues.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC045_overview",
+    "text": "Case pattern: Isdal Woman Mystery (1970, Norway (Bergen)). Setting: remote valley. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: handwriting document, physical trace, communications, timeline. Investigation patterns: identity verification, communications analysis, timeline reconstruction. Summary: 1970 Norwegian case involving multiple hotel aliases, removed garment tags, coded travel notes, and an unidentified woman found in a remote valley. Fictional structural lesson: Hotel registers under mismatched aliases provide classic trail-tracing clues.",
+    "metadata": {
+      "case_id": "RC045",
+      "title": "Isdal Woman Mystery",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "remote_valley",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "communications",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "identity_verification",
+        "communications_analysis",
+        "timeline_reconstruction"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Hotel registers under mismatched aliases provide classic trail-tracing clues.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC046_overview",
+    "text": "Case pattern: Lead Masks Case (1966, Brazil). Setting: remote hillside. Relationship: associates. Motive category: unknown or undetermined. Status: unresolved (outcome: inconclusive). Evidence types: handwriting document, physical trace, timeline, toxicology. Investigation patterns: communications analysis, missing evidence analysis, alternative theory testing. Summary: 1966 Brazilian case where two technicians were found dead with cryptic notebook instructions, raincoats, and improvised lead eye masks. Fictional structural lesson: Cryptic handwritten schedules and bizarre props draw players into verifying ordinary explanations before exotic ones.",
+    "metadata": {
+      "case_id": "RC046",
+      "title": "Lead Masks Case",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "setting": "remote_hillside",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "associates",
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_trace",
+        "timeline",
+        "toxicology"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "missing_evidence_analysis",
+        "alternative_theory_testing"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Cryptic handwritten schedules and bizarre props draw players into verifying ordinary explanations before exotic ones.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC047_overview",
+    "text": "Case pattern: Dyatlov Pass Incident (1959, Soviet Union (Ural Mountains)). Setting: remote wilderness. Relationship: expedition group. Motive category: unknown or undetermined. Status: inconclusive (outcome: inconclusive). Evidence types: physical scene analysis, autopsy medical, timeline, handwriting document. Investigation patterns: physical scene analysis, alternative theory testing, forensic reexamination. Summary: 1959 expedition tragedy studied across decades with competing natural-event and investigative hypotheses; reopened inquiry emphasized environmental causes. Fictional structural lesson: Remote isolated settings with weather constraints require checking physical feasibility before blaming malice.",
+    "metadata": {
+      "case_id": "RC047",
+      "title": "Dyatlov Pass Incident",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "inconclusive",
+      "documented_outcome": "inconclusive",
+      "setting": "remote_wilderness",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "expedition_group",
+      "evidence_categories": [
+        "physical_scene_analysis",
+        "autopsy_medical",
+        "timeline",
+        "handwriting_document"
+      ],
+      "investigation_patterns": [
+        "physical_scene_analysis",
+        "alternative_theory_testing",
+        "forensic_reexamination"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Remote isolated settings with weather constraints require checking physical feasibility before blaming malice.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC048_overview",
+    "text": "Case pattern: Flannan Isles Lighthouse Disappearance (1900, United Kingdom (Scotland)). Setting: lighthouse island. Relationship: colleagues. Motive category: unknown or undetermined. Status: unresolved (outcome: inconclusive). Evidence types: handwriting document, physical scene analysis, timeline. Investigation patterns: missing evidence analysis, alternative theory testing, timeline reconstruction. Summary: 1900 disappearance of three lighthouse keepers on an isolated island, accompanied by an uncompleted meal, overturned chair, and weather-related inquiry findings. Fictional structural lesson: Isolated lighthouse settings with stopped clocks and interrupted routines create iconic atmospheric mystery openings.",
+    "metadata": {
+      "case_id": "RC048",
+      "title": "Flannan Isles Lighthouse Disappearance",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "inconclusive",
+      "setting": "lighthouse_island",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "colleagues",
+      "evidence_categories": [
+        "handwriting_document",
+        "physical_scene_analysis",
+        "timeline"
+      ],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "timeline_reconstruction"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Isolated lighthouse settings with stopped clocks and interrupted routines create iconic atmospheric mystery openings.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC049_overview",
+    "text": "Case pattern: Wallace Decoy Call Anomaly (1931, United Kingdom (Liverpool)). Setting: urban phone box. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: communications, timeline, witness testimony. Investigation patterns: communications analysis, alibi verification, contradiction detection. Summary: Analytical focus record isolating the 1931 Liverpool decoy-call pattern: an anonymous message sent the intended witness away to a fictitious address during the critical time window. Fictional structural lesson: Deliberate misdirection of an alibi-holder via a fake message works cleanly in office, hotel, or manor settings.",
+    "metadata": {
+      "case_id": "RC049",
+      "title": "Wallace Decoy Call Anomaly",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "urban_phone_box",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "communications",
+        "timeline",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "communications_analysis",
+        "alibi_verification",
+        "contradiction_detection"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/William_Herbert_Wallace",
+      "source_name": "Wikipedia / Public Historical Record",
+      "verified": true,
+      "structural_lessons_for_fiction": "Deliberate misdirection of an alibi-holder via a fake message works cleanly in office, hotel, or manor settings.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC050_overview",
+    "text": "Case pattern: Mary Celeste Inquiry (1872, Atlantic Ocean (Admiralty Court)). Setting: cruise ship vessel. Relationship: crew passengers. Motive category: unknown or undetermined. Status: inconclusive (outcome: inconclusive). Evidence types: physical scene analysis, timeline, witness testimony. Investigation patterns: missing evidence analysis, alternative theory testing, restricted access analysis. Summary: 1872 Admiralty inquiry into an abandoned merchant vessel found seaworthy with intact cargo and missing log pages/lifeboat. Fictional structural lesson: Vessels and ships isolate suspects completely and make logbook discrepancies crucial evidence.",
+    "metadata": {
+      "case_id": "RC050",
+      "title": "Mary Celeste Inquiry",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "inconclusive",
+      "documented_outcome": "inconclusive",
+      "setting": "cruise_ship_vessel",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "crew_passengers",
+      "evidence_categories": [
+        "physical_scene_analysis",
+        "timeline",
+        "witness_testimony"
+      ],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "alternative_theory_testing",
+        "restricted_access_analysis"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Vessels and ships isolate suspects completely and make logbook discrepancies crucial evidence.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC051_overview",
+    "text": "Case pattern: St. Louis Jane Doe Cold Case (1983, United States (Missouri)). Setting: abandoned building. Relationship: unknown. Motive category: unknown or undetermined. Status: unresolved (outcome: unresolved). Evidence types: physical trace, forensic dna, circumstantial. Investigation patterns: missing evidence analysis, evidence chain analysis, forensic reexamination. Summary: 1983 cold case widely cited for how losing a key piece of mailed physical evidence stalled decades of investigative follow-up. Fictional structural lesson: Chain-of-custody errors and missing exhibits remind players to safeguard and document clues carefully.",
+    "metadata": {
+      "case_id": "RC051",
+      "title": "St. Louis Jane Doe Cold Case",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "abandoned_building",
+      "motive_category": "unknown_or_undetermined",
+      "relationship_category": "unknown",
+      "evidence_categories": [
+        "physical_trace",
+        "forensic_dna",
+        "circumstantial"
+      ],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "evidence_chain_analysis",
+        "forensic_reexamination"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Chain-of-custody errors and missing exhibits remind players to safeguard and document clues carefully.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  },
+  {
+    "id": "RC052_overview",
+    "text": "Case pattern: Amber-Room / Lost Estate Inventory Mystery (1945, Eastern Europe (Historical Archive)). Setting: historical property. Relationship: institutional. Motive category: financial dispute. Status: unresolved (outcome: unresolved). Evidence types: handwriting document, witness testimony, financial records. Investigation patterns: missing evidence analysis, financial audit, timeline reconstruction. Summary: Historical provenance mystery tracking crated cultural assets across conflicting witness transit claims and incomplete wartime inventories. Fictional structural lesson: Inventory ledgers with missing crate numbers create clean documentary clue puzzles for museum and manor cases.",
+    "metadata": {
+      "case_id": "RC052",
+      "title": "Amber-Room / Lost Estate Inventory Mystery",
+      "dataset_category": "other_documented_investigation",
+      "case_status": "unresolved",
+      "documented_outcome": "unresolved",
+      "setting": "historical_property",
+      "motive_category": "financial_dispute",
+      "relationship_category": "institutional",
+      "evidence_categories": [
+        "handwriting_document",
+        "witness_testimony",
+        "financial_records"
+      ],
+      "investigation_patterns": [
+        "missing_evidence_analysis",
+        "financial_audit",
+        "timeline_reconstruction"
+      ],
+      "source_url": "",
+      "source_name": "Curated Historical Summary (Unverified URL)",
+      "verified": false,
+      "structural_lessons_for_fiction": "Inventory ledgers with missing crate numbers create clean documentary clue puzzles for museum and manor cases.",
+      "record_scope": "real_world_reference",
+      "chunk_type": "overview"
+    }
+  }
+]

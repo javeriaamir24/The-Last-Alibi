@@ -1,8 +1,6 @@
 {
-  "name": "The Last Alibi - AI Detective Mystery",
-  "description": "A 2D browser-based AI detective murder mystery game. Interrogate suspects, inspect crime scene evidence, detect contradictions, and unmask the killer.",
+  "name": "The Last Alibi",
+  "description": "An AI-powered 1930s noir murder mystery investigation game with dynamic mysteries, adaptive suspect psychology, forensic contradiction detection, and interactive evidence boards.",
   "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  "majorCapabilities": []
 }

@@ -1,0 +1,183 @@
+{
+  "accuracy": 0.42,
+  "precision_macro": 0.4271,
+  "recall_macro": 0.4196,
+  "f1_macro": 0.4137,
+  "f1_weighted": 0.4156,
+  "labels": [
+    "alibi_inconsistency",
+    "digital_evidence_pattern",
+    "evidence_gap",
+    "financial_motive_pattern",
+    "investigative_breakthrough",
+    "relationship_conflict",
+    "timeline_contradiction",
+    "witness_statement_conflict"
+  ],
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1
+    ]
+  ],
+  "classification_report": {
+    "alibi_inconsistency": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "digital_evidence_pattern": {
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1-score": 0.5454545454545454,
+      "support": 6.0
+    },
+    "evidence_gap": {
+      "precision": 0.3333333333333333,
+      "recall": 0.16666666666666666,
+      "f1-score": 0.2222222222222222,
+      "support": 6.0
+    },
+    "financial_motive_pattern": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 7.0
+    },
+    "investigative_breakthrough": {
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.2857142857142857,
+      "support": 6.0
+    },
+    "relationship_conflict": {
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5,
+      "support": 6.0
+    },
+    "timeline_contradiction": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 7.0
+    },
+    "witness_statement_conflict": {
+      "precision": 0.16666666666666666,
+      "recall": 0.16666666666666666,
+      "f1-score": 0.16666666666666666,
+      "support": 6.0
+    },
+    "accuracy": 0.42,
+    "macro avg": {
+      "precision": 0.42708333333333326,
+      "recall": 0.41964285714285715,
+      "f1-score": 0.41372516372516366,
+      "support": 50.0
+    },
+    "weighted avg": {
+      "precision": 0.43,
+      "recall": 0.42,
+      "f1-score": 0.4156376956376956,
+      "support": 50.0
+    }
+  },
+  "training_info": {
+    "total_samples": 200,
+    "train_samples": 150,
+    "test_samples": 50,
+    "num_classes": 8,
+    "classes": [
+      "alibi_inconsistency",
+      "digital_evidence_pattern",
+      "evidence_gap",
+      "financial_motive_pattern",
+      "investigative_breakthrough",
+      "relationship_conflict",
+      "timeline_contradiction",
+      "witness_statement_conflict"
+    ],
+    "cv_5fold_f1_macro_mean": 0.3702,
+    "cv_5fold_f1_macro_std": 0.0494,
+    "vocabulary_size": 2798,
+    "model_type": "TfidfVectorizer + LogisticRegression",
+    "trained_at": "2026-12-19 21:33:58"
+  }
+}

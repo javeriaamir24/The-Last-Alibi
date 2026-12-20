@@ -1,0 +1,51 @@
+services:
+  - type: web
+    name: the-last-alibi-api
+    runtime: python
+    repo: https://github.com/javeriaamir24/The-Last-Alibi
+    branch: final
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 120 app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: the_last_alibi
+      - key: REQUIRE_MONGO
+        value: "true"
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: ADMIN_API_KEY
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: CORS_ORIGINS
+        sync: false
+
+  - type: web
+    name: the-last-alibi-web
+    runtime: node
+    repo: https://github.com/javeriaamir24/The-Last-Alibi
+    branch: final
+    rootDir: .
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FLASK_PROXY_TIMEOUT_MS
+        value: "90000"
+      - key: FLASK_BACKEND_URL
+        fromService:
+          type: web
+          name: the-last-alibi-api
+          envVarKey: RENDER_EXTERNAL_URL
