@@ -134,17 +134,6 @@ export function PlayerHubModal({
             <h3 className="font-display text-lg sm:text-xl font-bold text-[#f3efe6]">
               Detective Bureau Records
             </h3>
-            {persistenceMode && (
-              <span
-                className={`hidden sm:inline px-2 py-0.5 rounded font-mono text-[10px] border ${
-                  persistenceMode === "mongodb"
-                    ? "border-[#2f855a]/60 text-[#68d391] bg-[#0f1f17]"
-                    : "border-[#d4a853]/50 text-[#d4a853] bg-[#1a1710]"
-                }`}
-              >
-                {persistenceMode === "mongodb" ? "MongoDB" : "In-Memory Fallback"}
-              </span>
-            )}
           </div>
           <div className="flex items-center gap-2">
             {currentUser ? (

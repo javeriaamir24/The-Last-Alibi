@@ -28,7 +28,7 @@ const DIFFICULTIES = [
   {
     id: "easy",
     label: "Easy",
-    summary: "Clearer forensic leads, 4 AI hints, and an inspection warning before a premature warrant.",
+    summary: "Clearer forensic leads, 4 bureau hints, and an inspection warning before a premature warrant.",
   },
   {
     id: "medium",
@@ -129,7 +129,13 @@ export function LandingScreen({
               Features
             </a>
             <button
-              onClick={() => setModal("newcase")}
+              onClick={() => {
+                if (!currentUser) {
+                  onOpenAuth?.("login");
+                  return;
+                }
+                setModal("newcase");
+              }}
               className="hover:text-[#f3efe6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               New Case
@@ -212,7 +218,7 @@ export function LandingScreen({
               <span aria-hidden="true">·</span>
               <span>Classified Murder Mystery</span>
               <span aria-hidden="true">·</span>
-              <span>{hasAiKey ? `${aiProvider} Live Interrogation` : "Local Case Engine"}</span>
+              <span>Live Suspect Interrogation</span>
             </motion.div>
 
             <div className="space-y-2.5">
@@ -272,7 +278,13 @@ export function LandingScreen({
               </button>
 
               <button
-                onClick={() => setModal("newcase")}
+                onClick={() => {
+                  if (!currentUser) {
+                    onOpenAuth?.("login");
+                    return;
+                  }
+                  setModal("newcase");
+                }}
                 disabled={isGeneratingCase}
                 className="px-4 py-2.5 sm:py-3 rounded-lg bg-[#14151a]/90 hover:bg-[#1e2026] text-[#f3efe6] border border-[#2a2c34] hover:border-[#d4a853]/60 font-medium text-xs sm:text-sm flex items-center gap-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-50"
               >
@@ -382,18 +394,18 @@ export function LandingScreen({
       {/* Authentic Implemented Features Section */}
       <section id="features" className="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 py-16 space-y-8 border-t border-[#2a2c34]/60">
         <div className="space-y-2">
-          <div className="text-xs font-mono text-[#d4a853] uppercase tracking-widest">Investigation Engine</div>
+          <div className="text-xs font-mono text-[#d4a853] uppercase tracking-widest">Case Craft</div>
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#f3efe6]">Built for Real Deduction</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {[
-            { Icon: Brain, title: "Hybrid AI + RAG + ML", desc: "Combines 52 curated public-record patterns, a trained Scikit-learn classifier, and live AI story generation with strict validation." },
-            { Icon: MessageSquare, title: "Behavioral Interrogation", desc: "Internal suspect psychology operates silently behind the scenes — you read hesitation, defensiveness, and contradictions yourself." },
+            { Icon: Brain, title: "Original Case Files", desc: "Every investigation draws from classic detective mystery structures with fresh suspects, motives, timelines, and hidden solutions." },
+            { Icon: MessageSquare, title: "Behavioral Interrogation", desc: "Watch how suspects react under questioning — you read hesitation, defensiveness, and contradictions yourself." },
             { Icon: FolderArchive, title: "Evidence Board & Corkboard", desc: "Collect physical exhibits, link suspects and clues visually, inspect timelines, and keep private detective notes." },
-            { Icon: ImageIcon, title: "Story-Specific Visuals", desc: "Dynamic noir artwork pipeline with case-isolated caching and seamless 1938 classic fallback assets." },
-            { Icon: Shield, title: "Server-Side Security", desc: "Hidden solutions, Argon2-hashed accounts, HTTP-only cookies with CSRF protection, and tamper-proof scoring." },
-            { Icon: Trophy, title: "Accounts & Leaderboard", desc: "Track solved cases, best-score-only replay protection, and rank globally across All-Time, Monthly, and Weekly filters." },
+            { Icon: ImageIcon, title: "1938 Noir Atmosphere", desc: "Period-authentic case files, suspect portraits, crime scenes, and physical exhibits tailored to each mystery." },
+            { Icon: Shield, title: "Sealed Case Solutions", desc: "Every suspect's secrets remain locked in the Bureau archives until you deliver your final indictment." },
+            { Icon: Trophy, title: "Detective Rankings", desc: "Track solved cases, protect your best record on replays, and climb the Detective Bureau rankings." },
           ].map(({ Icon, title, desc }) => (
             <div key={title} className="p-5 rounded-xl bg-[#111216] border border-[#2a2c34] space-y-2">
               <Icon className="w-5 h-5 text-[#d4a853]" />
@@ -477,7 +489,7 @@ export function LandingScreen({
                   Evidence Board & Verdict
                 </h4>
                 <p className="text-xs text-[#a19e96] leading-relaxed">
-                  Pin clues onto your interactive corkboard, analyze forensics with AI, and present your
+                  Pin clues onto your interactive corkboard, run forensic lab examinations, and present your
                   reasoning for an ironclad conviction.
                 </p>
               </div>
@@ -622,8 +634,8 @@ export function LandingScreen({
                 inspect highlighted objects to collect forensic evidence.
               </li>
               <li>
-                <strong className="text-[#f3efe6]">Analyze & Connect:</strong> Open the Evidence Board to run AI forensic
-                analysis, pin cards onto the visual corkboard, and write theories in your Detective Journal.
+                <strong className="text-[#f3efe6]">Analyze & Connect:</strong> Open the Evidence Board to run forensic
+                laboratory analysis, pin cards onto the visual corkboard, and write theories in your Detective Journal.
               </li>
               <li>
                 <strong className="text-[#f3efe6]">Interrogate & Watch Reactions:</strong> Question suspects in natural
@@ -767,12 +779,12 @@ export function LandingScreen({
             </div>
             <div className="text-sm text-[#c7c2b6] space-y-2.5 leading-relaxed">
               <p>
-                <strong className="text-[#f3efe6]">The Last Alibi</strong> is an interactive AI-powered
-                1930s detective mystery featuring deterministic case architecture, adaptive suspect
-                memory, and natural-language forensic interrogation.
+                <strong className="text-[#f3efe6]">The Last Alibi</strong> is an interactive 1930s detective
+                mystery featuring original case files, adaptive suspect memory, and natural-language
+                forensic interrogation.
               </p>
               <p className="text-xs text-[#a19e96]">
-                Stack: React 19 · Tailwind CSS · Python Flask REST API · Free-Tier AI Engine · Web Audio Synthesizer.
+                Set in Autumn 1938 · Detective Bureau Case Archives.
               </p>
             </div>
             <div className="flex justify-end pt-2 border-t border-[#2a2c34]">

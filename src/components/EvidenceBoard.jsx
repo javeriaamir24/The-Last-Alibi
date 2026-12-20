@@ -186,7 +186,7 @@ export function EvidenceBoard({
               ))}
             </div>
             <span className="hidden sm:inline text-xs text-[#a19e96]">
-              Click any exhibit to inspect photo, document &amp; AI lab report
+              Click any exhibit to inspect photo, document &amp; forensic lab report
             </span>
           </div>
 
@@ -232,7 +232,7 @@ export function EvidenceBoard({
                       <span className={found ? "text-[#d4a853]" : "text-[#716e66]"}>
                         {found ? "Inspect Exhibit →" : "Locked"}
                       </span>
-                      {hasAi && <span className="text-[#6ee7b7]">AI Analyzed</span>}
+                      {hasAi && <span className="text-[#6ee7b7]">Lab Examined</span>}
                     </div>
                   </button>
                 );
@@ -387,7 +387,7 @@ export function EvidenceBoard({
                   <div className="pt-3 border-t border-[#2a2c34] space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <h4 className="font-display text-base font-bold text-[#f3efe6]">
-                        AI Forensic Analysis
+                        Forensic Lab Analysis
                       </h4>
                       <button
                         onClick={() => onAnalyzeClue(modalClue.id)}
@@ -450,7 +450,7 @@ export function EvidenceBoard({
                       </div>
                     ) : (
                       <p className="text-xs text-[#a19e96]">
-                        Run AI forensic analysis to uncover subtle connections, inconsistencies, and
+                        Run forensic lab analysis to uncover subtle connections, inconsistencies, and
                         suggested interrogation leads without spoiling the culprit.
                       </p>
                     )}

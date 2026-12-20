@@ -15,8 +15,8 @@ export function TutorialOverlay({ onClose }) {
     },
     {
       icon: <FolderKanban className="w-4 h-4 text-[#d4a853]" />,
-      title: "3. Evidence Board & AI Analysis",
-      text: "Inspect collected clues, ask the forensic lab AI for leads, draw connection links between clues and suspects, and log theories in your Journal.",
+      title: "3. Evidence Board & Forensics",
+      text: "Inspect collected clues, ask the forensic laboratory for leads, draw connection links between clues and suspects, and log theories in your Journal.",
     },
     {
       icon: <Gavel className="w-4 h-4 text-[#d4a853]" />,

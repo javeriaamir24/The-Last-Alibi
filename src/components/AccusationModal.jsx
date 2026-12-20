@@ -302,7 +302,7 @@ export function AccusationModal({
                 <div className="p-3.5 rounded-lg bg-[#111216] border border-[#2a2c34] space-y-1.5 text-xs">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[#d4a853]">
-                      Case Brief Audit ({auditResult.ai_available ? "District Attorney AI" : "Structural Check"})
+                      Case Brief Audit ({auditResult.ai_available ? "District Attorney's Office" : "Bureau Review"})
                     </span>
                     <span className="font-mono font-semibold text-[#f3efe6] tabular-nums">
                       {auditResult.evaluation.strengthLabel} ({auditResult.evaluation.strengthScore}/100)

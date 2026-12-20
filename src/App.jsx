@@ -102,6 +102,7 @@ export function App() {
   const [currentUser, setCurrentUser] = useState(null);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [authModalMode, setAuthModalMode] = useState("login");
+  const [pendingAction, setPendingAction] = useState(null);
   const [showPlayerHub, setShowPlayerHub] = useState(false);
   const [playerHubTab, setPlayerHubTab] = useState("dashboard");
   const [isLoading, setIsLoading] = useState(false);
@@ -189,10 +190,12 @@ export function App() {
         applyCasePayload(data);
         if (me?.authenticated && me?.user) {
           setCurrentUser(me.user);
+        } else {
+          setScreen("landing");
         }
       } catch (err) {
         console.error("Failed to load initial case:", err);
-        showNotification("Unable to connect to investigation server.");
+        showNotification("The case archives are temporarily unavailable.");
       }
     }
     init();
@@ -215,9 +218,19 @@ export function App() {
       // Ignore logout network glitch
     }
     setCurrentUser(null);
+    setPendingAction(null);
     setShowPlayerHub(false);
-    showNotification("Signed out of Detective Bureau.");
+    setScreen("landing");
+    showNotification("Signed out of the Detective Bureau.");
   };
+
+  useEffect(() => {
+    if (currentUser && pendingAction) {
+      const action = pendingAction;
+      setPendingAction(null);
+      action();
+    }
+  }, [currentUser, pendingAction]);
 
   useEffect(() => {
     if (!visualManifest?.case_id || visualManifest?.status !== "generating") return;
@@ -256,6 +269,13 @@ export function App() {
   }, [visualManifest?.case_id, visualManifest?.status]);
 
   const handleGenerateNewCase = async (options = {}) => {
+    if (!currentUser) {
+      setPendingAction(() => () => handleGenerateNewCase(options));
+      setAuthModalMode("login");
+      setShowAuthModal(true);
+      showNotification("Sign in or create a detective account to open a case file.");
+      return;
+    }
     setIsGeneratingCase(true);
     try {
       const data = await api.newCase({
@@ -275,7 +295,7 @@ export function App() {
       setActiveTab("scene");
       showNotification(`New Case Ready: ${data.story?.caseName || "Mystery"}`);
     } catch {
-      showNotification("Failed to generate a new case.");
+      showNotification("Unable to open a new case file.");
     } finally {
       setIsGeneratingCase(false);
     }
@@ -391,10 +411,10 @@ export function App() {
           [suspect.id]: [...(prev[suspect.id] || []), suspMsg],
         }));
       } else {
-        setAiErrorNotice(res.ai_error || "AI service is currently unavailable.");
+        setAiErrorNotice(res.ai_error || "The suspect refuses to answer at this moment.");
       }
     } catch (err) {
-      const msg = err?.data?.ai_error || err?.message || "Live AI interrogation service is unavailable.";
+      const msg = err?.data?.ai_error || err?.message || "The interrogation has encountered an interruption.";
       setAiErrorNotice(msg);
       applyTrackerFromPayload(err?.data);
     } finally {
@@ -410,10 +430,10 @@ export function App() {
       if (res?.analysis) {
         setEvidenceAnalyses((prev) => ({ ...prev, [clueId]: res.analysis }));
         noirAudio.playClueChime();
-        unlockAchievement("Forensic Lab", "Completed an AI forensic laboratory analysis.");
+        unlockAchievement("Forensic Lab", "Completed a forensic laboratory examination.");
       }
     } catch (err) {
-      setAnalysisError(err?.message || "AI forensic analysis is currently unavailable.");
+      setAnalysisError(err?.message || "The forensic laboratory is temporarily unavailable.");
     } finally {
       setAnalyzingClueId(null);
     }
@@ -430,7 +450,7 @@ export function App() {
         setShowHintModal(true);
       }
     } catch (err) {
-      showNotification(err?.message || "AI hints unavailable right now.");
+      showNotification(err?.message || "The detective's notes could not be retrieved right now.");
     } finally {
       setIsGettingHint(false);
     }
@@ -496,6 +516,16 @@ export function App() {
           currentUser={currentUser}
           hasActiveInvestigation={hasActiveInvestigation}
           onContinueInvestigation={() => {
+            if (!currentUser) {
+              setPendingAction(() => () => {
+                noirAudio.playTap();
+                setScreen("investigation");
+              });
+              setAuthModalMode("login");
+              setShowAuthModal(true);
+              showNotification("Sign in or create a detective account to continue your investigation.");
+              return;
+            }
             noirAudio.playTap();
             setScreen("investigation");
           }}
@@ -519,6 +549,16 @@ export function App() {
         onToggleSuggestions={() => setShowSuggestions((v) => !v)}
         isGeneratingCase={isGeneratingCase}
           onStartInvestigation={() => {
+            if (!currentUser) {
+              setPendingAction(() => () => {
+                noirAudio.playTap();
+                setScreen("intro");
+              });
+              setAuthModalMode("login");
+              setShowAuthModal(true);
+              showNotification("Sign in or create a detective account to start an investigation.");
+              return;
+            }
             noirAudio.playTap();
             setScreen("intro");
           }}
@@ -658,27 +698,6 @@ export function App() {
             <span className="font-medium text-[#f3efe6]">{story?.caseName || "Active Case"}</span>
             <span className="hidden sm:inline" aria-hidden="true">·</span>
             <span className="hidden sm:inline capitalize">{difficulty} Mode</span>
-            {generationTelemetry?.generation_mode && (
-              <>
-                <span className="hidden md:inline" aria-hidden="true">·</span>
-                <span
-                  className={`hidden md:inline px-1.5 py-0.5 rounded font-mono text-[10px] border ${
-                    generationTelemetry.generation_mode === "ai"
-                      ? "border-[#d4a853]/50 text-[#d4a853] bg-[#1a1710]"
-                      : "border-[#2a2c34] text-[#a19e96] bg-[#17181d]"
-                  }`}
-                  title={
-                    generationTelemetry.fallback_reason
-                      ? `Fallback: ${generationTelemetry.fallback_reason}`
-                      : `Generated in ${generationTelemetry.duration_seconds ?? "?"}s`
-                  }
-                >
-                  {generationTelemetry.generation_mode === "ai"
-                    ? `AI · ${generationTelemetry.strategy || "ai"}`
-                    : "Procedural"}
-                </span>
-              </>
-            )}
             <span aria-hidden="true">·</span>
             <div className="flex items-center gap-2">
               <span className="font-mono tabular-nums">
