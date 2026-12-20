@@ -22,8 +22,9 @@ import {
 } from "./server/aiService.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const FLASK_URL = process.env.FLASK_BACKEND_URL?.trim();
+const FLASK_PROXY_TIMEOUT_MS = Number(process.env.FLASK_PROXY_TIMEOUT_MS) || 90000;
 
 const CASES = new Map<string, any>();
 let ACTIVE_CASE_ID: string | null = null;
@@ -322,18 +323,26 @@ async function startServer() {
   const app = express();
   app.use(express.json({ limit: "1mb" }));
 
-  // Optional proxy to running Python Flask backend if FLASK_BACKEND_URL is explicitly configured and reachable
+  app.get("/healthz", (_req, res) => {
+    res.json({ status: "ok", service: "The Last Alibi Web" });
+  });
+
+  // Proxy to Python Flask backend when FLASK_BACKEND_URL is configured
   if (FLASK_URL) {
     app.use("/api", async (req, res, next) => {
       try {
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 60000);
+        const timer = setTimeout(() => controller.abort(), FLASK_PROXY_TIMEOUT_MS);
         const target = `${FLASK_URL.replace(/\/$/, "")}/api${req.url}`;
+        const fwdProto = req.header("X-Forwarded-Proto") || req.protocol;
+        const fwdFor = req.header("X-Forwarded-For") || req.ip || "";
         const fwd = await fetch(target, {
           method: req.method,
           signal: controller.signal,
           headers: {
             "Content-Type": "application/json",
+            "X-Forwarded-Proto": fwdProto,
+            ...(fwdFor ? { "X-Forwarded-For": fwdFor } : {}),
             ...(req.header("X-Session-ID") ? { "X-Session-ID": req.header("X-Session-ID")! } : {}),
             ...(req.header("X-Case-ID") ? { "X-Case-ID": req.header("X-Case-ID")! } : {}),
             ...(req.header("X-Admin-Key") ? { "X-Admin-Key": req.header("X-Admin-Key")! } : {}),
@@ -362,7 +371,14 @@ async function startServer() {
           const text = await fwd.text();
           res.status(fwd.status).type(contentType).send(text);
         }
-      } catch {
+      } catch (err) {
+        if (process.env.NODE_ENV === "production") {
+          console.error("Flask proxy error:", err instanceof Error ? err.message : "unknown");
+          res.status(503).json({
+            error: "The case archives are temporarily unavailable. Please try again in a moment."
+          });
+          return;
+        }
         next();
       }
     });

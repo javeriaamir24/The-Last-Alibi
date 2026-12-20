@@ -52,9 +52,11 @@ class MongoStore:
         self._connect()
 
     def _connect(self) -> None:
+        require_mongo = os.getenv("REQUIRE_MONGO", "").lower() == "true"
+        timeout_ms = int(os.getenv("MONGO_TIMEOUT_MS", "5000"))
         try:
             from pymongo import MongoClient
-            self.client = MongoClient(self.uri, serverSelectionTimeoutMS=1500)
+            self.client = MongoClient(self.uri, serverSelectionTimeoutMS=timeout_ms)
             self.client.admin.command("ping")
             self.db = self.client[self.db_name]
             self.connected = True
@@ -64,6 +66,9 @@ class MongoStore:
             self.connected = False
             self.db = None
             self.last_error = str(exc)
+            if require_mongo:
+                logger.error(f"MongoDB connection failed while REQUIRE_MONGO=true: {exc}")
+                raise RuntimeError(f"Required MongoDB connection failed: {exc}") from exc
             logger.warning(f"MongoDB unavailable ({exc}); running with in-memory fallback.")
 
     def _ensure_indexes(self) -> None:

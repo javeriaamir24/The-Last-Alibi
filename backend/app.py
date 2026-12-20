@@ -71,9 +71,11 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(na
 logger = logging.getLogger("TheLastAlibi.Backend")
 
 app = Flask(__name__)
+_default_origins = ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:3000", "http://127.0.0.1:3000"]
+_extra_origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
 CORS(app, supports_credentials=True, resources={
     r"/api/*": {
-        "origins": ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:3000", "http://127.0.0.1:3000"],
+        "origins": list(dict.fromkeys(_default_origins + _extra_origins)),
         "methods": ["GET", "POST", "PATCH", "OPTIONS"],
         "allow_headers": ["Content-Type", "X-Session-ID", "X-Case-ID", "X-Admin-Key", "X-CSRF-Token", "Authorization"]
     }
