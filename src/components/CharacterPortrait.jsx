@@ -8,7 +8,6 @@ export function CharacterPortrait({
   imageStatus = null,
   name = "Suspect",
   size = "md",
-  stressLevel = null,
   className = "",
 }) {
   const [imgFailed, setImgFailed] = useState(false);
@@ -26,12 +25,7 @@ export function CharacterPortrait({
     dossier: "w-full aspect-[3/4]",
   };
 
-  const borderClass =
-    typeof stressLevel === "number" && stressLevel >= 75
-      ? "border-[#9f2b2b] shadow-[0_0_18px_rgba(159,43,43,0.45)]"
-      : typeof stressLevel === "number" && stressLevel >= 50
-      ? "border-[#d4a853]/75 shadow-[0_0_12px_rgba(212,168,83,0.2)]"
-      : "border-[#2a2c34]";
+  const borderClass = "border-[#2a2c34]";
 
   const renderFallbackSvg = () => {
     if (key === "victim" || key === "arthur") {

@@ -16,20 +16,10 @@ import {
   Activity,
 } from "lucide-react";
 
-const STATE_META = {
-  composed: { label: "Composed", bar: "bg-[#5f6473]", tone: "text-[#a19e96]" },
-  guarded: { label: "Guarded", bar: "bg-[#8d7643]", tone: "text-[#d4a853]" },
-  defensive: { label: "Defensive", bar: "bg-[#d4a853]", tone: "text-[#e0b866]" },
-  agitated: { label: "Agitated", bar: "bg-[#b83333]", tone: "text-[#fca5a5]" },
-  breaking_down: { label: "Breaking Down", bar: "bg-[#dc2626]", tone: "text-[#f87171]" },
-};
-
 export function DialogueBox({
   suspects = [],
   suspect,
   onSelectSuspect,
-  stress = 30,
-  psychologicalState = "composed",
   trackerState = {},
   dialogueHistory = [],
   discoveredClues = [],
@@ -51,9 +41,10 @@ export function DialogueBox({
   if (!suspect) return null;
 
   const contradictions = trackerState?.exposedContradictions || [];
-  const lastDelta = trackerState?.lastStressDelta ?? 0;
-  const stateMeta = STATE_META[psychologicalState] || STATE_META.composed;
-  const cooperationLabel = trackerState?.cooperationLabel || "Willing";
+  const behaviorCue =
+    trackerState?.behaviorCue ||
+    suspect?.behaviorCue ||
+    "Answers evenly and keeps their posture measured.";
 
   const suggestedQuestions = [
     `Where exactly were you when ${victimName} was killed?`,
@@ -87,7 +78,6 @@ export function DialogueBox({
         </span>
         {suspects.map((s) => {
           const isCurrent = s.id === suspect.id;
-          const sStress = s.currentStress ?? s.stressBase ?? 30;
           return (
             <button
               key={s.id}
@@ -99,7 +89,6 @@ export function DialogueBox({
               }`}
             >
               <span>{s.name}</span>
-              <span className="font-mono text-[10px] text-[#d4a853] tabular-nums">{sStress}%</span>
             </button>
           );
         })}
@@ -130,12 +119,11 @@ export function DialogueBox({
                 imageStatus={suspect.imageStatus}
                 name={suspect.name}
                 size="xs"
-                stressLevel={stress}
               />
               <div className="min-w-0">
                 <div className="font-display text-sm font-bold text-[#f3efe6] truncate">{suspect.name}</div>
-                <div className="text-[11px] font-mono text-[#d4a853] truncate">
-                  {stateMeta.label} ({stress}%) · {cooperationLabel}
+                <div className="text-[11px] italic text-[#c7c2b6] truncate">
+                  {behaviorCue}
                 </div>
               </div>
             </div>
@@ -164,18 +152,12 @@ export function DialogueBox({
             </div>
           </div>
 
-          <div className="h-1.5 w-full rounded-full bg-[#08090b] border border-[#2a2c34] overflow-hidden">
-            <motion.div
-              initial={false}
-              animate={{ scaleX: Math.max(0.04, Math.min(1, stress / 100)) }}
-              transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-              style={{ originX: 0 }}
-              className={`h-full w-full ${stateMeta.bar}`}
-            />
-          </div>
+          <p className="text-[11px] italic text-[#a19e96] border-t border-[#2a2c34]/60 pt-1.5">
+            Observation: {behaviorCue}
+          </p>
         </div>
 
-        {/* Desktop Left Dossier & Psychological State Column */}
+        {/* Desktop Left Dossier & Behavioral Observation Column */}
         <aside className="relative z-10 hidden lg:flex lg:col-span-4 p-4 bg-[#101116]/88 border-r border-[#2a2c34] flex-col justify-between gap-3 overflow-y-auto">
           <div className="space-y-3">
             <div className="flex items-start gap-3.5">
@@ -186,7 +168,6 @@ export function DialogueBox({
                 imageStatus={suspect.imageStatus}
                 name={suspect.name}
                 size="lg"
-                stressLevel={stress}
               />
               <div className="min-w-0 space-y-1">
                 <h2 className="font-display text-lg font-bold text-[#f3efe6] leading-tight truncate">
@@ -196,43 +177,18 @@ export function DialogueBox({
                 <div className="text-[11px] text-[#a19e96] font-mono tabular-nums">
                   Age {suspect.age} · {(suspect.traits || []).slice(0, 2).join(" · ")}
                 </div>
-                <div className="text-[11px] font-mono text-[#c7c2b6]">
-                  Demeanor: <span className={stateMeta.tone}>{stateMeta.label}</span>
-                </div>
               </div>
             </div>
 
-            {/* Animated Stress & Reaction Meter */}
-            <div className="p-3 rounded-lg bg-[#14151a]/90 border border-[#2a2c34] space-y-2">
-              <div className="flex items-center justify-between text-xs font-mono">
-                <span className="text-[#a19e96] flex items-center gap-1.5">
-                  <Activity className="w-3.5 h-3.5 text-[#d4a853]" />
-                  <span>Suspect Stress</span>
-                </span>
-                <span className={`font-semibold tabular-nums ${stateMeta.tone}`}>
-                  {stress}%
-                  {lastDelta !== 0 && (
-                    <span className="ml-1.5 text-[10px]">
-                      ({lastDelta > 0 ? `+${lastDelta}` : lastDelta})
-                    </span>
-                  )}
-                </span>
+            {/* Qualitative Behavioral Observation (Internal Stress Hidden) */}
+            <div className="p-3 rounded-lg bg-[#14151a]/90 border border-[#2a2c34] space-y-1.5">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#d4a853] flex items-center gap-1.5">
+                <Activity className="w-3 h-3" />
+                <span>Detective&apos;s Observation</span>
               </div>
-
-              <div className="h-2 w-full rounded-full bg-[#08090b] border border-[#2a2c34] overflow-hidden">
-                <motion.div
-                  initial={false}
-                  animate={{ scaleX: Math.max(0.04, Math.min(1, stress / 100)) }}
-                  transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                  style={{ originX: 0 }}
-                  className={`h-full w-full ${stateMeta.bar}`}
-                />
-              </div>
-
-              <div className="flex items-center justify-between text-[11px] font-mono text-[#a19e96]">
-                <span>Cooperation: {cooperationLabel}</span>
-                <span>State: {stateMeta.label}</span>
-              </div>
+              <p className="text-xs italic text-[#e5e0d5] leading-relaxed">
+                {behaviorCue}
+              </p>
             </div>
 
             <p className="text-xs text-[#a19e96] leading-relaxed">{suspect.personality}</p>

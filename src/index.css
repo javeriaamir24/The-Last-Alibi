@@ -147,8 +147,38 @@
   animation: subtleFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+@keyframes noirTypeReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+
+.animate-noir-typewriter {
+  animation: noirTypeReveal 750ms steps(28, end) forwards;
+}
+
+@keyframes clueGlowPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 168, 83, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgba(212, 168, 83, 0);
+  }
+}
+
+.animate-clue-highlight {
+  animation: clueGlowPulse 1.4s ease-out 2;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-noir-enter,
+  .animate-noir-typewriter,
+  .animate-clue-highlight,
   .noir-rain-layer,
   .noir-fog-layer,
   .noir-lamp-pulse,

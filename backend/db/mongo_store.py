@@ -34,6 +34,10 @@ COLLECTIONS = [
     "case_history",
     "generation_metadata",
     "case_images",
+    "users",
+    "player_profiles",
+    "case_attempts",
+    "player_case_scores",
 ]
 
 
@@ -77,6 +81,14 @@ class MongoStore:
             self.db["case_history"].create_index("case_id", unique=True)
             self.db["generation_metadata"].create_index("case_id", unique=True)
             self.db["case_images"].create_index([("case_id", 1), ("entity_type", 1), ("entity_id", 1)], unique=True)
+            self.db["users"].create_index("user_id", unique=True)
+            self.db["users"].create_index("email_lower", unique=True)
+            self.db["users"].create_index("username_lower", unique=True)
+            self.db["player_profiles"].create_index("user_id", unique=True)
+            self.db["case_attempts"].create_index("attempt_id", unique=True)
+            self.db["case_attempts"].create_index([("user_id", 1), ("completed_at", -1)])
+            self.db["case_attempts"].create_index([("user_id", 1), ("session_id", 1)])
+            self.db["player_case_scores"].create_index([("user_id", 1), ("case_id", 1)], unique=True)
         except Exception as exc:
             logger.debug(f"Index creation note: {exc}")
 

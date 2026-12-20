@@ -326,5 +326,26 @@
       "ship's physician"
     ],
     "timeline_len": 4
+  },
+  {
+    "case_id": "case_ai_588fb378_1797767074",
+    "title": "The Biltmore Penthouse Betrayal",
+    "hash": "72e789b9cf34e3f2",
+    "setting": "biltmore_penthouse",
+    "victim_occupation": "renowned art dealer",
+    "motive": "hidden relationship revenge",
+    "mystery_type": "contradictory_timelines",
+    "evidence_categories": [
+      "documentary",
+      "forensic"
+    ],
+    "suspect_roles": [
+      "architect and whitmore\u2019s business partner",
+      "chef hired for the evening soir\u00e9e",
+      "private secretary to whitmore",
+      "socialite and whitmore\u2019s longtime confidante",
+      "younger brother of the victim"
+    ],
+    "timeline_len": 6
   }
 ]

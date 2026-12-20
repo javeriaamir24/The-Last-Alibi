@@ -14,6 +14,8 @@ import { SuspectsView } from "./components/SuspectsView";
 import { AccusationModal } from "./components/AccusationModal";
 import { EndingScreen } from "./components/EndingScreen";
 import { TutorialOverlay } from "./components/TutorialOverlay";
+import { AuthModal } from "./components/AuthModal";
+import { PlayerHubModal } from "./components/PlayerHubModal";
 import {
   Lightbulb,
   Volume2,
@@ -28,8 +30,26 @@ import {
 } from "lucide-react";
 
 export function App() {
-  const [screen, setScreen] = useState("landing"); // "landing" | "intro" | "investigation" | "ending"
-  const [activeTab, setActiveTab] = useState("scene"); // "scene" | "interrogate" | "board" | "suspects"
+  const [screen, setScreen] = useState(() => {
+    const saved = sessionStorage.getItem("tla_screen");
+    return saved === "intro" || saved === "investigation" ? saved : "landing";
+  }); // "landing" | "intro" | "investigation" | "ending"
+  const [activeTab, setActiveTab] = useState(() => {
+    const saved = sessionStorage.getItem("tla_active_tab");
+    return ["scene", "interrogate", "board", "suspects"].includes(saved) ? saved : "scene";
+  }); // "scene" | "interrogate" | "board" | "suspects"
+
+  useEffect(() => {
+    if (screen === "ending") {
+      sessionStorage.setItem("tla_screen", "landing");
+    } else {
+      sessionStorage.setItem("tla_screen", screen);
+    }
+  }, [screen]);
+
+  useEffect(() => {
+    sessionStorage.setItem("tla_active_tab", activeTab);
+  }, [activeTab]);
 
   // Case & Session State
   const [story, setStory] = useState(null);
@@ -46,9 +66,7 @@ export function App() {
   const [discoveredClueIds, setDiscoveredClueIds] = useState([]);
   const [inspectedHotspotIds, setInspectedHotspotIds] = useState([]);
 
-  // Interrogation, Stress & Contradiction Tracker State
-  const [characterStressMap, setCharacterStressMap] = useState({});
-  const [characterStatesMap, setCharacterStatesMap] = useState({});
+  // Interrogation, Behavioral Observation & Contradiction Tracker State (internal stress hidden)
   const [suspectTrackerMap, setSuspectTrackerMap] = useState({});
   const [dialogueHistories, setDialogueHistories] = useState({});
   const [activeSuspectId, setActiveSuspectId] = useState(null);
@@ -81,6 +99,11 @@ export function App() {
   const [aiProvider, setAiProvider] = useState("AI");
   const [generationTelemetry, setGenerationTelemetry] = useState(null);
   const [visualManifest, setVisualManifest] = useState(null);
+  const [currentUser, setCurrentUser] = useState(null);
+  const [showAuthModal, setShowAuthModal] = useState(false);
+  const [authModalMode, setAuthModalMode] = useState("login");
+  const [showPlayerHub, setShowPlayerHub] = useState(false);
+  const [playerHubTab, setPlayerHubTab] = useState("dashboard");
   const [isLoading, setIsLoading] = useState(false);
   const [isGeneratingCase, setIsGeneratingCase] = useState(false);
   const [isGettingHint, setIsGettingHint] = useState(false);
@@ -117,26 +140,16 @@ export function App() {
     if (data.suspects?.length) {
       setSuspects(data.suspects);
       setActiveSuspectId(data.suspects[0].id);
-      const stressInit = {};
-      const stateInit = {};
       const trackerInit = {};
       const histInit = {};
       data.suspects.forEach((s) => {
-        stressInit[s.id] = s.currentStress ?? s.stressBase ?? 30;
-        stateInit[s.id] = s.psychologicalState ?? "composed";
         trackerInit[s.id] = {
-          lastStressDelta: s.lastStressDelta ?? 0,
-          cooperationLevel: s.cooperationLevel ?? "cooperative",
-          cooperationLabel: s.cooperationLabel ?? "Willing",
-          defensivenessTier: s.defensivenessTier ?? "Low",
+          behaviorCue: s.behaviorCue ?? "Answers evenly and keeps their posture measured.",
           contradictionsExposed: s.contradictionsExposed ?? 0,
           exposedContradictions: s.exposedContradictions ?? [],
-          stressHistory: s.stressHistory ?? [],
         };
         histInit[s.id] = data.session?.dialogue_histories?.[s.id] || [];
       });
-      setCharacterStressMap(stressInit);
-      setCharacterStatesMap(stateInit);
       setSuspectTrackerMap(trackerInit);
       setDialogueHistories(histInit);
     }
@@ -169,8 +182,14 @@ export function App() {
   useEffect(() => {
     async function init() {
       try {
-        const data = await api.getGame();
+        const [data, me] = await Promise.all([
+          api.getGame(),
+          api.getMe().catch(() => null),
+        ]);
         applyCasePayload(data);
+        if (me?.authenticated && me?.user) {
+          setCurrentUser(me.user);
+        }
       } catch (err) {
         console.error("Failed to load initial case:", err);
         showNotification("Unable to connect to investigation server.");
@@ -178,6 +197,27 @@ export function App() {
     }
     init();
   }, []);
+
+  const handleOpenAuth = (mode = "login") => {
+    setAuthModalMode(mode);
+    setShowAuthModal(true);
+  };
+
+  const handleOpenHub = (tab = "dashboard") => {
+    setPlayerHubTab(tab);
+    setShowPlayerHub(true);
+  };
+
+  const handleLogout = async () => {
+    try {
+      await api.logout();
+    } catch {
+      // Ignore logout network glitch
+    }
+    setCurrentUser(null);
+    setShowPlayerHub(false);
+    showNotification("Signed out of Detective Bureau.");
+  };
 
   useEffect(() => {
     if (!visualManifest?.case_id || visualManifest?.status !== "generating") return;
@@ -308,19 +348,10 @@ export function App() {
 
     const applyTrackerFromPayload = (payload) => {
       if (!payload) return;
-      if (typeof payload.new_stress === "number") {
-        setCharacterStressMap((prev) => ({ ...prev, [suspect.id]: payload.new_stress }));
-      }
-      if (payload.psychological_state) {
-        setCharacterStatesMap((prev) => ({ ...prev, [suspect.id]: payload.psychological_state }));
-      }
       setSuspectTrackerMap((prev) => ({
         ...prev,
         [suspect.id]: {
-          lastStressDelta: payload.stress_change ?? 0,
-          cooperationLevel: payload.cooperation_level ?? prev[suspect.id]?.cooperationLevel ?? "cooperative",
-          cooperationLabel: payload.cooperation_label ?? prev[suspect.id]?.cooperationLabel ?? "Willing",
-          defensivenessTier: payload.defensiveness_tier ?? prev[suspect.id]?.defensivenessTier ?? "Low",
+          behaviorCue: payload.behavior_cue ?? prev[suspect.id]?.behaviorCue ?? "Answers evenly and keeps their posture measured.",
           contradictionsExposed:
             payload.contradictions_count ??
             payload.exposed_contradictions?.length ??
@@ -328,7 +359,6 @@ export function App() {
             0,
           exposedContradictions:
             payload.exposed_contradictions ?? prev[suspect.id]?.exposedContradictions ?? [],
-          stressHistory: payload.stress_history ?? prev[suspect.id]?.stressHistory ?? [],
         },
       }));
     };
@@ -345,9 +375,6 @@ export function App() {
         noirAudio.playContradictionSting();
         showNotification(`Contradiction Exposed: ${suspect.name}'s alibi faltered!`);
         unlockAchievement("Caught in a Lie", `Exposed an alibi contradiction during ${suspect.name}'s interrogation.`);
-      }
-      if (typeof res.new_stress === "number" && res.new_stress >= 85) {
-        unlockAchievement("Breaking Point", `Pushed ${suspect.name} to the brink under questioning.`);
       }
 
       if (res.ai_available && res.response) {
@@ -455,13 +482,26 @@ export function App() {
   const suspectsInCurrentLocation = suspects.filter((s) => s.locationId === currentLocationId);
   const activeSuspect = suspects.find((s) => s.id === activeSuspectId) || suspects[0];
   const evidencePct = allClues.length ? Math.round((discoveredClues.length / allClues.length) * 100) : 0;
+  const totalDialogueTurns = Object.values(dialogueHistories).reduce((acc, h) => acc + (h?.length || 0), 0);
+  const hasActiveInvestigation = Boolean(
+    discoveredClueIds.length > 0 || inspectedHotspotIds.length > 0 || totalDialogueTurns > 0
+  );
 
   if (screen === "landing") {
     return (
-      <LandingScreen
-        story={story}
-        coverImageUrl={visualManifest?.cover?.image_url || null}
-        hasAiKey={hasAiKey}
+      <>
+        <LandingScreen
+          story={story}
+          coverImageUrl={visualManifest?.cover?.image_url || null}
+          currentUser={currentUser}
+          hasActiveInvestigation={hasActiveInvestigation}
+          onContinueInvestigation={() => {
+            noirAudio.playTap();
+            setScreen("investigation");
+          }}
+          onOpenAuth={handleOpenAuth}
+          onOpenHub={handleOpenHub}
+          hasAiKey={hasAiKey}
         aiProvider={aiProvider}
         difficulty={difficulty}
         onChangeDifficulty={setDifficulty}
@@ -478,12 +518,33 @@ export function App() {
         showSuggestions={showSuggestions}
         onToggleSuggestions={() => setShowSuggestions((v) => !v)}
         isGeneratingCase={isGeneratingCase}
-        onStartInvestigation={() => {
-          noirAudio.playTap();
-          setScreen("intro");
-        }}
-        onGenerateNewCase={handleGenerateNewCase}
-      />
+          onStartInvestigation={() => {
+            noirAudio.playTap();
+            setScreen("intro");
+          }}
+          onGenerateNewCase={handleGenerateNewCase}
+        />
+        {showAuthModal && (
+          <AuthModal
+            initialMode={authModalMode}
+            onClose={() => setShowAuthModal(false)}
+            onAuthenticated={(res) => {
+              setCurrentUser(res.user);
+              showNotification(`Welcome, ${res.user.username}!`);
+            }}
+          />
+        )}
+        {showPlayerHub && (
+          <PlayerHubModal
+            initialTab={playerHubTab}
+            currentUser={currentUser}
+            onClose={() => setShowPlayerHub(false)}
+            onLogout={handleLogout}
+            onProfileUpdated={(u) => setCurrentUser(u)}
+            onOpenAuth={() => { setShowPlayerHub(false); handleOpenAuth("login"); }}
+          />
+        )}
+      </>
     );
   }
 
@@ -512,17 +573,39 @@ export function App() {
 
   if (screen === "ending" && accusationResult) {
     return (
-      <EndingScreen
-        result={accusationResult}
-        suspects={suspects}
-        characterStressMap={characterStressMap}
-        localAchievements={unlockedAchievements}
-        onNewCase={async () => {
-          await handleGenerateNewCase();
-          setScreen("intro");
-        }}
-        onBackToTitle={() => setScreen("landing")}
-      />
+      <>
+        <EndingScreen
+          result={accusationResult}
+          suspects={suspects}
+          localAchievements={unlockedAchievements}
+          onOpenDashboard={() => handleOpenHub(currentUser ? "dashboard" : "leaderboard")}
+          onNewCase={async () => {
+            await handleGenerateNewCase();
+            setScreen("intro");
+          }}
+          onBackToTitle={() => setScreen("landing")}
+        />
+        {showAuthModal && (
+          <AuthModal
+            initialMode={authModalMode}
+            onClose={() => setShowAuthModal(false)}
+            onAuthenticated={(res) => {
+              setCurrentUser(res.user);
+              showNotification(`Welcome, ${res.user.username}!`);
+            }}
+          />
+        )}
+        {showPlayerHub && (
+          <PlayerHubModal
+            initialTab={playerHubTab}
+            currentUser={currentUser}
+            onClose={() => setShowPlayerHub(false)}
+            onLogout={handleLogout}
+            onProfileUpdated={(u) => setCurrentUser(u)}
+            onOpenAuth={() => { setShowPlayerHub(false); handleOpenAuth("login"); }}
+          />
+        )}
+      </>
     );
   }
 
@@ -538,6 +621,9 @@ export function App() {
         onGoHome={() => setScreen("landing")}
         onOpenAccusation={() => setShowAccuseModal(true)}
         onOpenHelp={() => setShowTutorial(true)}
+        onOpenAuth={handleOpenAuth}
+        onOpenHub={handleOpenHub}
+        currentUser={currentUser}
         discoveredCluesCount={discoveredClues.length}
         totalCluesCount={allClues.length}
       />
@@ -722,7 +808,6 @@ export function App() {
           <DialogueBox
             suspects={suspects.map((s) => ({
               ...s,
-              currentStress: characterStressMap[s.id] ?? s.stressBase,
               ...(suspectTrackerMap[s.id] || {}),
             }))}
             suspect={activeSuspect}
@@ -731,8 +816,6 @@ export function App() {
               setActiveSuspectId(s.id);
               setAiErrorNotice(null);
             }}
-            stress={characterStressMap[activeSuspect?.id] ?? activeSuspect?.stressBase ?? 30}
-            psychologicalState={characterStatesMap[activeSuspect?.id] ?? "composed"}
             trackerState={suspectTrackerMap[activeSuspect?.id] || {}}
             dialogueHistory={dialogueHistories[activeSuspect?.id] || []}
             discoveredClues={discoveredClues}
@@ -751,7 +834,6 @@ export function App() {
             discoveredClues={discoveredClues}
             suspects={suspects.map((s) => ({
               ...s,
-              currentStress: characterStressMap[s.id] ?? s.stressBase,
               ...(suspectTrackerMap[s.id] || {}),
             }))}
             locations={locations}
@@ -775,8 +857,6 @@ export function App() {
               dialogueCount: (dialogueHistories[s.id] || []).length,
               ...(suspectTrackerMap[s.id] || {}),
             }))}
-            characterStressMap={characterStressMap}
-            characterStatesMap={characterStatesMap}
             suspectTrackerMap={suspectTrackerMap}
             onInterrogate={(s) => {
               noirAudio.playTap();
@@ -853,6 +933,26 @@ export function App() {
       )}
 
       {showTutorial && <TutorialOverlay onClose={() => setShowTutorial(false)} />}
+      {showAuthModal && (
+        <AuthModal
+          initialMode={authModalMode}
+          onClose={() => setShowAuthModal(false)}
+          onAuthenticated={(res) => {
+            setCurrentUser(res.user);
+            showNotification(`Welcome, ${res.user.username}!`);
+          }}
+        />
+      )}
+      {showPlayerHub && (
+        <PlayerHubModal
+          initialTab={playerHubTab}
+          currentUser={currentUser}
+          onClose={() => setShowPlayerHub(false)}
+          onLogout={handleLogout}
+          onProfileUpdated={(u) => setCurrentUser(u)}
+          onOpenAuth={() => { setShowPlayerHub(false); handleOpenAuth("login"); }}
+        />
+      )}
     </div>
   );
 }

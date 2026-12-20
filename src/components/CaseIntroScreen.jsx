@@ -94,7 +94,7 @@ export function CaseIntroScreen({
             <span aria-hidden="true">·</span>
             <span className="capitalize">Difficulty: {difficulty}</span>
           </div>
-          <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#f3efe6]">
+          <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#f3efe6] animate-noir-typewriter">
             {story?.title || "The Last Alibi"}
           </h1>
         </div>

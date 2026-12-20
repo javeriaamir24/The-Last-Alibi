@@ -29,9 +29,15 @@ export function setCaseId(caseId) {
   else sessionStorage.removeItem(CASE_KEY);
 }
 
+function getCookie(name) {
+  const match = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)"));
+  return match ? decodeURIComponent(match[1]) : "";
+}
+
 async function fetchApi(endpoint, options = {}) {
   const sessionId = getSessionId();
   const caseId = getCaseId();
+  const csrfToken = getCookie("tla_csrf_token");
   const url = `${API_BASE_URL}${endpoint}`;
 
   const defaultHeaders = {
@@ -41,8 +47,12 @@ async function fetchApi(endpoint, options = {}) {
   if (caseId) {
     defaultHeaders["X-Case-ID"] = caseId;
   }
+  if (csrfToken) {
+    defaultHeaders["X-CSRF-Token"] = csrfToken;
+  }
 
   const response = await fetch(url, {
+    credentials: "include",
     ...options,
     headers: {
       ...defaultHeaders,
@@ -106,10 +116,6 @@ export const api = {
 
   getSuspects() {
     return fetchApi("/suspects");
-  },
-
-  getStressTracker() {
-    return fetchApi("/stress-tracker");
   },
 
   getLocations() {
@@ -192,6 +198,61 @@ export const api = {
 
   getSolution() {
     return fetchApi("/case/solution");
+  },
+
+  // Auth, Profile, Case History & Leaderboard
+  register(payload) {
+    return fetchApi("/auth/register", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+  },
+
+  login(payload) {
+    return fetchApi("/auth/login", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+  },
+
+  logout() {
+    return fetchApi("/auth/logout", { method: "POST" });
+  },
+
+  getMe() {
+    return fetchApi("/auth/me");
+  },
+
+  getProfile() {
+    return fetchApi("/player/profile");
+  },
+
+  updateProfile(payload) {
+    return fetchApi("/player/profile", {
+      method: "PATCH",
+      body: JSON.stringify(payload),
+    });
+  },
+
+  getPlayerStats() {
+    return fetchApi("/player/stats");
+  },
+
+  getPlayerCases() {
+    return fetchApi("/player/cases");
+  },
+
+  getPlayerCaseDetail(attemptId) {
+    return fetchApi(`/player/cases/${attemptId}`);
+  },
+
+  getLeaderboard({ timeframe = "all_time", search = "", page = 1, limit = 10 } = {}) {
+    const qs = new URLSearchParams({ timeframe, search, page: String(page), limit: String(limit) });
+    return fetchApi(`/leaderboard?${qs.toString()}`);
+  },
+
+  getMyLeaderboardRank(timeframe = "all_time") {
+    return fetchApi(`/leaderboard/me?timeframe=${encodeURIComponent(timeframe)}`);
   },
 };
 

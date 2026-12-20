@@ -12,10 +12,35 @@ import uuid
 from typing import Any, Dict, List, Optional
 
 from dotenv import load_dotenv
-from flask import Flask, jsonify, request, send_from_directory
+from flask import Flask, g, jsonify, make_response, request, send_from_directory
 from flask_cors import CORS
 
 load_dotenv()
+
+from accounts.auth_service import (
+    CSRF_COOKIE_NAME,
+    attach_auth_cookies,
+    check_rate_limit,
+    clear_auth_cookies,
+    create_auth_token,
+    load_authenticated_user,
+    make_login_required,
+    maybe_refresh_cookie,
+    validate_registration_input,
+)
+from accounts.player_service import (
+    authenticate_user,
+    create_or_get_case_attempt,
+    finalize_case_attempt,
+    get_attempt_by_id,
+    get_leaderboard,
+    get_player_history,
+    get_player_rank,
+    get_user_by_id,
+    recompute_and_save_profile,
+    register_user,
+    update_user_avatar,
+)
 
 from ai.dialogue_generator import assess_evidence_relevance
 from ai.prompt_builder import EXTENDED_SETTINGS, MYSTERY_STRUCTURES
@@ -46,13 +71,15 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(na
 logger = logging.getLogger("TheLastAlibi.Backend")
 
 app = Flask(__name__)
-CORS(app, resources={
+CORS(app, supports_credentials=True, resources={
     r"/api/*": {
         "origins": ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:3000", "http://127.0.0.1:3000"],
-        "methods": ["GET", "POST", "OPTIONS"],
-        "allow_headers": ["Content-Type", "X-Session-ID", "X-Case-ID"]
+        "methods": ["GET", "POST", "PATCH", "OPTIONS"],
+        "allow_headers": ["Content-Type", "X-Session-ID", "X-Case-ID", "X-Admin-Key", "X-CSRF-Token", "Authorization"]
     }
 })
+
+login_required = make_login_required(get_user_by_id)
 
 CASES: Dict[str, Dict[str, Any]] = {}
 ACTIVE_CASE_ID: Optional[str] = None
@@ -216,18 +243,39 @@ def extract_case_id() -> Optional[str]:
     return cid.strip() if cid else None
 
 
+def _build_behavior_cue(stress: int, contradictions_count: int, contradiction_just_exposed: bool = False) -> str:
+    """Translates internal hidden stress into qualitative human behavior (no numbers or stress labels)."""
+    if contradiction_just_exposed:
+        return "Hesitates sharply, glances away, and revises part of their explanation."
+    if contradictions_count >= 3 or stress >= 85:
+        return "Voice falters under questioning; struggles to keep dates and movements straight."
+    if contradictions_count >= 2 or stress >= 70:
+        return "Avoids eye contact, taps the table, and asks to move on to another subject."
+    if contradictions_count >= 1 or stress >= 50:
+        return "Grows guarded and sharp when pressed, weighing every word before speaking."
+    if stress >= 25:
+        return "Pauses briefly before answering and keeps their posture measured."
+    return "Answers evenly and consistently with calm composure."
+
+
+def _sanitize_dialogue_for_client(dialogue_map: Dict[str, List[Dict[str, Any]]]) -> Dict[str, List[Dict[str, Any]]]:
+    cleaned: Dict[str, List[Dict[str, Any]]] = {}
+    for sid, turns in (dialogue_map or {}).items():
+        cleaned[sid] = [
+            {k: v for k, v in t.items() if k != "stress_delta"}
+            for t in turns
+        ]
+    return cleaned
+
+
 def sanitize_suspects_for_client(case: Dict[str, Any], session: Dict[str, Any]) -> List[Dict[str, Any]]:
     manifest = get_case_visual_manifest(case["case_id"])
     suspect_imgs = manifest.get("suspects", {})
     public_list = []
     for sid, s in case["suspects"].items():
         stress = session["suspect_stress"].get(sid, s.get("stressBase", 30))
-        state = session["suspect_states"].get(sid, calculate_stress_state(stress))
         mem = session["suspect_memory"].get(sid, {})
         exposed_list = mem.get("exposed_contradictions", [])
-        coop = get_cooperation_profile(len(exposed_list), stress)
-        history_entries = session.get("stress_history", {}).get(sid, [])
-        last_delta = history_entries[-1]["delta"] if history_entries else 0
         img_info = suspect_imgs.get(sid) or {}
         public_list.append({
             "id": s["id"],
@@ -240,18 +288,10 @@ def sanitize_suspects_for_client(case: Dict[str, Any], session: Dict[str, Any]) 
             "traits": s.get("traits", []),
             "relationships": s.get("relationships", []),
             "publicAlibi": s["publicAlibi"],
-            "stressBase": s.get("stressBase", 30),
             "portraitSvg": s.get("portraitSvg", s["id"]),
             "imageUrl": img_info.get("image_url"),
             "imageStatus": img_info.get("status"),
-            "currentStress": stress,
-            "lastStressDelta": last_delta,
-            "stressHistory": history_entries[-12:],
-            "psychologicalState": state,
-            "psychologicalLabel": get_psychological_label(state),
-            "cooperationLevel": coop["cooperationLevel"],
-            "cooperationLabel": coop["cooperationLabel"],
-            "defensivenessTier": coop["defensivenessTier"],
+            "behaviorCue": _build_behavior_cue(stress, len(exposed_list)),
             "dialogueCount": len(session["dialogue_history"].get(sid, [])),
             "contradictionsExposed": len(exposed_list),
             "exposedContradictions": exposed_list,
@@ -400,11 +440,19 @@ def new_case():
 
     session_id = extract_session_id() or str(uuid.uuid4())
     session = get_or_create_session(session_id, case_id)
+    auth_user = load_authenticated_user(get_user_by_id)
+    attempt_doc = None
+    if auth_user:
+        session["user_id"] = auth_user["user_id"]
+        attempt_doc = create_or_get_case_attempt(auth_user["user_id"], session, new_mystery)
+        session["attempt_id"] = attempt_doc["attempt_id"]
+        MONGO.save_session(session)
     api_key, model, _, provider = get_ai_credentials()
 
     return jsonify({
         "success": True,
         "case_id": case_id,
+        "attempt_id": attempt_doc["attempt_id"] if attempt_doc else None,
         "difficulty": difficulty,
         "mystery_pattern": new_mystery.get("mystery_pattern", ""),
         "difficultyConfig": DIFFICULTY_CONFIG[difficulty],
@@ -472,7 +520,7 @@ def get_game_data(case_id: Optional[str] = None):
             "journal_notes": session.get("journal_notes", ""),
             "board_links": session.get("board_links", []),
             "board_state": session.get("board_state", {"nodes": [], "edges": []}),
-            "dialogue_histories": session["dialogue_history"],
+            "dialogue_histories": _sanitize_dialogue_for_client(session["dialogue_history"]),
             "game_status": session["game_status"]
         },
         "generation_source": case.get("generation_source", "procedural_engine"),
@@ -493,23 +541,25 @@ def get_suspects():
 
 @app.route("/api/stress-tracker", methods=["GET"])
 def get_stress_tracker():
+    # Internal stress telemetry is strictly hidden from detectives
+    if not _is_admin_authorized():
+        return jsonify({"error": "Internal psychological telemetry is hidden from detectives."}), 403
     case = get_active_case(extract_case_id())
     session = get_or_create_session(extract_session_id(), case["case_id"])
     tracker = {}
-    for s in sanitize_suspects_for_client(case, session):
-        tracker[s["id"]] = {
-            "id": s["id"],
+    for sid, s in case["suspects"].items():
+        st = session["suspect_stress"].get(sid, s.get("stressBase", 30))
+        ps = session["suspect_states"].get(sid, calculate_stress_state(st))
+        mem = session["suspect_memory"].get(sid, {})
+        ex = mem.get("exposed_contradictions", [])
+        coop = get_cooperation_profile(len(ex), st)
+        tracker[sid] = {
+            "id": sid,
             "name": s["name"],
-            "currentStress": s["currentStress"],
-            "lastStressDelta": s["lastStressDelta"],
-            "psychologicalState": s["psychologicalState"],
-            "psychologicalLabel": s["psychologicalLabel"],
-            "cooperationLevel": s["cooperationLevel"],
-            "cooperationLabel": s["cooperationLabel"],
-            "defensivenessTier": s["defensivenessTier"],
-            "contradictionsExposed": s["contradictionsExposed"],
-            "exposedContradictions": s["exposedContradictions"],
-            "stressHistory": s["stressHistory"],
+            "currentStress": st,
+            "psychologicalState": ps,
+            "cooperationLevel": coop["cooperationLevel"],
+            "contradictionsExposed": len(ex),
         }
     return jsonify({"case_id": case["case_id"], "suspects": tracker}), 200
 
@@ -686,20 +736,18 @@ def interrogate_suspect(case_id: Optional[str] = None):
         "presented_clue": presented_clue["name"] if presented_clue else None
     }
 
+    behavior_cue = _build_behavior_cue(new_stress, contradictions_count, contradiction_just_exposed=contradiction)
+    # Player-facing response deliberately omits all numerical stress & internal psychological fields
     tracker_payload = {
-        "stress_change": delta,
-        "new_stress": new_stress,
-        "psychological_state": psychological_state,
-        "psychological_label": get_psychological_label(psychological_state),
+        "behavior_cue": behavior_cue,
         "contradiction_exposed": contradiction,
         "contradiction_detail": contradiction_detail,
         "contradictions_count": contradictions_count,
         "exposed_contradictions": mem["exposed_contradictions"],
-        "cooperation_level": coop_profile["cooperationLevel"],
-        "cooperation_label": coop_profile["cooperationLabel"],
-        "defensiveness_tier": coop_profile["defensivenessTier"],
-        "stress_history": session["stress_history"][character_id][-12:],
-        "memory_summary": mem,
+        "memory_summary": {
+            "presented_clues": mem.get("presented_clues", []),
+            "exposed_contradictions": mem.get("exposed_contradictions", []),
+        },
     }
 
     if ai_available and dialogue_text:
@@ -957,6 +1005,44 @@ def make_accusation(case_id: Optional[str] = None):
     outcome["metrics"] = metrics
     outcome["achievements"] = achievements
     outcome["aiReport"] = ai_report
+
+    # Integrate deterministic scoring engine, case history & anti-exploit leaderboard update
+    auth_user = load_authenticated_user(get_user_by_id)
+    if auth_user:
+        session["user_id"] = auth_user["user_id"]
+        persisted = finalize_case_attempt(
+            auth_user["user_id"],
+            session,
+            case,
+            accused_suspect_id=suspect_id,
+            motive_id=motive_id,
+            reasoning=reasoning,
+        )
+        outcome["attempt_id"] = persisted["attempt"]["attempt_id"]
+        outcome["score_result"] = persisted.get("score_result")
+        outcome["score_breakdown"] = persisted["attempt"].get("score_breakdown")
+        outcome["final_score"] = persisted["attempt"].get("score_earned", 0.0)
+        outcome["leaderboard_points_delta"] = persisted.get("leaderboard_points_delta", 0.0)
+        outcome["previous_best_score"] = persisted.get("previous_best_score", 0.0)
+        outcome["is_replay"] = persisted.get("is_replay", False)
+        outcome["persistence_mode"] = persisted.get("persistence_mode")
+        if persisted.get("profile"):
+            outcome["player_profile"] = persisted["profile"]
+    else:
+        from accounts.scoring_engine import compute_case_score
+        guest_score = compute_case_score(
+            case,
+            session,
+            accused_suspect_id=suspect_id,
+            motive_id=motive_id,
+            reasoning=reasoning,
+        )
+        outcome["score_result"] = guest_score
+        outcome["score_breakdown"] = guest_score["breakdown"]
+        outcome["final_score"] = guest_score["final_score"]
+        outcome["leaderboard_points_delta"] = 0.0
+        outcome["guest_mode"] = True
+
     session["accusation_result"] = outcome
     MONGO.save_session(session)
     return jsonify(outcome), 200
@@ -1062,6 +1148,230 @@ def ml_classify():
     result = predict_pattern(text, top_k=top_k)
     status_code = 200 if result.get("model_available") else 503
     return jsonify(result), status_code
+
+
+# ---------------------------------------------------------------------------
+# Player Authentication, Profile, Case History & Global Leaderboard APIs
+# ---------------------------------------------------------------------------
+
+def _persistence_status_label() -> str:
+    return "mongodb" if MONGO.connected else "in_memory_fallback"
+
+
+@app.route("/api/auth/register", methods=["POST"])
+def auth_register():
+    client_ip = request.remote_addr or "unknown"
+    allowed, retry = check_rate_limit("register", client_ip, max_attempts=12, window_seconds=60)
+    if not allowed:
+        return jsonify({"error": f"Too many registration attempts. Retry in {retry}s."}), 429
+
+    data = request.get_json(silent=True) or {}
+    username = str(data.get("username") or "").strip()
+    email = str(data.get("email") or "").strip()
+    password = str(data.get("password") or "")
+    confirm_password = data.get("confirm_password")
+    if confirm_password is None:
+        confirm_password = data.get("confirmPassword")
+
+    val_err = validate_registration_input(username, email, password, confirm_password)
+    if val_err:
+        return jsonify({"error": val_err}), 400
+
+    user, err, mode = register_user(username, email, password, str(data.get("avatar") or "detective_1"))
+    if err or not user:
+        return jsonify({"error": err or "Registration failed.", "persistence_mode": mode}), 409
+
+    token = create_auth_token(user["user_id"], user["username"])
+    profile = recompute_and_save_profile(user["user_id"])
+    resp = make_response(jsonify({
+        "success": True,
+        "user": user,
+        "profile": profile,
+        "persistence_mode": mode,
+        "token": token,
+    }), 201)
+    resp, csrf = attach_auth_cookies(resp, token)
+    resp.headers["X-CSRF-Token"] = csrf
+    return resp
+
+
+@app.route("/api/auth/login", methods=["POST"])
+def auth_login():
+    data = request.get_json(silent=True) or {}
+    identifier = str(data.get("identifier") or data.get("email") or data.get("username") or "").strip()
+    password = str(data.get("password") or "")
+
+    client_ip = request.remote_addr or "unknown"
+    allowed, retry = check_rate_limit("login", f"{client_ip}:{identifier.lower()}", max_attempts=8, window_seconds=60)
+    if not allowed:
+        return jsonify({"error": f"Too many login attempts. Retry in {retry}s."}), 429
+
+    if not identifier or not password:
+        return jsonify({"error": "Username/email and password are required."}), 400
+
+    user, err = authenticate_user(identifier, password)
+    if err or not user:
+        return jsonify({"error": err or "Invalid credentials."}), 401
+
+    token = create_auth_token(user["user_id"], user["username"])
+    profile = recompute_and_save_profile(user["user_id"])
+    rank_info = get_player_rank(user["user_id"])
+    profile["rank"] = rank_info["rank"] if rank_info else None
+    resp = make_response(jsonify({
+        "success": True,
+        "user": user,
+        "profile": profile,
+        "persistence_mode": _persistence_status_label(),
+        "token": token,
+    }), 200)
+    resp, csrf = attach_auth_cookies(resp, token)
+    resp.headers["X-CSRF-Token"] = csrf
+    return resp
+
+
+@app.route("/api/auth/logout", methods=["POST"])
+def auth_logout():
+    resp = make_response(jsonify({"success": True, "message": "Logged out."}), 200)
+    clear_auth_cookies(resp)
+    return resp
+
+
+@app.route("/api/auth/me", methods=["GET"])
+def auth_me():
+    user = load_authenticated_user(get_user_by_id)
+    if not user:
+        return jsonify({"authenticated": False, "user": None, "persistence_mode": _persistence_status_label()}), 200
+    profile = recompute_and_save_profile(user["user_id"])
+    rank_info = get_player_rank(user["user_id"])
+    profile["rank"] = rank_info["rank"] if rank_info else None
+    resp = make_response(jsonify({
+        "authenticated": True,
+        "user": user,
+        "profile": profile,
+        "csrf_token": request.cookies.get(CSRF_COOKIE_NAME),
+        "persistence_mode": _persistence_status_label(),
+    }), 200)
+    return maybe_refresh_cookie(resp, user)
+
+
+@app.route("/api/player/profile", methods=["GET"])
+@login_required
+def player_profile_get():
+    user = g.current_user
+    profile = recompute_and_save_profile(user["user_id"])
+    rank_info = get_player_rank(user["user_id"])
+    profile["rank"] = rank_info["rank"] if rank_info else None
+    profile["email"] = user["email"]
+    profile["created_at"] = user["created_at"]
+    return jsonify({"profile": profile, "persistence_mode": _persistence_status_label()}), 200
+
+
+@app.route("/api/player/profile", methods=["PATCH"])
+@login_required
+def player_profile_patch():
+    user = g.current_user
+    data = request.get_json(silent=True) or {}
+    # Strictly ignore any client-supplied stats/score/points/rank fields
+    if "avatar" in data:
+        updated = update_user_avatar(user["user_id"], str(data.get("avatar") or "detective_1"))
+    else:
+        updated = user
+    profile = recompute_and_save_profile(user["user_id"])
+    rank_info = get_player_rank(user["user_id"])
+    profile["rank"] = rank_info["rank"] if rank_info else None
+    profile["email"] = updated["email"]
+    return jsonify({"success": True, "user": updated, "profile": profile, "persistence_mode": _persistence_status_label()}), 200
+
+
+@app.route("/api/player/stats", methods=["GET"])
+@login_required
+def player_stats():
+    user = g.current_user
+    profile = recompute_and_save_profile(user["user_id"])
+    rank_info = get_player_rank(user["user_id"])
+    profile["rank"] = rank_info["rank"] if rank_info else None
+    return jsonify({"stats": profile, "persistence_mode": _persistence_status_label()}), 200
+
+
+@app.route("/api/player/cases", methods=["GET"])
+@login_required
+def player_cases_list():
+    user = g.current_user
+    history = get_player_history(user["user_id"], limit=100)
+    return jsonify({"cases": history, "count": len(history), "persistence_mode": _persistence_status_label()}), 200
+
+
+@app.route("/api/player/cases/<attempt_id>", methods=["GET"])
+@login_required
+def player_case_detail(attempt_id: str):
+    user = g.current_user
+    attempt = get_attempt_by_id(attempt_id)
+    if not attempt:
+        return jsonify({"error": "Case attempt not found."}), 404
+    if attempt.get("user_id") != user["user_id"]:
+        return jsonify({"error": "Forbidden: you do not own this case record."}), 403
+    return jsonify({"attempt": attempt, "persistence_mode": _persistence_status_label()}), 200
+
+
+@app.route("/api/player/cases/<attempt_id>/complete", methods=["POST"])
+@login_required
+def player_case_complete(attempt_id: str):
+    user = g.current_user
+    attempt = get_attempt_by_id(attempt_id)
+    if not attempt:
+        return jsonify({"error": "Case attempt not found."}), 404
+    if attempt.get("user_id") != user["user_id"]:
+        return jsonify({"error": "Forbidden: you do not own this case attempt."}), 403
+
+    data = request.get_json(silent=True) or {}
+    suspect_id = str(data.get("suspect_id") or "")
+    motive_id = data.get("motive")
+    reasoning = str(data.get("reasoning") or "")
+    if not suspect_id:
+        return jsonify({"error": "suspect_id is required."}), 400
+
+    case = get_active_case(attempt["case_id"])
+    session = get_or_create_session(attempt["session_id"], attempt["case_id"])
+    persisted = finalize_case_attempt(
+        user["user_id"],
+        session,
+        case,
+        accused_suspect_id=suspect_id,
+        motive_id=motive_id,
+        reasoning=reasoning,
+    )
+    return jsonify(persisted), 200
+
+
+@app.route("/api/leaderboard", methods=["GET"])
+def leaderboard_list():
+    timeframe = (request.args.get("timeframe") or "all_time").strip().lower()
+    search = (request.args.get("search") or "").strip()
+    try:
+        page = int(request.args.get("page") or 1)
+    except ValueError:
+        page = 1
+    try:
+        limit = int(request.args.get("limit") or 10)
+    except ValueError:
+        limit = 10
+    data = get_leaderboard(timeframe=timeframe, search=search, page=page, limit=limit)
+    return jsonify(data), 200
+
+
+@app.route("/api/leaderboard/me", methods=["GET"])
+@login_required
+def leaderboard_me():
+    user = g.current_user
+    timeframe = (request.args.get("timeframe") or "all_time").strip().lower()
+    entry = get_player_rank(user["user_id"], timeframe=timeframe)
+    return jsonify({
+        "user_id": user["user_id"],
+        "timeframe": timeframe,
+        "entry": entry,
+        "ranked": entry is not None,
+        "persistence_mode": _persistence_status_label(),
+    }), 200
 
 
 @app.route("/api/journal", methods=["POST"])

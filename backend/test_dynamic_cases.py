@@ -71,7 +71,14 @@ class TestTheLastAlibiBackend(unittest.TestCase):
         # Without XAI_API_KEY in test env, backend must honestly report 503 ai_available=False rather than faking AI
         data = resp.get_json()
         self.assertTrue(data["contradiction_exposed"])
-        self.assertGreater(data["stress_change"], 20)
+        # Hidden stress system: player API must NOT expose numeric stress or psychological labels
+        self.assertNotIn("new_stress", data)
+        self.assertNotIn("stress_change", data)
+        self.assertNotIn("psychological_state", data)
+        self.assertIn("behavior_cue", data)
+        # Verify internal stress STILL updated properly on the backend
+        internal_session = flask_app.SESSIONS[sid]
+        self.assertGreater(internal_session["suspect_stress"][killer_id], flask_app.CASES[cid]["suspects"][killer_id]["stressBase"])
         if not data.get("ai_available"):
             self.assertEqual(resp.status_code, 503)
             self.assertEqual(data["ai_source"], "unavailable")

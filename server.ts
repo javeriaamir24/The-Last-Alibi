@@ -336,11 +336,24 @@ async function startServer() {
             "Content-Type": "application/json",
             ...(req.header("X-Session-ID") ? { "X-Session-ID": req.header("X-Session-ID")! } : {}),
             ...(req.header("X-Case-ID") ? { "X-Case-ID": req.header("X-Case-ID")! } : {}),
-            ...(req.header("X-Admin-Key") ? { "X-Admin-Key": req.header("X-Admin-Key")! } : {})
+            ...(req.header("X-Admin-Key") ? { "X-Admin-Key": req.header("X-Admin-Key")! } : {}),
+            ...(req.header("X-CSRF-Token") ? { "X-CSRF-Token": req.header("X-CSRF-Token")! } : {}),
+            ...(req.header("Authorization") ? { "Authorization": req.header("Authorization")! } : {}),
+            ...(req.header("Cookie") ? { "Cookie": req.header("Cookie")! } : {})
           },
           body: ["GET", "HEAD"].includes(req.method) ? undefined : JSON.stringify(req.body)
         });
         clearTimeout(timer);
+        const setCookies = typeof (fwd.headers as any).getSetCookie === "function"
+          ? (fwd.headers as any).getSetCookie()
+          : (fwd.headers.get("set-cookie") ? [fwd.headers.get("set-cookie")!] : []);
+        if (setCookies.length > 0) {
+          res.setHeader("Set-Cookie", setCookies);
+        }
+        const csrfOut = fwd.headers.get("x-csrf-token");
+        if (csrfOut) {
+          res.setHeader("X-CSRF-Token", csrfOut);
+        }
         const contentType = fwd.headers.get("content-type") || "application/json";
         if (contentType.startsWith("image/") || contentType.includes("octet-stream")) {
           const buf = Buffer.from(await fwd.arrayBuffer());

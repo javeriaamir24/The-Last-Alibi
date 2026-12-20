@@ -12,28 +12,18 @@ import {
   Users,
 } from "lucide-react";
 
-const STATE_LABELS = {
-  composed: "Composed",
-  guarded: "Guarded",
-  defensive: "Defensive",
-  agitated: "Agitated",
-  breaking_down: "Breaking Down",
-};
-
-function getSuspicionProfile(stress, contradictionsCount) {
-  if (contradictionsCount >= 2 || stress >= 80) {
-    return { label: "Prime Suspect", tone: "text-[#f87171]", barColor: "bg-[#b83333]" };
+function getSuspicionProfile(contradictionsCount) {
+  if (contradictionsCount >= 2) {
+    return { label: "Inconsistencies Noted", tone: "text-[#f87171]" };
   }
-  if (contradictionsCount >= 1 || stress >= 55) {
-    return { label: "Under Scrutiny", tone: "text-[#d4a853]", barColor: "bg-[#d4a853]" };
+  if (contradictionsCount >= 1) {
+    return { label: "Under Scrutiny", tone: "text-[#d4a853]" };
   }
-  return { label: "Low Suspicion", tone: "text-[#a19e96]", barColor: "bg-[#5f6473]" };
+  return { label: "Unverified Alibi", tone: "text-[#a19e96]" };
 }
 
 export function SuspectsView({
   suspects = [],
-  characterStressMap = {},
-  characterStatesMap = {},
   suspectTrackerMap = {},
   onInterrogate,
 }) {
@@ -48,7 +38,7 @@ export function SuspectsView({
             Persons of Interest
           </h2>
           <p className="text-xs text-[#a19e96]">
-            Compare occupations, relationships, alibis, suspicion indicators, and live stress reactions.
+            Compare occupations, relationships, alibis, and observed demeanor during questioning.
           </p>
         </div>
 
@@ -69,11 +59,9 @@ export function SuspectsView({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 pb-1">
           {suspects.map((suspect) => {
             const tr = suspectTrackerMap[suspect.id] || suspect;
-            const stress = characterStressMap[suspect.id] ?? suspect.currentStress ?? suspect.stressBase ?? 30;
-            const psychKey = characterStatesMap[suspect.id] ?? suspect.psychologicalState ?? "composed";
-            const psychLabel = STATE_LABELS[psychKey] || "Composed";
             const liesCaught = tr.contradictionsExposed || 0;
-            const suspicion = getSuspicionProfile(stress, liesCaught);
+            const suspicion = getSuspicionProfile(liesCaught);
+            const behaviorCue = tr.behaviorCue || suspect.behaviorCue || "Composed during initial questioning.";
 
             return (
               <motion.div
@@ -91,7 +79,6 @@ export function SuspectsView({
                       imageStatus={suspect.imageStatus}
                       name={suspect.name}
                       size="md"
-                      stressLevel={stress}
                     />
                     <div className="flex-1 min-w-0 space-y-1">
                       <div className="flex items-baseline justify-between gap-2">
@@ -114,24 +101,9 @@ export function SuspectsView({
                     </div>
                   </div>
 
-                  {/* Animated Stress Meter */}
-                  <div className="space-y-1 pt-1">
-                    <div className="flex items-center justify-between text-[11px] font-mono">
-                      <span className="text-[#a19e96] flex items-center gap-1">
-                        <Activity className="w-3 h-3 text-[#d4a853]" />
-                        <span>Stress · {psychLabel}</span>
-                      </span>
-                      <span className="text-[#f3efe6] tabular-nums">{stress}%</span>
-                    </div>
-                    <div className="h-1.5 w-full rounded-full bg-[#0b0c0e] border border-[#2a2c34] overflow-hidden">
-                      <motion.div
-                        initial={false}
-                        animate={{ scaleX: Math.max(0.04, Math.min(1, stress / 100)) }}
-                        transition={{ duration: 0.38, ease: [0.16, 1, 0.3, 1] }}
-                        style={{ originX: 0 }}
-                        className={`h-full w-full ${suspicion.barColor}`}
-                      />
-                    </div>
+                  {/* Observed Behavior Note (Internal Stress Hidden) */}
+                  <div className="p-2.5 rounded-lg bg-[#0b0c0e]/70 border border-[#2a2c34] text-[11px] italic text-[#c7c2b6]">
+                    {behaviorCue}
                   </div>
 
                   <div className="space-y-1.5 text-xs">
@@ -178,10 +150,8 @@ export function SuspectsView({
       {/* Suspect Full Dossier Modal Window */}
       {dossierSuspect && (() => {
         const tr = suspectTrackerMap[dossierSuspect.id] || dossierSuspect;
-        const stress = characterStressMap[dossierSuspect.id] ?? dossierSuspect.currentStress ?? dossierSuspect.stressBase ?? 30;
-        const psychKey = characterStatesMap[dossierSuspect.id] ?? dossierSuspect.psychologicalState ?? "composed";
-        const psychLabel = STATE_LABELS[psychKey] || "Composed";
-        const suspicion = getSuspicionProfile(stress, tr.contradictionsExposed || 0);
+        const suspicion = getSuspicionProfile(tr.contradictionsExposed || 0);
+        const behaviorCue = tr.behaviorCue || dossierSuspect.behaviorCue || "Composed during initial questioning.";
 
         return (
           <div className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
@@ -200,7 +170,6 @@ export function SuspectsView({
                     imageStatus={dossierSuspect.imageStatus}
                     name={dossierSuspect.name}
                     size="md"
-                    stressLevel={stress}
                   />
                   <div>
                     <h3 className="font-display text-xl font-bold text-[#f3efe6]">
@@ -210,8 +179,9 @@ export function SuspectsView({
                       {dossierSuspect.role} · Age {dossierSuspect.age}
                     </div>
                     <div className={`text-[11px] font-mono mt-0.5 ${suspicion.tone}`}>
-                      {suspicion.label} · {psychLabel} ({stress}%)
+                      {suspicion.label}
                     </div>
+                    <p className="text-[11px] italic text-[#c7c2b6] mt-0.5">{behaviorCue}</p>
                   </div>
                 </div>
                 <button

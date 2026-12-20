@@ -566,7 +566,6 @@ export function VisualCorkboard({
                       imageStatus={suspectRef?.imageStatus}
                       name={node.title}
                       size="xs"
-                      stressLevel={suspectRef?.currentStress ?? null}
                     />
                     <div className="min-w-0">
                       <div className="font-display font-bold text-xs text-[#f3efe6] truncate">
